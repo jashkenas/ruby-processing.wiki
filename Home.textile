@@ -15,5 +15,7 @@
 
 [[Exporting Applications]]
 
+[[Gallery]]
+
 [[Other Resources]]
 </div>
