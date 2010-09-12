@@ -2,7 +2,7 @@ Inspired by Nodebox, Ruby-Processing provides a way to control the instance vari
 
 <pre>
 class PanelTest < Processing::App
-  load_ruby_library "control_panel"
+  load_library "control_panel"
 
   def setup
     control_panel do |c|
