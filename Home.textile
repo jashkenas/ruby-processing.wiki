@@ -16,13 +16,11 @@ sudo gem install ruby-processing
 
 [[Java and Ruby Libraries]]
 
+[[Sketch Watching and Live Coding]]
+
 [[Control Panel]]
 
-[[Live Coding]]
-
-[[Ruby-Processing on the Web]]
-
-[[Exporting Applications]]
+[[Exporting Applets and Applications]]
 
 [[Gallery]]
 
