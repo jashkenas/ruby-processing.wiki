@@ -52,13 +52,6 @@ for i in 0 .. bubbles.length - 1 do
 end</code></pre>
 
 Ruby-fying the code above, gives you:
-<pre><code>data = load_strings("data.txt")      # Or: File.readlines("data/data.txt")
-bubbles = []
-data.each do |datum|
-  values = datum.split(",").map{|num| num.to_f }
-  bubbles << Bubble.new(*values) 
-end</code></pre>
-
 <pre><code>bubbles = load_strings("data.txt").each do |line|
   values = line.split(",").map{|num| num.to_f }
   Bubble.new(*values) 
