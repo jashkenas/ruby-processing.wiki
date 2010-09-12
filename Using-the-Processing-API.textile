@@ -21,9 +21,7 @@ Because of this method madness, Processing::Apps have a convenience method for s
 
 h2. Transliteration vs. Translation
 
-While Ruby-Processing will eventually support all of the APIs of the Processing language, in order to experience the best of both worlds we strongly recommend use of Ruby idioms whenever and wherever possible. 
-
-Doing so not only makes your Ruby-Processing based sketches clearer (and less verbose) to Rubyists, but also lets you take advantage of the power of Ruby's language facilities.
+Despite the fact that the entire Processing API is available to you, it's best to work in idiomatic Ruby as much as possible.
 
 For example,  if the Processing code was:
 <pre><code>// Each line is split into an array of String
@@ -32,10 +30,10 @@ String[] values = split(line, ",");</code></pre>
 Though it could be translated like so:
 <pre><code>values = split(line, ",")</code></pre>
 
-Might be better written:
+You'd be better off to write it with vanilla Ruby:
 <pre><code>values = line.split(",")</code></pre>
 
-Another example. If the original Processing code was:
+Let's do another one. If the original Processing code was:
 <pre><code>// code snippet from example 18-3 
 // of Learning Processing by Daniel Shiffman
 String[] data = loadStrings("data.txt");
@@ -54,11 +52,11 @@ for i in 0 .. bubbles.length - 1 do
 end</code></pre>
 
 Ruby-fying the code above, gives you:
-<pre><code>data = load_strings("data.txt")      # Or: File.read("data/data.txt")
+<pre><code>data = load_strings("data.txt")      # Or: File.readlines("data/data.txt")
 bubbles = []
 data.each do |datum|
-  values = float(datum.split(","))   # Or: datum.split(",").collect{ |n| n.to_f }
+  values = datum.split(",").map{|num| num.to_f }
   bubbles << Bubble.new(*values) 
 end</code></pre>
 
-The sample sketches bundled with Ruby-Processing are transliterated from original Processing language based sketches. This was done on purpose so as not to throw off users who are new to Processing and are following the illustrations from the "Processing":http://processing.org/learning/ website or the examples from the book: "Learning Processing":http://www.learningprocessing.com/examples/
+If you feel moved to push some of the samples even more towards the Ruby way, those contributions are warmly welcomed.
