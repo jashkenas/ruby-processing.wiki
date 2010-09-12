@@ -3,7 +3,6 @@ This gallery is for sharing what's possible with Ruby-Processing. If you're work
 h2. Projects
 
 * "Twitter Emotion Graphs":http://davidguttman.com/twitter_emotion_graphs Graphing the emotional state of Twitter in real-time
-* "Bennington Bookmarks":http://bookmarks.bennington.edu/index.html: An impressive example of UI work and database integration)
 * "pARP":http://saaientist.blogspot.com/2009/01/to-find-structural-variation-look-at.html: A DNA visualization and analysis application)
 * "Stalagmites":http://davidguttman.com/stalagmites
 * "Obama's Buzz":http://www.flickr.com/photos/epiphanizer/sets/72157608705277527/
