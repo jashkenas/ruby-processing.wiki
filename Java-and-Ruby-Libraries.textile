@@ -20,7 +20,7 @@ There's also a way to check if a library has been successfully loaded, so you ca
 
 h3. Context-Free library
 
-Some initial work has been done on a context-free library that allows you to sketch along the lines of "Context Free.app":http://contextfreeart.org, and "Algorithm Ink":http://azarask.in/projects/algorithm-ink. Details available at the "context_free project page":http://wiki.github.com/jashkenas/context_free.
+Some initial work has been done on a pure-Ruby context-free library that allows you to sketch along the lines of "Context Free.app":http://contextfreeart.org, and "Algorithm Ink":http://azarask.in/projects/algorithm-ink. Details available at the "context_free project page":http://wiki.github.com/jashkenas/context_free.
 
 h3. Cautionary Notes
 
