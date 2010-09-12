@@ -6,7 +6,7 @@ h2. Web Applets
 * "Binary Ring":http://fiercefrontiers.com/applets/binary_ring/
 * "Sand Traveler":http://fiercefrontiers.com/applets/sand_traveler/
 * "Contextual Tree":http://fiercefrontiers.com/applets/contextual_tree/
-* "A Face for Stephen Hawking":http://fiercefrontiers.com/applets/a_face_for_stephen_hawking/
+* "A Face for Stephen Hawking":http://fiercefrontiers.com/applets/a_face_for_stephen_hawking/ (Uses a lot of libraries. Takes a while to load.)
 
 h2. Mac Applications
 
