@@ -18,9 +18,11 @@ Which can be used to make some pretty glowing flocking business. The glow is a f
 
 There's also a way to check if a library has been successfully loaded, so you can conditionally enable bits of your app that need certain libraries. For example: trying to use OpenGL acceleration if it's available, and falling back on P3D when it's not. @library_loaded? :library_name@ will let you know.
 
+<img src="http://s3.amazonaws.com/jashkenas/images/context_free/tree.png" alt="" style="float:right; margin: 0 0 30px 75px" />
+
 h3. Context-Free library
 
-Some initial work has been done on a pure-Ruby context-free library that allows you to sketch along the lines of "Context Free.app":http://contextfreeart.org, and "Algorithm Ink":http://azarask.in/projects/algorithm-ink. Details available at the "context_free project page":http://wiki.github.com/jashkenas/context_free.
+Some initial work has been done on a pure-Ruby context-free library that allows you to sketch along the lines of "Context Free.app":http://contextfreeart.org, or "Algorithm Ink":http://azarask.in/projects/algorithm-ink. Details available at the "context_free project page":http://wiki.github.com/jashkenas/context_free. To use it, download the "context_free.rb" library, and place it in "library/context_free". It allows you to define a set of rules that call one another probabilistically while transforming a set of reference values that are used for drawing -- fractals, essentially.
 
 h3. Cautionary Notes
 
