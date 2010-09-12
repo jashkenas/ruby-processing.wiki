@@ -26,4 +26,9 @@ win = javax.swing.JFrame.new('A Window')
 win.set_visible(true)
 </pre>
 
-To gain access to java classes stored in jar files, simply require the jar.
+To gain access to java classes stored in jar files, simply require the jar. To load java classes into your namespace, you can @import@ them:
+
+<pre>
+  import "com.giganticorp.audio.AudioAnalyzer"
+  analyzer = AudioAnalyzer.new
+</pre>
