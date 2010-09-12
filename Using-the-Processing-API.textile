@@ -1,8 +1,6 @@
 All of the Processing methods, as explained in the "Processing Language API":http://processing.org/reference/index_ext.html, are available as instance methods on your Processing::App. (frame_rate, ellipse, and the 158 others.) This makes it easy as pie to use them within your sketch.
 
-<pre>
-require 'ruby-processing'
-
+<pre> 
 class Sketch < Processing::App
   def setup
     color_mode RGB, 1.0
