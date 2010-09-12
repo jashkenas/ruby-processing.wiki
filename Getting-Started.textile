@@ -35,9 +35,9 @@ end
 MySketch.new :title => "My Sketch", :width => 800, :height => 600
 </pre>
 
-h2. Automatically Reload your Sketch with script/watch
+h2. Automatically Reload your Sketch with @script/watch@
 
-@script/watch path/to/sketch.rb@ will keep an eye the source file of your sketch. Whenever you save a change to it, it'll reload your running sketch, so you can try out your ideas quickly.
+@script/watch@ will keep an eye the source file of your sketch. Whenever you save a change to it, it'll reload your running sketch, so you can try out your ideas quickly.
 
 h2. Sliders!
 
