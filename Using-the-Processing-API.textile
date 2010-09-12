@@ -59,4 +59,9 @@ data.each do |datum|
   bubbles << Bubble.new(*values) 
 end</code></pre>
 
+<pre><code>bubbles = load_strings("data.txt").each do |line|
+  values = line.split(",").map{|num| num.to_f }
+  Bubble.new(*values) 
+end</code></pre>
+
 If you feel moved to push some of the samples even more towards the Ruby way, those contributions are warmly welcomed.
