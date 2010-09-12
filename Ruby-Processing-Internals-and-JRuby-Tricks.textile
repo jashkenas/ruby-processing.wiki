@@ -7,9 +7,11 @@ Inside the @lib@ folder of the Ruby-Processing source, you'll find a few directo
 * @core@ holds the core Java .jar files that Ruby-Processing depends on, a complete jar of JRuby and Processing's @core.jar@. They are both signed, in order to facilitate easy applet exports. I'm afraid that Ruby-Processing takes advantage of a some of Java's reflection capabilities, which won't run in an unsigned applet.
 * @templates@ holds empty templates for use when generating applets, applications, or when creating a blank sketch.
 * @ruby-processing@ is the belly of the beast. It contains the @Processing::App@ itself, the runners, and the exporters.
-** One
-** Two
-** Three
+** @app.rb@ provides the @Processing::App@ that you inherit from when you write a Ruby-Processing sketch. It takes care to try and map the many Processing methods, static methods and fields to accessible constructs in idiomatic Ruby. It provides methods for loading Processing libraries and Ruby libraries into your sketch. It knows how to display a Ruby-Processing sketch in a window, in a full-screen context, or in a browser applet.
+** @runner.rb@ is the class that executes all of the @rp5@ commands. All calls to @rp5@ begin by going through the @Processing::Runner@ in a vanilla Ruby process, before being replaced by the Java process that will run one of the scripts in the @lib/runners@ folder via JRuby. In that folder, you can find runners for the @run@, @live@, and @watch@ commands.
+** The @exporters@ folder contains all the classes needed to export Ruby-Processing sketches.
+
+h3. JRuby's Guts
 
 For a fuller description of JRuby internals, take a look at "JRuby Internal Design":http://wiki.jruby.org/wiki/JRuby_Internal_Design, but here's a brief overview:
 
