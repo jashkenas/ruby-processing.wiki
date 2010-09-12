@@ -3,7 +3,11 @@
 </div>
 
 <div style="font-size: 150%; padding: 20px 0 20px 0;">
-"Download It!":http://github.com/jashkenas/ruby-processing/zipball/master
+
+<pre style="font-size:60%; width: 240px;">
+# Grab It!
+sudo gem install ruby-processing
+</pre>
 
 [[Getting Started]]
 
