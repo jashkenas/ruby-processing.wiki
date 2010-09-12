@@ -18,6 +18,7 @@ _Applets may take a little while to load: some patience, please._
 * "Sand Traveler":http://fiercefrontiers.com/applets/sand_traveler/: More Tarbell.
 * "Sand Traveler 1.0":http://fiercefrontiers.com/applets/sand_traveler_one_dot_oh/: Same code, using Ruby-Processing 1.0; check the speedup!
 * "Contextual Tree":http://fiercefrontiers.com/applets/contextual_tree/
+* "Animated Saucer":http://myweb.tiscali.co.uk/monkstone/ruby-saucer/ruby-saucer.html/: Animated Flying Saucer Image
 
 h2. Applications
 
