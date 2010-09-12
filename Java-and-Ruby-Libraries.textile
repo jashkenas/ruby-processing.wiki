@@ -16,5 +16,6 @@ end
 Which can be used to make some pretty glowing flocking business.
 
 !http://s3.amazonaws.com/jashkenas/images/hawking.png!
+(Question: how do you obtain this glow effect?)
 
 There's also a way to check if a library has been successfully loaded, so you can conditionally enable bits of your app that need certain libraries. For example: trying to use OpenGL acceleration if it's available, and falling back on P3D when it's not. @library_loaded? :library_name@ will let you know.
