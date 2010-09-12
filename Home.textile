@@ -16,6 +16,8 @@ sudo gem install ruby-processing
 
 [[Java and Ruby Libraries]]
 
+[[Sketching with Ruby-Processing]]
+
 [[Sketch Watching and Live Coding]]
 
 [[Exporting Applets and Applications]]
