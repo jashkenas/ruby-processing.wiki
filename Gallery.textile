@@ -3,8 +3,9 @@ This gallery is for sharing what's possible with Ruby-Processing. If you're work
 h2. Projects
 
 * "Bennington Bookmarks":http://bookmarks.bennington.edu/index.html: An impressive example of UI work and database integration)
-* "Obama's Buzz":http://www.flickr.com/photos/epiphanizer/sets/72157608705277527/
 * "pARP":http://saaientist.blogspot.com/2009/01/to-find-structural-variation-look-at.html: A DNA visualization and analysis application)
+* "Stalagmites":http://davidguttman.com/stalagmites
+* "Obama's Buzz":http://www.flickr.com/photos/epiphanizer/sets/72157608705277527/
 * "Gravity Simulator":http://git.oss.semanticgap.com/gravity_sim.git/
 * "Various scripts":http://github.com/TomK32/ruby-processing-samples: by Thomas R. Koll
 
