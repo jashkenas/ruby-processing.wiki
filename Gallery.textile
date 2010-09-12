@@ -1,5 +1,13 @@
 This gallery is for sharing what's possible with Ruby-Processing. If you're working on something, feel free to add a link to it here.
 
+h2. Projects
+
+<big>
+* "Bennington Bookmarks":http://bookmarks.bennington.edu/index.html (An impressive example of UI work and database integration)
+* "Obama's Buzz":http://www.flickr.com/photos/epiphanizer/sets/72157608705277527/
+* "pARP":http://saaientist.blogspot.com/2009/01/to-find-structural-variation-look-at.html (A DNA visualization and analysis application)
+</big>
+
 h2. Web Applets
 
 _Applets may take a little while to load: some patience, please._
@@ -19,12 +27,4 @@ h2. Applications
 * "Sand Traveler":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/Sand%20Traveler.zip
 * "A Face for Stephen Hawking":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/A%20Face%20for%20Stephen%20Hawking.zip
 * "A Face For Richie Hawtin {remix}":http://s3.amazonaws.com/giles/ruby_processing_hawking_remix/A%20Face%20for%20Richie%20Hawtin.app.zip
-</big>
-
-h2. Projects
-
-<big>
-* "Bennington Bookmarks":http://bookmarks.bennington.edu/index.html (An impressive example of UI work and database integration)
-* "Obama's Buzz":http://www.flickr.com/photos/epiphanizer/sets/72157608705277527/
-* "pARP":http://saaientist.blogspot.com/2009/01/to-find-structural-variation-look-at.html (A DNA visualization and analysis application)
 </big>
