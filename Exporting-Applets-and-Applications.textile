@@ -13,7 +13,7 @@ Most Ruby-Processing sketches can be exported as Java applets, to be viewed on t
 Sketch.new :width => 700, :height => 500, :title => "Hey, I'm on the Web."
 </pre>
 
-*Stumbling Block:* Applet export is still a bit of a dark art — sketches which use Java Native libraries will not run (apart from OpenGL), due to applets' security restrictions.
+*Stumbling Blocks:* Applet export is still a bit of a dark art — sketches which use Java Native libraries will not run (apart from OpenGL), due to applets' security restrictions. Viewing an applet entails loading the JRuby runtime, an ~ 9 MB *.jar* which can take a while to download.
 
 Check out the [[Gallery]] for some live applets.
 
