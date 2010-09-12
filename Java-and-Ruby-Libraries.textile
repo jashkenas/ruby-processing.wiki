@@ -13,7 +13,7 @@ class Sketch < Processing::App
 end
 </pre>
 
-Which can be used to make some pretty glowing flocking buisness.
+Which can be used to make some pretty glowing flocking business.
 
 !http://s3.amazonaws.com/jashkenas/images/hawking.png!
 
