@@ -1,4 +1,4 @@
-All that you need to get *Ruby-Processing* going is Ruby and Java, and your machine probably came with both of those. Then, naturally, you'll need to get your hands on Ruby-Processing itself. It's available as a Ruby Gem:
+All that you need to get *Ruby-Processing* going is Ruby (1.8 or 1.9) and Java (1.5 or 1.6), and your machine probably came with both of those baked-in. Then, naturally, you'll need to get your hands on Ruby-Processing itself. It's available as a Ruby Gem:
 
 <pre>
 sudo gem install ruby-processing
