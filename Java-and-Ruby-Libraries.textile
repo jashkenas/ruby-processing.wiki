@@ -13,7 +13,7 @@ class Sketch < Processing::App
 end
 </pre>
 
-Which can be used to make some pretty glowing flocking business. The glow is a freely configurable ability of OPENGL, using the method @gl_blend_func@: "Full code":http://ashkenas.com/codework/a_face_for_stephen_hawking.html
+Which can be used to make some pretty glowing flocking business. The glow is a freely configurable ability of OPENGL, using the method @gl_blend_func@. "Full code":http://ashkenas.com/codework/a_face_for_stephen_hawking.html
 
 !http://s3.amazonaws.com/jashkenas/images/hawking.png!
 
