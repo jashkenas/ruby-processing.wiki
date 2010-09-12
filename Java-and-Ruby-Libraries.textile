@@ -1,0 +1,1 @@
+Ruby-Processing can load a whole mess o' libraries. From pure-Java libraries, to hybrid Java-C native libs, to pure-Ruby ones, you can get them to work pretty well.
