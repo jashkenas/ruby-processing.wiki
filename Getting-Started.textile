@@ -1,4 +1,4 @@
-All that you need to get Ruby-Processing going is a working install of JRuby. You can "download it here":http://dist.codehaus.org/jruby/. Unzip it, stash it someplace safe, and make sure that it's accessible somewhere in your @PATH@. For example:
+All that you need to get *Ruby-Processing* going is a working install of *JRuby*. You can "download it here":http://dist.codehaus.org/jruby/. Unzip it, stash it someplace safe, and make sure that it's accessible somewhere in your @PATH@. For example:
 
 <pre>
 # In your ~/.bash_profile
