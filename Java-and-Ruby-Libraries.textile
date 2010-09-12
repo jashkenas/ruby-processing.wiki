@@ -1,13 +1,12 @@
-*Ruby-Processing* can load a whole mess o' libraries. From pure-Java libraries, to hybrid Java-C native libs, to pure-Ruby ones, you can get them to work pretty well. For libraries that use Java (including native libs), use the class method @load_java_library "my_lib"@. This will look in the directory @library/my_lib@, and load in all of the .jars and native files that it can find. If you have a Ruby library that you'd like to load, use the class method @load_ruby_library "ruby_lib"@. This will load a ruby file of the same name as the directory: @library/ruby_lib/ruby_lib.rb@. So, all together now, an example that loads both *OpenGL* and the *Boids* algorithmic flocking library would look like this:
+*Ruby-Processing* can load a whole mess o' libraries. From pure-Java libraries, to hybrid Java-C native libs, to pure-Ruby ones, you can make them all get along. Use the class method @load_library "my_lib"@. This will look in the directory @library/my_lib@, and load in the Java or Ruby library that it finds by that name. So, all together now, an example that loads both *OpenGL* and the *Boids* algorithmic flocking library would look like this:
 
 <pre>
 require 'ruby-processing'
 
 class Sketch < Processing::App
-  load_java_library :opengl
+  load_libraries :opengl, :boids
   # We need the OpenGL classes to be included here.
   include_package "processing.opengl"
-  load_ruby_library :boids
 
   # Code goes here . . .
 end
