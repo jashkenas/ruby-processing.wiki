@@ -3,7 +3,7 @@
 </div>
 
 <div style="font-size: 150%;">
-"Download It!":http://github.com/jashkenas/ruby-processing/tarball/master
+"Download It!":http://github.com/jashkenas/ruby-processing/zipball/master
 
 [[Getting Started]]
 
