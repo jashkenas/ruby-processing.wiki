@@ -24,5 +24,7 @@ sudo gem install ruby-processing
 
 [[Gallery]]
 
+[[Ruby-Processing Internals and JRuby Tricks]] 
+
 [[Other Resources]]
 </div>
