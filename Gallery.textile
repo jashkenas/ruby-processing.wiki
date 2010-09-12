@@ -19,3 +19,7 @@ h2. Mac Applications
 </big>
 
 h2. Projects
+
+<big>
+* "Bennington Bookmarks":http://bookmarks.bennington.edu/index.html (An impressive example of UI work and database integration)
+</big>
