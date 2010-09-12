@@ -6,7 +6,8 @@ All of the Processing methods, as explained in the "Processing Language API":htt
 def setup
   color_mode RGB, 1.0
   frame_rate 30
-  fill 0.8
+  fill 0.8, 0.6
+  smooth
 end
 
 def draw
