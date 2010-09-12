@@ -1,12 +1,14 @@
-All that you need to get *Ruby-Processing* going is Ruby and Java, and your machine probably came with both of those. Then, naturally, you'll need to get your hands on Ruby-Processing itself. Download the "cutting-edge version":http://github.com/jashkenas/ruby-processing/zipball/master. Unzip that and keep it ready-to-hand. It's easiest to sketch by storing your projects inside of the Ruby-Processing folder. The release comes with a variety of samples that you can run:
+All that you need to get *Ruby-Processing* going is Ruby and Java, and your machine probably came with both of those. Then, naturally, you'll need to get your hands on Ruby-Processing itself. It's available as a Ruby Gem:
 
 <pre>
-cd /path/to/ruby-processing
+sudo gem install ruby-processing
+</pre>
 
-script/open samples/jwishy.rb
+Ruby-Processing provides you with the @rp5@ command, which is what you'll use to run all the Ruby-Processing commands. Try typing @rp5 --help@ to get a brief overview of the options. If you're ready to try out an example, then let's get started by unpacking the folder of samples so that you can examine and run them. Go to a folder where you'd like to store the samples, and type:
 
-# Or, if you're on windows:
-ruby script/open.rb samples/jwishy.rb
+<pre>
+rp5 unpack samples
+rp5 run samples/jwishy.rb
 </pre>
 
 And voilà.
@@ -15,7 +17,7 @@ And voilà.
 
 h2. Making Your Own
 
-Because every sketch has a @setup@ method, called once at the start, and a @draw@ method, called continuously as it animates; Ruby-Processing includes a sketch generator to get you started on the right foot with the proper (minimal) boilerplate. Using @script/generate my_sketch 800 600@, will generate a Processing::App that's 800 by 600 pixels in size, and just displays a blank window. The generated @my_sketch.rb@ will look like:
+Because every sketch has a @setup@ method, called once at the start, and a @draw@ method, called continuously as it animates; Ruby-Processing includes a sketch creator to get you started on the right foot with the proper (minimal) boilerplate. Using @rp5 create my_sketch 800 600@, will generate a Processing::App that's 800 by 600 pixels in size, and just displays a blank window. The generated @my_sketch.rb@ will look like:
 
 <pre>
 require 'ruby-processing'
@@ -35,6 +37,6 @@ end
 MySketch.new :title => "My Sketch", :width => 800, :height => 600
 </pre>
 
-h2. Automatically Reload your Sketch with @script/watch@
+h2. Automatically Reload your Sketch with @rp5 watch@
 
-@script/watch@ will keep an eye the source file of your sketch. Whenever you save a change to it, it'll reload your running sketch, so you can try out your ideas quickly.
+@rp5 watch@ will keep an eye the source file of your sketch. Whenever you save a change to it, it'll reload your running sketch, so you can try out your ideas quickly.
