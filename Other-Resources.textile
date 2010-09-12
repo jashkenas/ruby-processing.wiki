@@ -9,3 +9,5 @@ There's now a forum, kindly provided by the Processing folks. "Come on in and jo
 If you're just learning to code for the first time, Ruby-Processing includes many of the examples from Daniel Shiffman's "Learning Processing":http://www.learningprocessing.com/, an introductory textbook.
 
 A very simple Textmate Bundle was created to run directly your ruby processing project in textmate : "link":http://github.com/tibastral/ruby-processing-tmbundle
+
+Alternatively install the jEdit community download "rp5.xml" commando file (create/run/watch/app/applet) from within the jEdit ide/editor.
