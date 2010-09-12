@@ -12,7 +12,7 @@ _Applets may take a little while to load: some patience, please._
 * "Contextual Tree":http://fiercefrontiers.com/applets/contextual_tree/
 </big>
 
-h2. Mac Applications
+h2. Applications
 
 <big>
 * "Binary Ring":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/Binary%20Ring.zip
