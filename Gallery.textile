@@ -11,7 +11,7 @@ h2. Projects
 
 h2. Web Applets
 
-_Applets may take a little while to load: some patience, please._
+_Applets may take a little while to load: they include the ~10 megabyte JRuby library._
 
 * "WishyWorm":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/jwishy/index.html: The Ubiquitous Wishyworm
 * "Binary Ring":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/binary_ring/index.html: A repurposed Jared Tarbell piece.
