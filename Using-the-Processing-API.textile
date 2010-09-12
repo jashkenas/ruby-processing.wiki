@@ -18,3 +18,47 @@ end
 Many methods that you might expect to find under their Processing names will be available by more Rubyish monikers. "keyPressed" becomes "key_pressed?", for instance. And some things are better done with regular Ruby than with Processing; instead of using @load_strings("file.txt")@ to read in a file, consider @File.readlines("file.txt")@.
 
 Because of this method madness, Processing::Apps have a convenience method for searching through them. @$app.find_method("ellipse")@ will return a list of the method names that may match what you're looking for: "ellipse", "ellipseMode", and "ellipse_mode".
+
+h2. Transliteration vs. Translation
+
+While Ruby-Processing will eventually support all of the APIs of the Processing language, in order to experience the best of both worlds we strongly recommend use of Ruby idioms whenever and wherever possible. 
+
+Doing so not only makes your Ruby-Processing based sketches clearer (and less verbose) to Rubyists, but also lets you take advantage of the power of Ruby's language facilities.
+
+For example,  if the Processing code was:
+<pre><code>// Each line is split into an array of String
+String[] values = split(line, ",");</code></pre>
+
+Though it could be translated like so:
+<pre><code>values = split(line, ",")</code></pre>
+
+Might be better written:
+<pre><code>values = line.split(",")</code></pre>
+
+Another example. If the original Processing code was:
+<pre><code>// code snippet from example 18-3 
+// of Learning Processing by Daniel Shiffman
+String[] data = loadStrings("data.txt");
+bubbles = new Bubble[data.length]; 
+for (int i = 0; i < bubbles.length; i++) {
+  float[] values = float(split(data[i], ",")); 
+  bubbles[i] = new Bubble(values[0], values[1], values[2]); 
+}</code></pre>
+
+A literal translation in Ruby-Processing would be only slightly less clunky:
+<pre><code>data = loadStrings("data.txt")
+bubbles = Array.new(data.length)
+for i in 0 .. bubbles.length - 1 do
+  values = float(split(data[i], ","))
+  bubbles[i] = Bubble.new(values[0], values[1], values[2]) 
+end</code></pre>
+
+Ruby-fying the code above, gives you:
+<pre><code>data = load_strings("data.txt")      # Or: File.read("data/data.txt")
+bubbles = []
+data.each do |datum|
+  values = float(datum.split(","))   # Or: datum.split(",").collect{ |n| n.to_f }
+  bubbles << Bubble.new(*values) 
+end</code></pre>
+
+The sample sketches bundled with Ruby-Processing are transliterated from original Processing language based sketches. This was done on purpose so as not to throw off users who are new to Processing and are following the illustrations from the "Processing":http://processing.org/learning/ website or the examples from the book: "Learning Processing":http://www.learningprocessing.com/examples/
