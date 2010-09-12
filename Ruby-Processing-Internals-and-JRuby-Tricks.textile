@@ -5,12 +5,11 @@ Ruby-Processing uses regular Ruby for generating sketches, exporting application
 Inside the @lib@ folder of the Ruby-Processing source, you'll find a few directories: 
 
 * @core@ holds the core Java .jar files that Ruby-Processing depends on, a complete jar of JRuby and Processing's @core.jar@. They are both signed, in order to facilitate easy applet exports. I'm afraid that Ruby-Processing takes advantage of a some of Java's reflection capabilities, which won't run in an unsigned applet.
-
 * @templates@ holds empty templates for use when generating applets, applications, or when creating a blank sketch.
-
 * @ruby-processing@ is the belly of the beast. It contains the @Processing::App@ itself, the runners, and the exporters.
-
 ** One
+** Two
+** Three
 
 For a fuller description of JRuby internals, take a look at "JRuby Internal Design":http://wiki.jruby.org/wiki/JRuby_Internal_Design, but here's a brief overview:
 
