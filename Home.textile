@@ -13,6 +13,8 @@ h4. _(now with Processing 1.0)_
 
 [[Java and Ruby Libraries]]
 
+[[Control Panel]]
+
 [[Live Coding]]
 
 [[Ruby-Processing on the Web]]
