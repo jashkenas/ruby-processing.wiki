@@ -30,3 +30,5 @@ And you must also copy the gemspecs
 > cp -rf /usr/local/jruby/lib/ruby/gems/1.8/specifications vendor/specifications
 
 Now just require your Rubygems as you normally would
+
+<pre><code>require 'activerecord'</code></pre>
