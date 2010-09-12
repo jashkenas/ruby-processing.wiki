@@ -18,7 +18,7 @@ And voilà.
 
 h2. Making Your Own
 
-Because every sketch has a setup method, called once at the start, and a draw method, called continuously as it animates; Ruby-Processing includes a sketch generator to get you started on the right foot with the proper (minimal) boilerplate. Using @script/generate my_sketch 800 600@, will generate a Processing::App that's 800 by 600 pixels in size, and just displays a blank window. @my_sketch.rb@ will look like:
+Because every sketch has a setup method, called once at the start, and a draw method, called continuously as it animates; Ruby-Processing includes a sketch generator to get you started on the right foot with the proper (minimal) boilerplate. Using @script/generate my_sketch 800 600@, will generate a Processing::App that's 800 by 600 pixels in size, and just displays a blank window. The generated @my_sketch.rb@ will look like:
 
 <pre>
 require 'ruby-processing'
