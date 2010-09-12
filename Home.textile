@@ -3,6 +3,8 @@
 </div>
 
 <div style="font-size: 150%;">
+"Download It!":http://github.com/jashkenas/ruby-processing/tarball/master
+
 [[Getting Started]]
 
 [[Using the Processing API]]
