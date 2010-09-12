@@ -14,7 +14,16 @@ For a fuller description of JRuby internals, take a look at "JRuby Internal Desi
 
 * JRuby runs with a JIT mode that will compile interpreted calls after 20 runs through the interpreter.
 
-
+* JRuby 1.0 is very, very close to 100% compatible with the Ruby language. Any libraries that are pure-Ruby and stay away from POSIX-only functions or platform-specific features are generally compatible with JRuby.
 
 
 h2. JRuby Tricks & Tips
+
+Ruby-Processing already does a @require 'java'@ for you, which gives you access to many of the core Java libraries from Ruby-space. For example, it allows you to refer to namespaced java classes by their full paths. The following code pops open a Swing window:
+
+<pre>
+win = javax.swing.JFrame.new('A Window')
+win.set_visible(true)
+</pre>
+
+To gain access to java classes stored in jar files, simply require the jar.
