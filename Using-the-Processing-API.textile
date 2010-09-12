@@ -16,3 +16,5 @@ end
 
 P = Sketch.new(:width => 600, :height => 600, :title => "Triangle Madness")
 </pre>
+
+Because of this method madness, Processing::Apps have a convenience method for searching through them. @app.find_method("ellipse")@ will return a list of the method names that may match what you're looking for: @["ellipse", "ellipseMode", "ellipse_mode"]@
