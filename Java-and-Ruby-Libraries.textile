@@ -18,6 +18,10 @@ Which can be used to make some pretty glowing flocking business. The glow is a f
 
 There's also a way to check if a library has been successfully loaded, so you can conditionally enable bits of your app that need certain libraries. For example: trying to use OpenGL acceleration if it's available, and falling back on P3D when it's not. @library_loaded? :library_name@ will let you know.
 
+h3. Context-Free library
+
+Some initial work has been done on a context-free library that allows you to sketch along the lines of "Context Free.app":http://contextfreeart.org, and "Algorithm Ink":http://azarask.in/projects/algorithm-ink. Details available at the "context_free project page":http://wiki.github.com/jashkenas/context_free.
+
 h3. Cautionary Notes
 
 Simply loading in the code for a library via @load_library@ may not be enough to actually import the library's classes into your namespace. For some libraries, such as *Minim*, you'll want to import the package as well (as you would in Java):
