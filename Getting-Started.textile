@@ -4,3 +4,5 @@ All that you need to get *Ruby-Processing* going is a working install of *JRuby*
 # In your ~/.bash_profile
 export PATH=$PATH:/path/to/jruby/bin
 </pre>
+
+And then, naturally, you'll need to get your hands on Ruby-Processing itself. Download either "the latest release from this page":http://the-shoebox.org/apps/44, or the "cutting-edge version":http://github.com/jashkenas/ruby-processing/tarball/master.
