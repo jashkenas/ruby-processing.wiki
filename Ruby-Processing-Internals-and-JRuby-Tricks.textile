@@ -32,3 +32,5 @@ To gain access to java classes stored in jar files, simply require the jar. To l
   import "com.giganticorp.audio.AudioAnalyzer"
   analyzer = AudioAnalyzer.new
 </pre>
+
+All Java camel-cased method names on imported classes will become available to you as their Ruby underscored counterparts, so @clapHandsIfHappy@ => @clap_hands_if_happy@
