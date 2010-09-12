@@ -2,7 +2,9 @@
 !http://s3.amazonaws.com/jashkenas/images/ruby.jpg!
 </div>
 
-<div style="font-size: 150%;">
+h4. _(now with Processing 1.0)_
+
+<div style="font-size: 150%; padding-top: 20px;">
 "Download It!":http://github.com/jashkenas/ruby-processing/zipball/master
 
 [[Getting Started]]
