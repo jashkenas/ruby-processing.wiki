@@ -18,4 +18,4 @@ end
 Sketch.new(:width => 600, :height => 600, :title => "Triangles Gone Wild")
 </pre>
 
-Because of this method madness, Processing::Apps have a convenience method for searching through them. @app.find_method("ellipse")@ will return a list of the method names that may match what you're looking for: "ellipse", "ellipseMode", and "ellipse_mode".
+Because of this method madness, Processing::Apps have a convenience method for searching through them. @$app.find_method("ellipse")@ will return a list of the method names that may match what you're looking for: "ellipse", "ellipseMode", and "ellipse_mode".
