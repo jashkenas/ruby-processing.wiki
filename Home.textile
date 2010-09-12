@@ -12,6 +12,6 @@
 [[Other Resources]]
 </div>
 
-<div style="margin-top: 20px;">
+<div style="padding-top: 20px;">
 !http://s3.amazonaws.com/jashkenas/images/ruby.jpg!
 </div>
