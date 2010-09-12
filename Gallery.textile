@@ -10,7 +10,7 @@ h2. Projects
 * "Various scripts":http://github.com/TomK32/ruby-processing-samples: by Thomas R. Koll
 * "WeathRb":http://github.com/ih57452/WeathRb/tree/master: A weather radar data viewer.
 * "JRmidi":http://gist.github.com/189610: basic MIDI I/O-class with examples here:  http://gist.github.com/189611 http://gist.github.com/189613
-* "Oskar":http://gist.github.com/7951d652b71b32826bc5 MIDI-driven "VJ"-application /  "Presentation":http://www.world-for-fun.de/oskar/visualSynth.pdf - homage to Oskar Fischinger, pioneer in "visual music"
+* "Oskar":http://gist.github.com/251981 MIDI-driven "VJ"-application /  "Presentation":http://www.world-for-fun.de/oskar/visualSynth.pdf - homage to Oskar Fischinger, pioneer in "visual music"
 
 h2. Web Applets
 
