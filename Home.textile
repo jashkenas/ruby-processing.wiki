@@ -4,7 +4,7 @@
 
 h4. _(now with Processing 1.0)_
 
-<div style="font-size: 150%; padding-top: 20px;">
+<div style="font-size: 150%; padding: 20px 0 20px 0;">
 "Download It!":http://github.com/jashkenas/ruby-processing/zipball/master
 
 [[Getting Started]]
@@ -23,3 +23,5 @@ h4. _(now with Processing 1.0)_
 
 [[Other Resources]]
 </div>
+
+h4. _(I've started porting "the examples from 'Learning Processing'":http://www.learningprocessing.com/examples/ over to Ruby-Processing. If you'd like to help with this endeavor, especially by adding code with comments to help ease the transition to Ruby, please fork and port away. Many thanks.)_
