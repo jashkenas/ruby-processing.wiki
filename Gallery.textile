@@ -3,11 +3,14 @@ This gallery is for sharing what's possible with Ruby-Processing. If you're work
 h2. Web Applets
 
 * "WishyWorm":http://fiercefrontiers.com/applets/jwishy/
-* "Binary Ring":http://fiercefrontiers.com/applets/binary_ring/
-* "Sand Traveler":http://fiercefrontiers.com/applets/sand_traveler/
+* "Binary Ring":http://fiercefrontiers.com/applets/binary_ring/ (A repurposed Jared Tarbell piece.)
+* "Sand Traveler":http://fiercefrontiers.com/applets/sand_traveler/ (More Tarbell.)
 * "Contextual Tree":http://fiercefrontiers.com/applets/contextual_tree/
-* "A Face for Stephen Hawking":http://fiercefrontiers.com/applets/a_face_for_stephen_hawking/ (Uses a lot of libraries. Takes a while to load.)
+* "Sounder":http://fiercefrontiers.com/applets/sounder/ (A demonstration of using the Minim library to read microphone input.)
 
 h2. Mac Applications
+* "Binary Ring":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/Binary%20Ring.app
+* "Sand Traveler":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/Sand%20Traveler.app
+* "A Face for Stephen Hawking":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/A%20Face%20for%20Stephen%20Hawking.app
 
 h2. Projects
