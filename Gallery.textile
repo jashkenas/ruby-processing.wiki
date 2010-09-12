@@ -6,7 +6,7 @@ h2. Web Applets
 * "WishyWorm":http://fiercefrontiers.com/applets/jwishy/
 * "Binary Ring":http://fiercefrontiers.com/applets/binary_ring/ (A repurposed Jared Tarbell piece.)
 * "Sand Traveler":http://fiercefrontiers.com/applets/sand_traveler/ (More Tarbell.)
-* "Sand Traveler 1.0":http://fiercefrontiers.com/applets/sand_traveler_one_dot_oh/ (Same code, using Ruby-Processing 1.0 (check the speedup!))
+* "Sand Traveler 1.0":http://fiercefrontiers.com/applets/sand_traveler_one_dot_oh/ (Same code, using Ruby-Processing 1.0; check the speedup!)
 * "Contextual Tree":http://fiercefrontiers.com/applets/contextual_tree/
 </big>
 
