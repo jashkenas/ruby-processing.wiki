@@ -1,3 +1,7 @@
+<div style="float: right;">
+!http://s3.amazonaws.com/jashkenas/images/ruby.jpg!
+</div>
+
 <div style="font-size: 150%;">
 [[Getting Started]]
 
@@ -10,8 +14,4 @@
 [[Ruby-Processing on the Web]]
 
 [[Other Resources]]
-</div>
-
-<div style="padding-top: 20px;">
-!http://s3.amazonaws.com/jashkenas/images/ruby.jpg!
 </div>
