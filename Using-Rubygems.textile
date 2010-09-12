@@ -10,8 +10,7 @@ Assuming that you have put JRuby in /usr/local/jruby all gems will install to /u
 
 Now, in your sketch add the following lines before you want to require a Rubygem library:
 
-<pre><code>
-require 'rubygems'
+<pre><code>require 'rubygems'
 Gem.clear_paths
 ENV['GEM_HOME'] = File.join(Dir.pwd, 'vendor')
 ENV['GEM_PATH'] = File.join(Dir.pwd, 'vendor')
