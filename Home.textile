@@ -30,7 +30,7 @@ sudo gem install ruby-processing
 
 <pre style="font-size:60%; width: 320px;">
 CODE WANTED:
-* Make gem vendoring seamless with load_library
+make gem vendoring seamless with load_library
 </pre>
 
 </div>
