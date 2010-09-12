@@ -3,6 +3,8 @@ All that you need to get *Ruby-Processing* going is Ruby and Java, and your mach
 <pre>
 cd /path/to/ruby-processing
 script/open samples/jwishy.rb
+# Or, if you're on windows:
+ruby script/open.rb samples/jwishy.rb
 </pre>
 
 And voilà.
