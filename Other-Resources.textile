@@ -1,1 +1,3 @@
 All of the core Processing methods are available in Ruby-Processing, often in the standard Ruby under_score_fashion. So, the "Processing API":http://processing.org/reference/index_ext.html is a good place to start.
+
+Processing has a wealth of pure-Java libraries for PDF export, video, audio, OpenGL graphics, animation, typography, physics, raytracing, and many others. You can find them at the "Processing Libraries Page":http://processing.org/reference/index_ext.html, and download them and drop them into your @library@ folder.
