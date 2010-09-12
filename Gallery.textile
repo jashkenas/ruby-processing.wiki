@@ -23,4 +23,5 @@ h2. Projects
 
 <big>
 * "Bennington Bookmarks":http://bookmarks.bennington.edu/index.html (An impressive example of UI work and database integration)
+* "Obama's Buzz":http://www.flickr.com/photos/epiphanizer/sets/72157608705277527/
 </big>
