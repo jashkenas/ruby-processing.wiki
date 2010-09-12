@@ -1,4 +1,4 @@
-All that you need to get *Ruby-Processing* going is Ruby and Java, and your machine probably came with both of those. Then, naturally, you'll need to get your hands on Ruby-Processing itself. Download the "cutting-edge version":http://github.com/jashkenas/ruby-processing/tarball/master. Unzip that and keep it ready-to-hand. It's easiest to sketch by storing your projects inside of the Ruby-Processing folder. The release comes with a variety of samples that you can run:
+All that you need to get *Ruby-Processing* going is Ruby and Java, and your machine probably came with both of those. Then, naturally, you'll need to get your hands on Ruby-Processing itself. Download the "cutting-edge version":http://github.com/jashkenas/ruby-processing/zipball/master. Unzip that and keep it ready-to-hand. It's easiest to sketch by storing your projects inside of the Ruby-Processing folder. The release comes with a variety of samples that you can run:
 
 <pre>
 cd /path/to/ruby-processing
