@@ -5,7 +5,7 @@ All that you need to get *Ruby-Processing* going is a working install of *JRuby*
 export PATH=$PATH:/path/to/jruby/bin
 </pre>
 
-And then, naturally, you'll need to get your hands on Ruby-Processing itself. Download either "the latest release from this page":http://the-shoebox.org/apps/44, or the "cutting-edge version":http://github.com/jashkenas/ruby-processing/tarball/master. Unzip that and keep it ready-to-hand. It's easiest to sketch by keeping your projects inside of the Ruby-Processing folder. The release comes with a variety of samples that you can run:
+And then, naturally, you'll need to get your hands on Ruby-Processing itself. Download either "the latest release from this page":http://the-shoebox.org/apps/44, or the "cutting-edge version":http://github.com/jashkenas/ruby-processing/tarball/master. Unzip that and keep it ready-to-hand. It's easiest to sketch by storing your projects inside of the Ruby-Processing folder. The release comes with a variety of samples that you can run:
 
 <pre>
 cd /path/to/ruby-processing
