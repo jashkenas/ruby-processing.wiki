@@ -10,3 +10,5 @@
 [[Ruby-Processing on the Web]]
 
 [[Other Resources]]
+
+!http://s3.amazonaws.com/jashkenas/images/ruby.jpg!
