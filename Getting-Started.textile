@@ -36,7 +36,3 @@ end
 
 MySketch.new :title => "My Sketch", :width => 800, :height => 600
 </pre>
-
-h2. Automatically Reload your Sketch with @rp5 watch@
-
-@rp5 watch@ will keep an eye on the source file of your sketch. Whenever you save a change to it, it'll reload your running sketch, so you can try out your ideas quickly.
