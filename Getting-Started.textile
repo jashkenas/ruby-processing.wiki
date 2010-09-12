@@ -38,20 +38,3 @@ MySketch.new :title => "My Sketch", :width => 800, :height => 600
 h2. Automatically Reload your Sketch with @script/watch@
 
 @script/watch@ will keep an eye the source file of your sketch. Whenever you save a change to it, it'll reload your running sketch, so you can try out your ideas quickly.
-
-h2. Sliders!
-
-Inspired by Nodebox, Ruby-Processing provides a way to control the instance variables of your sketch with sliders. Doing:
-
-<pre>
-class SliderTest < Processing::App
-  has_slider :alpha
-  has_slider :quantity, 0..100
-
-  # Rest of the code follows
-end
-</pre>
-
-Will create a sketch with a control panel for adjusting the value of the @@alpha@ and @@quantity@ instance variables. Alpha will range from 0.0 to 1.0 by default, and quantity's slider will go from 0.0 to 100.0. It looks like this:
-
-!http://s3.amazonaws.com/jashkenas/images/sliders.png!
