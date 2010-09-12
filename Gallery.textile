@@ -6,6 +6,7 @@ h2. Projects
 * "Bennington Bookmarks":http://bookmarks.bennington.edu/index.html (An impressive example of UI work and database integration)
 * "Obama's Buzz":http://www.flickr.com/photos/epiphanizer/sets/72157608705277527/
 * "pARP":http://saaientist.blogspot.com/2009/01/to-find-structural-variation-look-at.html (A DNA visualization and analysis application)
+* "Gravity Simulator":http://git.oss.semanticgap.com/gravity_sim.git/
 </big>
 
 h2. Web Applets
