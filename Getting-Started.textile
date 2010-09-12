@@ -3,4 +3,6 @@ All that you need to get *Ruby-Processing* going is a working install of *JRuby*
 <pre>
 # In your ~/.bash_profile
 export PATH=$PATH:/path/to/jruby/bin
+# Or, alternately:
+ln -s /path/to/jruby/bin/jruby /usr/local/bin/jruby
 </pre>
