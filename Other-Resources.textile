@@ -1,7 +1,7 @@
 All of the core Processing methods are available in Ruby-Processing, often in the standard Ruby under_score_fashion. So, the "Processing API":http://processing.org/reference/index_ext.html is a good place to start.
 
-Processing has a wealth of pure-Java libraries for PDF export, video, audio, OpenGL graphics, animation, typography, physics, raytracing, and many others. You can find them at the "Processing Libraries Page":http://processing.org/reference/libraries/index.html, and download them and drop them into your @library@ folder.
+Processing has a wealth of pure-Java libraries for PDF export, video, audio, OpenGL graphics, animation, typography, physics, raytracing, and many others, several of which come included with Ruby-Processing. You can find the rest at the "Processing Libraries Page":http://processing.org/reference/libraries/index.html, and download them and drop them into your @library@ folder.
 
-To stay up-to-date with Ruby-Processing, as it develops, you can start "watching" it here on GitHub, grab the RSS feed for "cutting-edge developments":http://github.com/feeds/jashkenas/commits/ruby-processing/master, or subscribe to the "RSS for The Shoebox":http://the-shoebox.org/feed.rss, where final releases are regularly posted.
+To stay up-to-date with Ruby-Processing, as it develops, you can start "watching" it here on GitHub, or grab the RSS feed for "cutting-edge developments":http://github.com/feeds/jashkenas/commits/ruby-processing/master.
 
 There's now a forum, kindly provided by the Processing folks. "Come on in and join the conversation.":http://processing.org/discourse/yabb_beta/YaBB.cgi?board=implementations
