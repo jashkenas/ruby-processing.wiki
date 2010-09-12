@@ -8,6 +8,7 @@ h2. Projects
 * "Obama's Buzz":http://www.flickr.com/photos/epiphanizer/sets/72157608705277527/
 * "Gravity Simulator":http://git.oss.semanticgap.com/gravity_sim.git/
 * "Various scripts":http://github.com/TomK32/ruby-processing-samples: by Thomas R. Koll
+* "WeathRb":http://github.com/ih57452/WeathRb/tree/master: A weather radar data viewer.
 
 h2. Web Applets
 
