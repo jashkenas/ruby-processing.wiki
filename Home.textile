@@ -1,1 +1,5 @@
+<div style="font-size: 150%;">
 [[Getting Started]]
+[[Live Coding]]
+[[Java Integration]]
+[[Ruby-Processing on the Web]]
