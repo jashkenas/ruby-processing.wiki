@@ -15,7 +15,7 @@ And voilà.
 
 !http://s3.amazonaws.com/jashkenas/images/jwishy.png!
 
-For a large number of examples from the "Learning Processing":http://learningprocessing.com book, download "Learning Processing with Ruby":http://github.com/jashkenas/learning-processing-with-ruby/zipball/master
+To download a large number of examples from the "Learning Processing":http://learningprocessing.com book, check out "Learning Processing with Ruby":http://github.com/jashkenas/learning-processing-with-ruby
 
 h2. Making Your Own
 
