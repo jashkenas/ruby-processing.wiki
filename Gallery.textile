@@ -7,7 +7,6 @@ h2. Web Applets
 * "Binary Ring":http://fiercefrontiers.com/applets/binary_ring/ (A repurposed Jared Tarbell piece.)
 * "Sand Traveler":http://fiercefrontiers.com/applets/sand_traveler/ (More Tarbell.)
 * "Contextual Tree":http://fiercefrontiers.com/applets/contextual_tree/
-* "Sounder":http://fiercefrontiers.com/applets/sounder/ (A demonstration of using the Minim library to read microphone input.)
 </big>
 
 h2. Mac Applications
