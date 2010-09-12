@@ -9,6 +9,7 @@ h2. Projects
 * "Gravity Simulator":http://git.oss.semanticgap.com/gravity_sim.git/
 * "Various scripts":http://github.com/TomK32/ruby-processing-samples: by Thomas R. Koll
 * "WeathRb":http://github.com/ih57452/WeathRb/tree/master: A weather radar data viewer.
+* "JRmidi":http://gist.github.com/189610: basic MIDI I/O-class with examples here:  http://gist.github.com/189611 http://gist.github.com/189613
 
 h2. Web Applets
 
