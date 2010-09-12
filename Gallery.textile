@@ -17,7 +17,7 @@ _Applets may take a little while to load: they include the ~10 megabyte JRuby li
 * "Binary Ring":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/binary_ring/index.html: A repurposed Jared Tarbell piece.
 * "Sand Traveler":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/sand_traveler/index.html: More Tarbell.
 * "Contextual Tree":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/tree/index.html: Context-Free DSL Demo.
-* "Animated Saucer":http://myweb.tiscali.co.uk/monkstone/ruby-saucer/ruby-saucer.html: Animated Flying Saucer Image
+* "Animated Saucer":http://myweb.tiscali.co.uk/monkstone/animated_saucer/animated_ruby_saucer.html: Animated Flying Saucer
 
 h2. Applications
 
