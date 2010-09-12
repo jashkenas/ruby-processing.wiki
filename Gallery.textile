@@ -2,6 +2,8 @@ This gallery is for sharing what's possible with Ruby-Processing. If you're work
 
 h2. Web Applets
 
+_Applets may take a little while to load: some patience, please._
+
 <big>
 * "WishyWorm":http://fiercefrontiers.com/applets/jwishy/
 * "Binary Ring":http://fiercefrontiers.com/applets/binary_ring/ (A repurposed Jared Tarbell piece.)
