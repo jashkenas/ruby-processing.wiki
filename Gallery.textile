@@ -13,11 +13,10 @@ h2. Web Applets
 
 _Applets may take a little while to load: some patience, please._
 
-* "WishyWorm":http://fiercefrontiers.com/applets/jwishy/
-* "Binary Ring":http://fiercefrontiers.com/applets/binary_ring/: A repurposed Jared Tarbell piece.
-* "Sand Traveler":http://fiercefrontiers.com/applets/sand_traveler/: More Tarbell.
-* "Sand Traveler 1.0":http://fiercefrontiers.com/applets/sand_traveler_one_dot_oh/: Same code, using Ruby-Processing 1.0; check the speedup!
-* "Contextual Tree":http://fiercefrontiers.com/applets/contextual_tree/
+* "WishyWorm":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/jwishy/index.html: The Ubiquitous Wishyworm
+* "Binary Ring":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/binary_ring/index.html: A repurposed Jared Tarbell piece.
+* "Sand Traveler":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/sand_traveler/index.html: More Tarbell.
+* "Contextual Tree":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/tree/index.html: Context-Free DSL Demo.
 * "Animated Saucer":http://myweb.tiscali.co.uk/monkstone/ruby-saucer/ruby-saucer.html: Animated Flying Saucer Image
 
 h2. Applications
