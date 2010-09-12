@@ -1,0 +1,1 @@
+All of the core Processing methods are available in Ruby-Processing, often in the standard Ruby under_score_fashion. So, the "Processing API":http://processing.org/reference/index_ext.html is a good place to start.
