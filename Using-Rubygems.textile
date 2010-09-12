@@ -6,29 +6,16 @@ First, I would recommend installing JRuby itself, then installing all gems that 
 
 > sudo jruby -S gem install gem_name
 
-Assuming that you have put JRuby in /usr/local/jruby all gems will install to /usr/local/jruby/lib/ruby/gems/1.8/gems
+Assuming that you have put JRuby in /usr/local/jruby all gems will install to /usr/local/jruby/lib/ruby/gems/1.8
 
 Now, in your sketch add the following lines before you want to require a Rubygem library:
 
 <pre><code>require 'rubygems'
 Gem.clear_paths
-ENV['GEM_HOME'] = File.join(Dir.pwd, 'vendor')
-ENV['GEM_PATH'] = File.join(Dir.pwd, 'vendor')
+ENV['GEM_HOME'] = '/usr/local/jruby/lib/ruby/gems/1.8'
+ENV['GEM_PATH'] = '/usr/local/jruby/lib/ruby/gems/1.8'
 </code></pre>
 
-This tells Rubygems to ignore all assigned paths and assume that the new path is under 'vendor'.
-Create the vendor directory:
+This tells Rubygems to ignore all assigned paths and assume that the new path JRuby's
 
-> mkdir vendor
-
-Now, copy all JRuby gems into vendor/gems
-
-> cp -rf /usr/local/jruby/lib/ruby/gems/1.8/gems vendor/gems
-
-And you must also copy the gemspecs
-
-> cp -rf /usr/local/jruby/lib/ruby/gems/1.8/specifications vendor/specifications
-
-Now just require your Rubygems as you normally would
-
-<pre><code>require 'activerecord'</code></pre>
+Now just install as many JRuby gems as you would like.
