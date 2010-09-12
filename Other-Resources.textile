@@ -6,4 +6,4 @@ To stay up-to-date with Ruby-Processing, as it develops, you can start "watching
 
 There's now a forum, kindly provided by the Processing folks. "Come on in and join the conversation.":http://processing.org/discourse/yabb_beta/YaBB.cgi?board=implementations
 
-If you're just learning to code for the first time, Ruby-Processing includes many of the examples from Daniel Shiffman's "Learning Processing":http://www.learningprocessing.com/, a
+If you're just learning to code for the first time, Ruby-Processing includes many of the examples from Daniel Shiffman's "Learning Processing":http://www.learningprocessing.com/, an introductory textbook.
