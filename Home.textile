@@ -10,7 +10,8 @@
 [[Ruby-Processing on the Web]]
 
 [[Other Resources]]
+</div>
 
-<div style="width: 343px; margin: 0 auto; margin-top: 20px;">
+<div style="margin-top: 20px;">
 !http://s3.amazonaws.com/jashkenas/images/ruby.jpg!
 </div>
