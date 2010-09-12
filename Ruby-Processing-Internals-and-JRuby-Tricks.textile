@@ -19,6 +19,8 @@ For a fuller description of JRuby internals, take a look at "JRuby Internal Desi
 
 h2. JRuby Tricks & Tips
 
+These tricks are taken from the JRuby wiki page "Calling Java from JRuby":http://wiki.jruby.org/wiki/Calling_Java_from_JRuby, and more are available there.
+
 Ruby-Processing already does a @require 'java'@ for you, which gives you access to many of the core Java libraries from Ruby-space. For example, it allows you to refer to namespaced java classes by their full paths. The following code pops open a Swing window:
 
 <pre>
@@ -33,4 +35,22 @@ To gain access to java classes stored in jar files, simply require the jar. To l
   analyzer = AudioAnalyzer.new
 </pre>
 
-All Java camel-cased method names on imported classes will become available to you as their Ruby underscored counterparts, so @clapHandsIfHappy@ => @clap_hands_if_happy@
+All Java camel-cased method names on imported classes will become available to you as their Ruby underscored counterparts, so @clapHandsIfHappy@ => @clap_hands_if_happy@. All Java objects gain a handful of additional methods: @java_class@ returns the Java class of a given object, and @java_kind_of?@ lets you know if your object is an instance of a given Java class.
+
+JRuby's open classes allow you to add methods to existing Java classes, but your additions will only be available from the JRuby side. Watch out for class name collisions between core Ruby classes and imported Java ones. If you @import "java.lang.Thread"@ and then write @MyThread < Thread@, @MyThread@ will actually inherit from core Ruby's @Thread@ and not the java one that you just imported.
+
+JRuby classes can mix in Java interfaces as modules in order to implement them.
+
+<pre>
+  class SomeFlexibleClass
+    include java.lang.Runnable
+    include java.lang.Comparable
+  end
+</pre>
+
+JRuby does a wonderful thing with Ruby's blocks, where a block can be converted to the appropriate Java interface. It works by converting the block to a Proc, and then decorating it with a proxy object that runs the block for any method called on the interface. @Runnable@ is the prime example here. For example:
+
+<pre>
+  button = javax.swing.JButton.new "Press me!"
+  button.add_action_listener {|event| event.source.text = "I done been pressed." }
+</pre>
