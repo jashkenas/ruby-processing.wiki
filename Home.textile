@@ -3,7 +3,7 @@
 
 [[Live Coding]]
 
-[[Java Integration]]
+[[Java and Ruby Libraries]]
 
 [[Ruby-Processing on the Web]]
 
