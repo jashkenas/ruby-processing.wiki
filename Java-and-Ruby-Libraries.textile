@@ -24,6 +24,12 @@ h3. Context-Free library
 
 Some initial work has been done on a pure-Ruby context-free library that allows you to sketch along the lines of "Context Free.app":http://contextfreeart.org, or "Algorithm Ink":http://azarask.in/projects/algorithm-ink. Details available at the "context_free project page":http://wiki.github.com/jashkenas/context_free. To use it, download the "context_free.rb" library, and place it in "library/context_free". It allows you to define a set of rules that call one another probabilistically while transforming a set of reference values that are used for drawing -- fractals, essentially.
 
+h3. JVM Arguments
+
+Some sketches benefit from passing arguments to the JVM, setting the stack size to be larger than the default, etc. You can put all of your JVM arguments into a file called *java_args.txt* inside of your sketch's *data* folder, and they'll be passed along to the JVM every time you run it. For more information on the possible options, check out:
+
+http://java.sun.com/javase/technologies/hotspot/vmoptions.jsp
+
 h3. Cautionary Notes
 
 Simply loading in the code for a library via @load_library@ may not be enough to actually import the library's classes into your namespace. For some libraries, such as *Minim*, you'll want to import the package as well (as you would in Java):
