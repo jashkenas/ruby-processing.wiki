@@ -50,6 +50,6 @@ require 'packet_listener'
 include Java::PacketListener
 
 def packetEvent(packet)
-  # codes goes here...
+  # code goes here...
 end
 </pre>
