@@ -1,4 +1,4 @@
-Inspired by Nodebox, Ruby-Processing provides a way to control the instance variables of your sketch with a control panel. You can create sliders, buttons, menus and checkboxes that set instance variables on your sketch. Start by loading in the control_panel library, and then define your panel like so:
+Inspired by Nodebox, Ruby-Processing provides a way to control the instance variables of your sketch with a control panel. You can create sliders, buttons, menus and checkboxes that set instance variables on your sketch. Start by loading in the @control_panel@ library, and then define your panel like so:
 
 <pre>
 class PanelTest < Processing::App
