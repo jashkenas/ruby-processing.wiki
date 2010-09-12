@@ -12,3 +12,7 @@ class Sketch < Processing::App
   # Code goes here . . .
 end
 </pre>
+
+For some pretty glowing flocking buisness.
+
+!http://s3.amazonaws.com/jashkenas/images/hawking.png!
