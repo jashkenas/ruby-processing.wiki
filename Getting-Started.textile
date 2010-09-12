@@ -36,3 +36,17 @@ end
 
 MySketch.new :title => "My Sketch", :width => 800, :height => 600
 </pre>
+
+h2. Bare Sketches
+
+Ruby-Processing also supports bare sketches, without any class definition (implicitly wrapped in a Processing::App), or without any method definitions (wrapped inside the 'setup' method). To create a bare sketch, do a @rp5 create my_sketch --bare 800 600@. You'll receive this:
+
+<pre>
+def setup
+  size 800, 600
+end
+
+def draw
+
+end
+</pre>
