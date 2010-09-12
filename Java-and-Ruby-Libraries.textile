@@ -18,10 +18,14 @@ Which can be used to make some pretty glowing flocking business. The glow is a f
 
 There's also a way to check if a library has been successfully loaded, so you can conditionally enable bits of your app that need certain libraries. For example: trying to use OpenGL acceleration if it's available, and falling back on P3D when it's not. @library_loaded? :library_name@ will let you know.
 
-One final cautionary note. Simply loading in the code for a library via @load_library@ may not be enough to actually import the library's classes into your namespace. For some libraries, such as *Minim*, you'll want to import the package as well (as you would in Java):
+h3. Cautionary Notes for Java Libraries
+
+Simply loading in the code for a library via @load_library@ may not be enough to actually import the library's classes into your namespace. For some libraries, such as *Minim*, you'll want to import the package as well (as you would in Java):
 
 <pre>
 load_library 'minim'
 import 'ddf.minim'
 import 'ddf.minim.analysis'
 </pre>
+
+ Some libraries use Java's reflective capacities to try and invoke methods on your sketch. If the methods that they're looking for happen to be defined in Ruby alone, Java won't be able to find them. Better support for this sort of thing should be forthcoming in a future JRuby release, but for now you'll either need to patch the library to stop using reflection on the sketch, or insert a thin Java class between your sketch and the PApplet, providing the necessary interface.
