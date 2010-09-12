@@ -15,6 +15,7 @@ h2. Mac Applications
 * "Binary Ring":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/Binary%20Ring.zip
 * "Sand Traveler":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/Sand%20Traveler.zip
 * "A Face for Stephen Hawking":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/A%20Face%20for%20Stephen%20Hawking.zip
+* "A Face For Richie Hawtin (Remix)":http://s3.amazonaws.com/giles/ruby_processing_hawking_remix/A%20Face%20for%20Richie%20Hawtin.app.zip
 </big>
 
 h2. Projects
