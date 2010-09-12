@@ -8,7 +8,7 @@ class PanelTest < Processing::App
     control_panel do |c|
       c.slider :opacity
       c.slider(:app_width, 5..60, 20) { reset! }
-      c.menu(:options, 'one', 'two', 'three') {|m| load_menu_item(m) }
+      c.menu(:options, ['one', 'two', 'three'], 'two') {|m| load_menu_item(m) }
       c.checkbox :paused
       c.button :reset!
     end
