@@ -1,9 +1,11 @@
 <div style="font-size: 150%;">
 [[Getting Started]]
 
-[[Live Coding]]
+[[Using the Processing API]]
 
 [[Java and Ruby Libraries]]
+
+[[Live Coding]]
 
 [[Ruby-Processing on the Web]]
 
