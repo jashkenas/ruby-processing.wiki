@@ -52,3 +52,6 @@ def draw
 
 end
 </pre>
+
+h2. Windows caveats
+   Gem install didn't seem to create environment variable %RP5_ROOT% upon which ruby-processing depends.  Adding this environment variable to the path of the gem seemed to do the trick.  If you're getting some errors where you don't know whats going on this might be the issue.  
