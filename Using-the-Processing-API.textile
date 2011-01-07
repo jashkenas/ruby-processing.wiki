@@ -46,7 +46,7 @@ for (int i = 0; i < bubbles.length; i++) {
 A literal translation in Ruby-Processing would be only slightly less clunky:
 <pre><code>data = loadStrings("data.txt")
 bubbles = Array.new(data.length)
-for i in 0 .. bubbles.length - 1 do
+0.upto(bubbles.length - 1) do |i|
   values = float(split(data[i], ","))
   bubbles[i] = Bubble.new(values[0], values[1], values[2]) 
 end</code></pre>
