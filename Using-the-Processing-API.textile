@@ -19,6 +19,34 @@ Many methods that you might expect to find under their Processing names will be 
 
 Because of this method madness, Processing::Apps have a convenience method for searching through them. @$app.find_method("ellipse")@ will return a list of the method names that may match what you're looking for: "ellipse", "ellipseMode", and "ellipse_mode".
 
+h2. Including Processing API Methods In Your Own Classes
+
+For classes that are a part of your sketch that are not inheriting from or inside of the main Processing::App class, it is possible to access Processing API methods in two ways.
+
+First, you can call API methods on the $app global variable, like so:
+
+<pre>
+class Particle
+  def initialize
+    @x = $app.width / 2
+    @y = $app.height / 2
+  end
+end
+</pre>
+
+Second, you can include the Processing::Proxy mixin in your class, which will give your class direct access to Processing API methods like the Processing::App class has:
+
+<pre>
+class Particle
+  include Processing::Proxy
+
+  def initialize
+    @x = width / 2
+    @y = height / 2
+  end
+end
+</pre>
+
 h2. Transliteration vs. Translation
 
 Despite the fact that the entire Processing API is available to you, it's best to work in idiomatic Ruby as much as possible.
