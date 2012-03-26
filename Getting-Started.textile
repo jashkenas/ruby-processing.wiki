@@ -8,7 +8,7 @@ Ruby-Processing provides you with the @rp5@ command, which is what you'll use to
 
 <pre>
 rp5 unpack samples
-rp5 run samples/jwishy.rb
+rp5 run samples/contributed/jwishy.rb
 </pre>
 
 And voilà.
