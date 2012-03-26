@@ -26,7 +26,7 @@ Some initial work has been done on a pure-Ruby context-free library that allows 
 
 h3. JVM Arguments
 
-Some sketches benefit from passing arguments to the JVM, setting the stack size to be larger than the default, etc. You can put all of your JVM arguments into a file called *java_args.txt* inside of your sketch's *data* folder, and they'll be passed along to the JVM every time you run it. To see what's possible, check out "Oracle's documentation":http://java.sun.com/javase/technologies/hotspot/vmoptions.jsp.
+Some sketches benefit from passing arguments to the JVM, setting the stack size to be larger than the default, etc. You can put all of your JVM arguments into a file called *java_args.txt* inside of your sketch's *data* folder, and they'll be passed along to the JVM every time you run it. To see what's possible, check out "Oracle's documentation":http://www.oracle.com/technetwork/java/javase/tech/vmoptions-jsp-140102.html.
 
 h3. Cautionary Notes
 
