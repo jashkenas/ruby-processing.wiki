@@ -10,4 +10,4 @@ If you're just learning to code for the first time, Ruby-Processing includes man
 
 A very simple Textmate Bundle was created to run directly your ruby processing project in textmate : "link":http://github.com/tibastral/ruby-processing-tmbundle
 
-Alternatively install the jEdit community download "rp5.xml":http://community.jedit.org/?q=filestore/browse/20 commando file and (create/run/watch/app/applet) all from within the jEdit ide/editor.
+Alternatively install the jEdit community download "rp5.xml":http://community.jedit.org/?q=filestore/browse/20 commando file and (create/run/watch/app/applet) all from within the jEdit ide/editor. Another option for vim users is to run the sketch you are currently editing ":!rp5 run %", there should also be way of creating a repl.
