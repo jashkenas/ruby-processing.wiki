@@ -52,7 +52,7 @@ h2. Transliteration vs. Translation
 Despite the fact that the entire Processing API is available to you, it's best to work in idiomatic Ruby as much as possible.
 
 For example,  if the Processing code was:
-``` processing
+``` java
 // Each line is split into an array of String
 String[] values = split(line, ",");
 ```
