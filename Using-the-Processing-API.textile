@@ -1,6 +1,6 @@
 All of the Processing methods, as explained in the "Processing Language API":http://processing.org/reference/index.html, are available as instance methods on your Processing::App. (frame_rate, ellipse, and the 158 others.) This makes it easy as pie to use them within your sketch.
 
-<pre>
+``` ruby
 # Triangles gone wild
 
 def setup
@@ -13,7 +13,7 @@ end
 def draw
   triangle(rand(width), rand(height), rand(width), rand(height), rand(width), rand(height))
 end
-</pre>
+```
 
 Many methods that you might expect to find under their Processing names will be available by more Rubyish monikers. "keyPressed" becomes "key_pressed?", for instance. And some things are better done with regular Ruby than with Processing; instead of using @load_strings("file.txt")@ to read in a file, consider @File.readlines("file.txt")@.
 
@@ -25,18 +25,18 @@ For classes that are a part of your sketch that are not inheriting from or insid
 
 First, you can call API methods on the $app global variable, like so:
 
-<pre>
+``` ruby
 class Particle
   def initialize
     @x = $app.width / 2
     @y = $app.height / 2
   end
 end
-</pre>
+```
 
 Second, you can include the Processing::Proxy mixin in your class, which will give your class direct access to Processing API methods like the Processing::App class has:
 
-<pre>
+``` ruby
 class Particle
   include Processing::Proxy
 
@@ -45,15 +45,17 @@ class Particle
     @y = height / 2
   end
 end
-</pre>
+```
 
 h2. Transliteration vs. Translation
 
 Despite the fact that the entire Processing API is available to you, it's best to work in idiomatic Ruby as much as possible.
 
 For example,  if the Processing code was:
-<pre><code>// Each line is split into an array of String
-String[] values = split(line, ",");</code></pre>
+``` processing
+// Each line is split into an array of String
+String[] values = split(line, ",");
+```
 
 Though it could be translated like so:
 <pre><code>values = split(line, ",")</code></pre>
