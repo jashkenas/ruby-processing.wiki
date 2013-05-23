@@ -1,6 +1,6 @@
 *Ruby-Processing* can load a whole mess o' libraries. From pure-Java libraries, to hybrid Java-C native libs, to pure-Ruby ones, you can make them all get along. Use the class method @load_library "my_lib"@. This will look in the directory @library/my_lib@, and load in the Java or Ruby library that it finds by that name. So, all together now, an example that loads both *OpenGL* and the *Boids* algorithmic flocking library would look like this:
 
-<pre>
+```ruby
 require 'ruby-processing'
 
 class Sketch < Processing::App
@@ -10,7 +10,7 @@ class Sketch < Processing::App
 
   # Code goes here . . .
 end
-</pre>
+```
 
 Which can be used to make some pretty glowing flocking business. The glow is a freely configurable ability of OPENGL, using the method @gl_blend_func@. "Read the complete code.":http://ashkenas.com/codework/a_face_for_stephen_hawking.html
 
@@ -32,19 +32,19 @@ h3. Cautionary Notes
 
 Simply loading in the code for a library via @load_library@ may not be enough to actually import the library's classes into your namespace. For some libraries, such as *Minim*, you'll want to import the package as well (as you would in Java):
 
-<pre>
+``` ruby
 load_library 'minim'
 import 'ddf.minim'
 import 'ddf.minim.analysis'
-</pre>
+```
 
  Some libraries use Java's reflective capacities to try and invoke methods on your sketch. If the methods that they're looking for happen to be defined in Ruby alone, Java won't be able to find them. Better support for this sort of thing should be forthcoming in a future JRuby release, but for now you'll either need to patch the library to stop using reflection on the sketch, or insert a thin Java interface that lets the library know where your methods are. For example, the "Carnivore":r-s-g.org/carnivore/ library uses reflection to try and find a @packetEvent()@ method on the sketch. An appropriate fix is to create, compile and jar-up a java interface, and then include it into your sketch. (It's icky, I know.)
 
-<pre>
+``` ruby
 public interface PacketListener {
  public void packetEvent(org.rsg.carnivore.CarnivorePacket packet);  
 }
-</pre>
+```
 
 Compile it, jar it up.
 
@@ -55,11 +55,11 @@ jar cvf packet_listener.jar PacketListener.java
 
 And then include it in your sketch...
 
-<pre>
+``` ruby
 require 'packet_listener'
 include Java::PacketListener
 
 def packetEvent(packet)
   # code goes here...
 end
-</pre>
+```
