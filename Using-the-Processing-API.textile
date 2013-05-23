@@ -58,33 +58,43 @@ String[] values = split(line, ",");
 ```
 
 Though it could be translated like so:
-<pre><code>values = split(line, ",")</code></pre>
+``` ruby
+values = split(line, ",")
+```
 
 You'd be better off to write it with vanilla Ruby:
-<pre><code>values = line.split(",")</code></pre>
+``` ruby
+values = line.split(",")
+```
 
 Let's do another one. If the original Processing code was:
-<pre><code>// code snippet from example 18-3 
+``` java
+// code snippet from example 18-3 
 // of Learning Processing by Daniel Shiffman
 String[] data = loadStrings("data.txt");
 bubbles = new Bubble[data.length]; 
 for (int i = 0; i < bubbles.length; i++) {
   float[] values = float(split(data[i], ",")); 
   bubbles[i] = new Bubble(values[0], values[1], values[2]); 
-}</code></pre>
+}
+```
 
 A literal translation in Ruby-Processing would be only slightly less clunky:
-<pre><code>data = loadStrings("data.txt")
+``` ruby
+data = loadStrings("data.txt")
 bubbles = Array.new(data.length)
 0.upto(bubbles.length - 1) do |i|
   values = float(split(data[i], ","))
   bubbles[i] = Bubble.new(values[0], values[1], values[2]) 
-end</code></pre>
+end
+```
 
 Ruby-fying the code above, gives you:
-<pre><code>bubbles = load_strings("data.txt").map do |line|
+``` ruby
+bubbles = load_strings("data.txt").map do |line|
   values = line.split(",").map{|num| num.to_f }
   Bubble.new(*values) 
-end</code></pre>
+end
+```
 
 If you feel moved to push some of the samples even more towards the Ruby way, those contributions are warmly welcomed.
