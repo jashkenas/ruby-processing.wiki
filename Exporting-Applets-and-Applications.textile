@@ -1,4 +1,4 @@
-h2. Ruby-Processing on the Web (Not applicable to ruby processing 1.0.12)
+h2. Ruby-Processing on the Web (Not ruby processing 1.0.12)
 
 Most Ruby-Processing sketches can be exported as Java applets, to be viewed on the web. Ruby-Processing includes an applet exporter, which packs up your sketch and all of its dependencies, and generates an HTML page, so that you can just drop the folder on your server. To use it, just do a <br />@rp5 applet path/to/my_sketch.rb@ It will immediately create a folder (of the same name as your sketch) with your exported sketch stored inside. Exports respect the width, height, and title of your sketch, and also will add a description, like so:
 
