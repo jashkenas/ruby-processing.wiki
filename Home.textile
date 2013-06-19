@@ -10,7 +10,7 @@ sudo gem install ruby-processing
 
 <div style="font-size: 150%; padding: 0 0 20px 0;">
 
-[[https://github.com/jashkenas/ruby-processing/wiki/Getting-Started-(NB:-this-needs-updating-for-ruby-processing-1.0.12)]]
+[[Getting-Started-(NB:-this-needs-updating-for-ruby-processing-1.0.12)]]
 
 [[Using the Processing API]]
 
