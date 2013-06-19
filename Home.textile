@@ -14,7 +14,7 @@ sudo gem install ruby-processing
 
 [[Using the Processing API]]
 
-[[Java and Ruby Libraries]]
+[[Java-and-Ruby-Libraries-(to-be-updated)]]
 
 [[Sketch Watching and Live Coding]]
 
