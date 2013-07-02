@@ -4,16 +4,16 @@ Ruby-Processing uses regular Ruby for generating sketches, exporting application
 
 Inside the @lib@ folder of the Ruby-Processing source, you'll find a few directories: 
 
-* @core@ holds the core Java .jar files that Ruby-Processing depends on, a complete jar of JRuby and Processing's @core.jar@. They are both signed, in order to facilitate easy applet exports. I'm afraid that Ruby-Processing takes advantage of a some of Java's reflection capabilities, which won't run in an unsigned applet.
-* @templates@ holds empty templates for use when generating applets, applications, or when creating a blank sketch.
+* @core@ holds the core Java .jar files that Ruby-Processing depends on, a complete jar of JRuby and Processing's @core.jar@. 
+* @templates@ holds empty templates for use when generating applications, or when creating a blank sketch.
 * @ruby-processing@ is the belly of the beast. It contains the @Processing::App@ itself, the runners, and the exporters.
-** @app.rb@ provides the @Processing::App@ that you inherit from when you write a Ruby-Processing sketch. It takes care to try and map the many Processing methods, static methods and fields to accessible constructs in idiomatic Ruby. It provides methods for loading Processing libraries and Ruby libraries into your sketch. It knows how to display a Ruby-Processing sketch in a window, in a full-screen context, or in a browser applet.
+** @app.rb@ provides the @Processing::App@ that you inherit from when you write a Ruby-Processing sketch. It takes care to try and map the many Processing methods, static methods and fields to accessible constructs in idiomatic Ruby. It provides methods for loading Processing libraries and Ruby libraries into your sketch. It knows how to display a Ruby-Processing sketch in a window, in a full-screen context.
 ** @runner.rb@ is the class that executes all of the @rp5@ commands. All calls to @rp5@ begin by going through the @Processing::Runner@ in a vanilla Ruby process, before being replaced by the Java process that will run one of the scripts in the @lib/runners@ folder via JRuby. In that folder, you can find runners for the @run@, @live@, and @watch@ commands.
 ** The @exporters@ folder contains all the classes needed to export Ruby-Processing sketches.
 
 h3. JRuby's Guts
 
-For a fuller description of JRuby internals, take a look at "JRuby Internal Design":http://wiki.jruby.org/wiki/JRuby_Internal_Design, but here's a brief overview:
+For a fuller description of JRuby internals, take a look at "JRuby Wiki":https://github.com/jruby/jruby/wiki, but here's a brief overview:
 
 * JRuby uses a Java port of Ruby's parser.
 
@@ -25,14 +25,14 @@ For a fuller description of JRuby internals, take a look at "JRuby Internal Desi
 
 * JRuby runs with a JIT mode that will compile interpreted calls after 20 runs through the interpreter.
 
-* JRuby 1.0 is very, very close to 100% compatible with the Ruby language. Any libraries that are pure-Ruby and stay away from POSIX-only functions or platform-specific features are generally compatible with JRuby.
+* JRuby 1.7.4 is very, very close to 100% compatible with the Ruby language (version-1.9.3). Any libraries that are pure-Ruby and stay away from POSIX-only functions or platform-specific features are generally compatible with JRuby.
 
 
 h2. JRuby Tricks & Tips
 
 These tricks are taken from the JRuby wiki page "Calling Java from JRuby":http://wiki.jruby.org/wiki/Calling_Java_from_JRuby, and more are available there.
 
-Ruby-Processing already does a @require 'java'@ for you, which gives you access to many of the core Java libraries from Ruby-space. For example, it allows you to refer to namespaced java classes by their full paths. The following code pops open a Swing window:
+Ruby-Processing already does a @require 'java'@ for you, which gives you access to many of the core Java libraries from Ruby-space. For example, it allows you to refer to name-spaced java classes by their full paths. The following code pops open a Swing window:
 
 <pre>
 win = javax.swing.JFrame.new('A Window')
