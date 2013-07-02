@@ -25,6 +25,8 @@ For a fuller description of JRuby internals, take a look at "JRuby Wiki":https:/
 
 * JRuby runs with a JIT mode that will compile interpreted calls after 20 runs through the interpreter.
 
+* Since JRuby-1.7 there has been much performance tuning read about "Invoke-Dynamic":https://github.com/jruby/jruby/wiki/PerformanceTuning here.
+
 * JRuby 1.7.4 is very, very close to 100% compatible with the Ruby language (version-1.9.3). Any libraries that are pure-Ruby and stay away from POSIX-only functions or platform-specific features are generally compatible with JRuby.
 
 
