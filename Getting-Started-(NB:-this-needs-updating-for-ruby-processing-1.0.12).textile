@@ -4,7 +4,7 @@ All that you need to get *Ruby-Processing* going is Ruby (1.9 or 2.0) and Java (
 sudo gem install ruby-processing
 </pre>
 
-To get the current development version just git clone this repo:-
+To get the current development version just git clone this repo, then:-
 
 <pre>
 cd ruby-processing
