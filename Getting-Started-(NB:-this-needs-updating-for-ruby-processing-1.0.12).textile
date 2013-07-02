@@ -11,7 +11,7 @@ cd ruby-processing
 rake 
 </pre>
 
-Builds and tests the ruby-processing-1.0.13.gem which you can then install locally.
+This builds, and tests the ruby-processing-1.0.13.gem, which you can then install locally.
 
 <pre>
 sudo gem install ruby-processing-1.0.13.gem
