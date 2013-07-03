@@ -17,7 +17,7 @@ def setup
 end
 ```
 
-Here we load the processing contributed library hemesh, and very own vbo library that translates the hemesh mesh to PShape object
+Here we load the processing contributed library hemesh, and very own vbo library that translates the hemesh mesh to PShape objects.
 
 !http://1.bp.blogspot.com/--vwP5fW-aWE/UXxCmy4qK4I/AAAAAAAAEC8/gGd_t1DNd74/s320/vbo.png!
 
