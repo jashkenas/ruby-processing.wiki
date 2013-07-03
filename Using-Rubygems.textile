@@ -19,3 +19,5 @@ ENV['GEM_PATH'] = '/usr/local/jruby/lib/ruby/gems/1.9'
 This tells Rubygems to ignore all assigned paths and assume that the new path JRuby's
 
 Now just install as many JRuby gems as you would like.
+
+To run the sketch use the @--jruby@ flag to be sure you can access installed gems...
