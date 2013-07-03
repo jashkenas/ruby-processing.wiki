@@ -1,20 +1,25 @@
-*Ruby-Processing* can load a whole mess o' libraries. From pure-Java libraries, to hybrid Java-C native libs, to pure-Ruby ones, you can make them all get along. Use the class method @load_library "my_lib"@. This will look in the directory @library/my_lib@, and load in the Java or Ruby library that it finds by that name. So, all together now, an example that loads both *OpenGL* and the *Boids* algorithmic flocking library would look like this:
+*Ruby-Processing* can load a whole mess o' libraries. From pure-Java libraries, to hybrid Java-C native libs, to pure-Ruby ones, you can make them all get along. Use the class method @load_library "my_lib"@. This will look in the directory @library/my_lib@, and load in the Java or Ruby library that it finds by that name. So, all together now, an example that loads both *hemesh* and the *vbo* (java and ruby) libraries would look like this:
 
 ```ruby
-require 'ruby-processing'
+load_libraries :hemesh, :vbo
 
-class Sketch < Processing::App
-  load_libraries :opengl, :boids
-  # We need the OpenGL classes to be included here.
-  include_package "processing.opengl"
+include MS # module MS imports necessary java classes and contains ruby MeshToVBO class
+
+RES = 20
+
+attr_reader :mesh_ret, :inv_mesh_ret, :render
+
+def setup
+  size(800, 800, P3D)
+
 
   # Code goes here . . .
 end
 ```
 
-Which can be used to make some pretty glowing flocking business. The glow is a freely configurable ability of OPENGL, using the method @gl_blend_func@. "Read the complete code.":http://ashkenas.com/codework/a_face_for_stephen_hawking.html
+Here we load the processing contributed library hemesh, and very own vbo library that translates the hemesh mesh to PShape object
 
-!http://s3.amazonaws.com/jashkenas/images/hawking.png!
+!http://1.bp.blogspot.com/--vwP5fW-aWE/UXxCmy4qK4I/AAAAAAAAEC8/gGd_t1DNd74/s320/vbo.png!
 
 There's also a way to check if a library has been successfully loaded, so you can conditionally enable bits of your app that need certain libraries. For example: trying to use OpenGL acceleration if it's available, and falling back on P3D when it's not. @library_loaded? :library_name@ will let you know.
 
