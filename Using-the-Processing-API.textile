@@ -90,9 +90,11 @@ end
 
 Ruby-fying the code above, gives you:
 ``` ruby
-bubbles = load_strings("data.txt").map do |line|
-  values = line.split(",").map{|num| num.to_f }
-  Bubble.new(*values) 
+bubbles = []
+File.open(data.txt").each_line do |line|
+  if line.size > 1
+    bubbles << Bubbles.new(*line.split(',').map{|num| num.to_f })
+  end
 end
 ```
 NB @map@ is the ruby function not be confused with @processing@ @map@ which may also see used in examples
