@@ -1,13 +1,15 @@
 Because Ruby-Processing uses a JARed copy of JRuby it will only look for Gems that came installed in that JAR.
 
-It would be nice to use the power of Rubygems, so let's tell our Sketch where to find them.
+To use other gems the most secure way is to:-
 
-First, install JRuby itself, then install all gems that you need with JRuby:
-
-> sudo jruby -S gem install gem_name
-
-Assuming that you have put JRuby in /usr/local/jruby all gems will install to /usr/local/jruby/lib/ruby/gems/1.9
+1. Separately Install install JRuby itself.
+2. Install the local copy of ruby-processing using that jruby (@sudo@ prefix may be required)
+> jruby -S gem install ruby-processing-1.0.13.gem 
+3. Install all the gems you want use with jruby or ruby-processing the same way
+> jruby -S gem install some_gem (where some gem is a remote rubygem gem)
 
 To run the sketch use the @--jruby@ flag to use the local version of JRuby, to be sure you can access the installed gems...
 
 See @samples/external_library/ruby_gem@
+
+An alternative way of using regular installed rubygems is to set the @GEM_HOME@ environmental variable
