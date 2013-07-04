@@ -40,8 +40,8 @@ Second, you can include the Processing::Proxy mixin in your class, which will gi
 class Particle
   include Processing::Proxy
 
-  def initialize
-    @v = PVector.new
+  def initialize x, y
+    @v = PVector.new x, y
   end
 end
 ```
