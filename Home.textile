@@ -3,9 +3,10 @@
 </div>
 
 <pre style="width: 320px;">
-# Grab It!
+# Grab Legacy Vwersion!
 # It could take a little while to download...
 sudo gem install ruby-processing
+# Or download or clone this repo for the current version
 </pre>
 
 <div style="font-size: 150%; padding: 0 0 20px 0;">
