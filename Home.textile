@@ -25,6 +25,8 @@ https://github.com/jashkenas/ruby-processing/releases
 
 [[Ruby-Processing Internals and JRuby Tricks]] 
 
+[[Using Rubygems]]
+
 [[Control Panel]]
 
 [[Gallery]]
