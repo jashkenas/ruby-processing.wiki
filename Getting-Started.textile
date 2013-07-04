@@ -11,10 +11,10 @@ cd ruby-processing
 rake 
 </pre>
 
-This builds, and tests the ruby-processing-1.0.13.gem, which you can then install locally.
+This builds, and tests the ruby-processing-2.0.0.gem, which you can then install locally.
 
 <pre>
-sudo gem install ruby-processing-1.0.13.gem
+sudo gem install ruby-processing-2.0.0.gem
 </pre>
 
 Ruby-Processing provides you with the @rp5@ command, which is what you'll use to run all the Ruby-Processing commands. Try typing @rp5 --help@ to get a brief overview of the options. If you're ready to try out an example, then let's get started by unpacking the folder of samples so that you can examine and run them. Go to a folder where you'd like to store the samples, and type:
