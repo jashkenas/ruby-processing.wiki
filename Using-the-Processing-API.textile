@@ -41,15 +41,14 @@ class Particle
   include Processing::Proxy
 
   def initialize
-    @x = width / 2
-    @y = height / 2
+    @v = PVector.new
   end
 end
 ```
 
 h2. Transliteration vs. Translation
 
-Despite the fact that the entire Processing API is available to you, it's best to work in idiomatic Ruby as much as possible.
+Despite the fact that the entire Processing API is available to you, it's normally better to use idiomatic Ruby where possible.
 
 For example,  if the Processing code was:
 ``` java
@@ -57,12 +56,12 @@ For example,  if the Processing code was:
 String[] values = split(line, ",");
 ```
 
-Though it could be translated like so:
+This could be translated to:
 ``` ruby
 values = split(line, ",")
 ```
 
-You'd be better off to write it with vanilla Ruby:
+But its better to use vanilla Ruby instead:
 ``` ruby
 values = line.split(",")
 ```
