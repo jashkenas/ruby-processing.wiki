@@ -95,5 +95,5 @@ bubbles = load_strings("data.txt").map do |line|
   Bubble.new(*values) 
 end
 ```
-
+NB @map@ is the ruby function not be confused with @processing@ @map@ which may also see used in examples
 If you feel moved to push some of the samples even more towards the Ruby way, those contributions are warmly welcomed.
