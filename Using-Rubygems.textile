@@ -8,7 +8,7 @@ To use other gems the most secure way is to:-
 # Install all the gems you want use with jruby or ruby-processing the same way
 @jruby -S gem install some_gem@ (where some gem is a remote rubygem gem)
 
-To run the sketch use the @--jruby@ flag to use the local version of JRuby, to be sure you can access the installed gems...
+When running the sketch use the @--jruby@ flag to use the local version of JRuby, to be sure that you can access the installed gems...
 
 See @samples/external_library/ruby_gem@
 
