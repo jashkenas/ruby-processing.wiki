@@ -91,7 +91,7 @@ end
 Ruby-fying the code above, gives you:
 ``` ruby
 bubbles = []
-File.open(data.txt").each_line do |line|
+File.open("data.txt").each_line do |line|
   if line.size > 1
     bubbles << Bubbles.new(*line.split(',').map{|num| num.to_f })
   end
