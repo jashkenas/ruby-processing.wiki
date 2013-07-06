@@ -15,7 +15,7 @@ def draw
 end
 ```
 
-Some variables that you might expect to find under their Processing names will be available by more Rubyish monikers, "keyPressed" becomes "key_pressed?" and "mousePressed" becomes "mouse_pressed?". And some things are better done with regular Ruby than with Processing; instead of using @load_strings("file.txt")@ to read in a file, consider @File.readlines("file.txt")@. For math you should prefer @x.to_f@ and @x**3@ to @Float(x)@ and @pow(x, 3)@.
+Some variables that you might expect to find under their Processing names will be available by more Rubyish monikers, "keyPressed" becomes @key_pressed?@ and "mousePressed" becomes @"mouse_pressed?@. The functions keyPressed, mousePressed become @key_pressed@ and @mouse_pressed@ ie without '?'.  And some things are better done with regular Ruby than with Processing; instead of using @load_strings("file.txt")@ to read in a file, consider @File.readlines("file.txt")@. For math you should prefer @x.to_f@ and @x**3@ to @Float(x)@ and @pow(x, 3)@.
 
 Because of this method madness, Processing::Apps have a convenience method for searching through them. @$app.find_method("ellipse")@ will return a list of the method names that may match what you're looking for: "ellipse", "ellipseMode", and "ellipse_mode".
 
