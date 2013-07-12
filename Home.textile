@@ -7,7 +7,7 @@
 # It could take a little while to download...
 sudo gem install ruby-processing
 #
-# The current version is available as a auto-build release (its too big for rubygem.org)
+# The current version is available as an auto-build release (it's too big for rubygem.org)
 see https://github.com/jashkenas/ruby-processing/releases
 </pre>
 
