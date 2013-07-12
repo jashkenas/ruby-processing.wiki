@@ -3,12 +3,12 @@
 </div>
 
 <pre style="width: 320px;">
-# Grab The Legacy Version!
+# The Legacy Version is still available as a rubygem!
 # It could take a little while to download...
 sudo gem install ruby-processing
 #
-# Or download or clone this repo for the current version
-https://github.com/jashkenas/ruby-processing/releases
+# The current version is available as a auto-build release (its too big for rubygem.org)
+see https://github.com/jashkenas/ruby-processing/releases
 </pre>
 
 <div style="font-size: 150%; padding: 0 0 20px 0;">
