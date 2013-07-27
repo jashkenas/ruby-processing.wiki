@@ -1,33 +1,18 @@
-This gallery is for sharing what's possible with Ruby-Processing. If you're working on something, feel free to add a link to it here (these examples my need updating to run with ruby-processing-2.1.0).
+This gallery is for sharing what's possible with Ruby-Processing. If you're working on something, feel free to add a link to it here (these examples my need updating to run with ruby-processing-2.1.0, and web applets are no-longer available).
 
-h2. Projects
+h3. Projects
 
 * "Basis":https://github.com/asengupta/Basis provides a set of classes for easily plotting and interacting with data in arbitrary rectilinear 2D coordinate systems by specifying their basis vectors. Here is a "short guide":http://avishek.net/blog/?p=562.
 * "Twitter Emotion Graphs":http://davidguttman.com/twitter_emotion_graphs Graphing the emotional state of Twitter in real-time
 * "pARP":http://saaientist.blogspot.com/2009/01/to-find-structural-variation-look-at.html: A DNA visualization and analysis application)
 * "Stalagmites":http://davidguttman.com/stalagmites
 * "Obama's Buzz":http://www.flickr.com/photos/epiphanizer/sets/72157608705277527/
-* "Gravity Simulator":http://git.oss.semanticgap.com/gravity_sim.git/
 * "Various scripts":http://github.com/TomK32/ruby-processing-samples: by Thomas R. Koll
 * "WeathRb":http://github.com/ih57452/WeathRb/tree/master: A weather radar data viewer.
 * "JRmidi":http://gist.github.com/189610: basic MIDI I/O-class with examples here:  http://gist.github.com/189611 http://gist.github.com/189613
 * "Oskar":http://gist.github.com/251981: MIDI-"VJ"-application:  "Presentation":http://visuellemusik.vi.funpic.de/visualsynth.pdf, "HD-Video":http://www.vimeo.com/8181648 - homage to Oskar Fischinger, pioneer in "visual music"
 * "Interference":http://gist.github.com/278929: Music generation by set operations - "Sound Example":http://soundcloud.com/visuelle-musik/interference/s:8Zlrd (set A, set B, result sets), "Quick Reference":http://visuellemusik.vi.funpic.de/interference.pdf
 
-h2. Web Applets
+h3. Web Applet (_no longer available_)
 
-_Applets may take a little while to load: they include the ~10 megabyte JRuby library._
-
-* "WishyWorm":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/jwishy/index.html: The Ubiquitous Wishyworm
-* "Binary Ring":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/binary_ring/index.html: A repurposed Jared Tarbell piece.
-* "Sand Traveler":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/sand_traveler/index.html: More Tarbell.
-* "Contextual Tree":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/tree/index.html: Context-Free DSL Demo.
-* "Animated Saucer":http://myweb.tiscali.co.uk/monkstone/animated_saucer/animated_ruby_saucer.html: Now Features Dynamic Star-field Background uses Processing::Proxy 
-
-h2. Applications
-
-* "Binary Ring":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/Binary%20Ring.zip
-* "Sand Traveler":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/Sand%20Traveler.zip
-* "A Face for Stephen Hawking":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/A%20Face%20for%20Stephen%20Hawking.zip
-* "A Face For Richie Hawtin {remix}":http://s3.amazonaws.com/giles/ruby_processing_hawking_remix/A%20Face%20for%20Richie%20Hawtin.app.zip
-* "PovRAY raytracing from ruby-processing":http://learning-ruby-processing.blogspot.com/2012/02/export-ruby-processing-sketch-to-povray.html
+* Sand Traveler original "Web Applet":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/sand_traveler/index.html as "Updated for processing-2.0":http://learning-ruby-processing.blogspot.co.uk/2013/02/sand-traveller-refactored-and-updated.html
