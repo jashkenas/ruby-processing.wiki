@@ -16,12 +16,10 @@ h3. Projects
 h3. Context Free Art
 
 * jashkenas version
-[context_free][]
-[context_free]:https://github.com/jashkenas/context_free
+"context_free":https://github.com/jashkenas/context_free
 
 * monkstone version (now available as a gem)
-[cf3ruby][]
-[cf3ruby]:https://github.com/monkstone/cf3ruby
+"cf3ruby":https://github.com/monkstone/cf3ruby
 
 h3. Web Applet (_no longer available_)
 
