@@ -26,4 +26,4 @@ jruby -S gem install cf3
 
 h3. Web Applet (_feature no longer available_)
 
-* Sand Traveler original "Web Applet":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/sand_traveler/index.html as "Updated for processing-2.0":http://learning-ruby-processing.blogspot.co.uk/2013/02/sand-traveller-refactored-and-updated.html
+* Sand Traveler original "Web Applet":http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/sand_traveler/index.html and code "Updated for processing-2.0":http://learning-ruby-processing.blogspot.co.uk/2013/02/sand-traveller-refactored-and-updated.html
