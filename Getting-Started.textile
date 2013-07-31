@@ -1,6 +1,6 @@
 Read platform requirements "here":https://github.com/jashkenas/ruby-processing/wiki/Platform-and-Environment
 
-Building an installing from the cloned repo unix:-
+Building and installing from the cloned repo unix:-
 ```bash
 git clone https://github.com/monkstone/ruby-processing.git
 cd ruby-processing
