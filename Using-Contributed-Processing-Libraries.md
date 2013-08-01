@@ -12,6 +12,11 @@ module Toxi
   include_package "toxi.color"
 end
 ```
+### Java constants in ruby-processing ###
+Using the toxiclibs example above, we created a Toxi namespace by creating a Toxi module. To access the named color constants we need to use :: not the dot separator.
+```ruby
+@tone_map = Toxi::ToneMap.new(0,  0.33, Toxi::NamedColor::CRIMSON, Toxi::NamedColor::WHITE, 256)
+```
 Also see the many included [External Library][] examples, which should get you started
 
 
