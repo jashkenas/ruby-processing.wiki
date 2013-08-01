@@ -13,7 +13,7 @@ see https://github.com/jashkenas/ruby-processing/releases, or clone this repo.
 
 <div style="font-size: 150%; padding: 0 0 20px 0;">
 
-[[Getting-Started]]
+[[Getting Started]]
 
 [[Using the Processing API]]
 
