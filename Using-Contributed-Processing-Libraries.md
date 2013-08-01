@@ -17,7 +17,7 @@ Using the toxiclibs example above, we created a Toxi namespace by creating a Tox
 ```ruby
 @tone_map = Toxi::ToneMap.new(0,  0.33, Toxi::NamedColor::CRIMSON, Toxi::NamedColor::WHITE, 256)
 ```
-Also see the many included [External Library][] examples, which should get you started
+Also see the many included [External Library][] examples, which should help to get you started
 
 ### Initializing processing libraries ###
 Processing libraries built according to the [Build Instructions][] need to be initialized with the instance of the processing PApplet. So for example to use PeasyCam in processing:-
