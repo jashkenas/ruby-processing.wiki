@@ -19,6 +19,8 @@ see https://github.com/jashkenas/ruby-processing/releases, or clone this repo.
 
 [[Java-and-Ruby-Libraries]]
 
+[[Using-Contributed-Processing-Libraries]]
+
 [[Sketch Watching and Live Coding]]
 
 [[Exporting Applications]]
