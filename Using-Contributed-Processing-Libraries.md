@@ -32,8 +32,8 @@ Some library builders like to do it differently so for the fisica library this b
 ```ruby
 Fisica.init(self)
 ```
-
-For the fisica library
+### Possible Issues ###
+If you get a method/variable missing message when using JRuby-Complete (instead of using installed jruby via the --jruby flag) it might be worth trying to run the sketch using an external jruby. This is the case for the fisica library (which has a lazily "protected" abstract class which is "invisible" using JRuby-Complete).
 [Build Instructions]:https://github.com/processing/processing/wiki
 [Jruby Wiki]:https://github.com/jruby/jruby/wiki/CallingJavaFromJRuby/
 [Contributed]:http://processing.org/reference/libraries/
