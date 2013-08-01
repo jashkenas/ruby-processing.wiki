@@ -20,7 +20,7 @@ Using the toxiclibs example above, we created a Toxi namespace by creating a Tox
 Also see the many included [External Library][] examples, which should get you started
 
 ### Initializing processing libraries ###
-Processing libraries built according to the [Build Instructions][] need to be initialized with the instance of processing PApplet. So for example to use PeasyCam in processing:-
+Processing libraries built according to the [Build Instructions][] need to be initialized with the instance of the processing PApplet. So for example to use PeasyCam in processing:-
 ```java
 PeasyCam myCam = new PeasyCam(this, 100); // this is the PApplet instance 
 ```
@@ -33,7 +33,7 @@ Some library builders like to do it differently so for the fisica library this b
 Fisica.init(self)
 ```
 ### Possible Issues ###
-If you get a method/variable missing message when using JRuby-Complete (instead of using installed jruby via the --jruby flag) it might be worth trying to run the sketch using an external jruby. This is the case for the fisica library (which has a lazily "protected" abstract class which is "invisible" using JRuby-Complete).
+If you get a method/variable missing message when using JRuby-Complete (instead of using installed jruby via the --jruby flag) it might be worth trying to run the sketch using an external jruby. This is the case for the fisica library (which has a lazily "protected" abstract class which is "invisible" when using JRuby-Complete).
 [Build Instructions]:https://github.com/processing/processing/wiki
 [Jruby Wiki]:https://github.com/jruby/jruby/wiki/CallingJavaFromJRuby/
 [Contributed]:http://processing.org/reference/libraries/
