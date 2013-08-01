@@ -19,7 +19,22 @@ Using the toxiclibs example above, we created a Toxi namespace by creating a Tox
 ```
 Also see the many included [External Library][] examples, which should get you started
 
+### Initializing processing libraries ###
+Processing libraries built according to the [Build Instructions][] need to be initialized with the instance of processing PApplet. So for example to use PeasyCam in processing:-
+```java
+PeasyCam myCam = new PeasyCam(this, 100); // this is the PApplet instance 
+```
+For ruby-processing you should replace this with self:-
+```ruby
+@my_cam = PeasyCam.new(self, 100)
+```
+Some library builders like to do it differently so for the fisica library this becomes:-
+```ruby
+Fisica.init(self)
+```
 
+For the fisica library
+[Build Instructions]:https://github.com/processing/processing/wiki
 [Jruby Wiki]:https://github.com/jruby/jruby/wiki/CallingJavaFromJRuby/
 [Contributed]:http://processing.org/reference/libraries/
 [Legacy]:http://wiki.processing.org/w/How_to_Install_a_Contributed_Library
