@@ -12,7 +12,7 @@ module Toxi
   include_package "toxi.color"
 end
 ```
-See the included [External Library][] examples
+Also see the many included [External Library][] examples, which should get you started
 
 
 [Jruby Wiki]:https://github.com/jruby/jruby/wiki/CallingJavaFromJRuby/
