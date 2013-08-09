@@ -2,7 +2,7 @@ h2. Tripartite Application Export
 
 *Ruby-Processing* can export Mac/Windows/Linux applications:
 
-@rp5 app path/to/my_sketch.rb@
+@jruby -S rp5 app path/to/my_sketch.rb@
 
 It will pack up your app, its data folder, all of the libraries that it's loading, and tuck them into a brand-new MySketch.app, ready to share. If you happen to have a @.icns@ icon file in your data folder, it will use that for the icon of your application (for Macs). Now you can distribute the application without any need to install JRuby or Ruby-Processing.
 
