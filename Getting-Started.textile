@@ -4,8 +4,8 @@ Building and installing from the cloned repo unix:-
 ```bash
 git clone https://github.com/monkstone/ruby-processing.git
 cd ruby-processing
-rake       # This builds, and tests the ruby-processing-2.1.0.gem (external minitest is preferred)
-gem install ruby-processing-2.1.0.gem  # to install locally may need sudo access
+rake       # This builds, and tests the ruby-processing-2.1.2.gem (external minitest is preferred)
+jruby -S gem install ruby-processing-2.1.2.gem  # to install locally may need sudo access
 ```
 
 Windows user might prefer to use "github for windows":http://windows.github.com/ to clone repo, I'm not sure there is a rake for windows, so some terminal work will be required.
@@ -15,8 +15,8 @@ Alternatively there is a "zipped source for latest release here.":https://github
 Ruby-Processing provides you with the @rp5@ command, which is what you'll use to run all the Ruby-Processing commands. Try typing @rp5 --help@ to get a brief overview of the options. If you're ready to try out an example, then let's get started by unpacking the folder of samples so that you can examine and run them. Go to a folder where you'd like to store the samples, and type:
 
 ```bash
-rp5 unpack samples
-rp5 run samples/contributed/jwishy.rb
+jruby -S rp5 unpack samples
+jruby -S rp5 run samples/contributed/jwishy.rb
 ```
 
 And voilà.
@@ -42,7 +42,7 @@ end
 
 h2. P3D sketches
 
-@rp5 create my_sketch --p3d 800 600@
+@jruby -S rp5 create my_sketch --p3d 800 600@
 
 ```ruby
 def setup
