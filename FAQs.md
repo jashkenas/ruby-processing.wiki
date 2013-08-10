@@ -10,7 +10,7 @@ Yes you can provide [signature-specific aliases][] for overloaded methods, for f
 
 **Can I export my sketches to javascript, coffeescript?**
 
-Absolutely not, this is a feature of vanilla processing (which is parsed code). Here treat processing code as if it were java, making use of jruby to integrate it into ruby. Nothing to stop you from inventing some cool parser, interpreter, whatever.
+Absolutely not, this is a feature of vanilla processing (which is parsed code). Here processing code is treated as if it were java, making use of jruby to integrate it into ruby. Nothing to stop you from inventing some cool parser, interpreter, whatever.
 
 **Why can't I install ruby-processing-2.X.X from rubygems?**
 
