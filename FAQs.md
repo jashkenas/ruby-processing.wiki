@@ -8,8 +8,14 @@ This is because you are using an overloaded java method, ie one that takes more 
 
 **Can I avoid getting messages about overloaded methods when calling java?**
 
-Yes you can provide [signature-specific aliases][] for overloaded methods, for frequently called methods this might be worth doing, as it reduce the 'overhead' of the look up calls. But for the sake of simplicity, we've not bothered, but there is nothing to stop you though. 
-
+Yes you can provide [signature-specific aliases][] for overloaded methods, for frequently called methods this might be worth doing, as it reduce the 'overhead' of the look up calls. But for the sake of simplicity, we've not bothered, but there is nothing to stop you though.
+```ruby 
+# signature-specific aliases for overloaded methods
+java_alias :background_int, :background, [Java::int]
+java_alias :fill_int, :fill, [Java::int]
+background 0
+fill 0
+```
 **Can I export my sketches to javascript, coffeescript?**
 
 Absolutely not, this is a feature of vanilla processing (which is antlr parsed code). Here processing code is treated as if it were java, making use of jruby to integrate it into ruby. Nothing to stop you from inventing some cool parser, interpreter, whatever.
