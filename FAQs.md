@@ -20,7 +20,7 @@ They are a non-profit organisation, and can't afford to continue to serve up lar
 
 **How does the --noruby flag work?**
 
-Normally running ruby-processing is a two stage process which can kick off from either ruby or jruby, the second stage needs to use jruby, this can be provided by the system installed jruby (using jruby launcher) or by by the included jruby-complete (which is called from java). The @--nojruby@ flag starts ruby-processing from java using jruby-complete.jar.
+Normally running ruby-processing is a two stage process which can kick off from either ruby or jruby, the second stage needs to use jruby, this can be provided by the system installed jruby (using jruby launcher) or by by the included jruby-complete (which is called from java). The '--nojruby' flag starts ruby-processing from java using jruby-complete.jar.
 
 **Why is jruby-complete still included in ruby-processing?**
 
