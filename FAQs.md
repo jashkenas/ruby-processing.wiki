@@ -32,6 +32,11 @@ Normally running ruby-processing is a two stage process which can kick off from 
 * According to headius (aka Charles Nutter), there are certain things that happen in the jruby-launcher that can affect permission etc. So for example when using the "fisica" library some 'protected' variables are visible using an installed jruby, but not when using jruby-complete. Unfortunately this a rare instance when system jruby actually works better than jruby-complete. For some other sketches, notably GLSL shader sketches you might need to use the --nojruby flag to get them to run (beyond our control).
 * However if you want use rubygems in your sketches, you absolutely need to use the system installed jruby, and make sure those gems are also installed using jruby ( _this is the main reason for changing to use system jruby by default_ ).
 
+**How do increase the memory limit?**
+
+Create a 'data' folder if you haven't got one already in that folder create a file "java_args.txt" add the usual jvm command line options to the file eg
+-Xms256m -Xmx256m (if using jruby this gets converted to -J-Xms256m -J-Xmx256m under the hood)
+
 
 
 [signature-specific aliases]:https://github.com/jruby/jruby/wiki/ImprovingJavaIntegrationPerformance/
