@@ -4,7 +4,7 @@
 
 **array_2d.rb:25 warning: ambiguous Java methods found, using stroke(float)**
 
-This is because you are using an overloaded java method, ie one that takes more than one type of argument. Background for example can also take an PImage as its argument, and stroke an int. Generally you should not worry about such messages, as jruby makes a sensible choice for you (_it is just being noisy about it_). 
+This is because you are using an overloaded java method, ie one that takes more than one type of argument. Background for example can also take an PImage as its argument, and stroke an int. Generally you should not worry about such messages, as jruby makes a sensible choice for you ( _it is just being noisy about it_ ). 
 
 **Can I avoid getting messages about overloaded methods when calling java?**
 
@@ -25,7 +25,7 @@ Normally running ruby-processing is a two stage process which can kick off from 
 **Why is jruby-complete still included in ruby-processing?**
 
 * The jruby-complete is required to support application export (then only java run-time is needed to run the application).
-* Certain sketches, particularly the GLSL shader sketches need to use jruby-complete (_use --nojruby flag_) to run. 
+* Certain sketches, particularly the GLSL shader sketches need to use jruby-complete ( _use --nojruby flag_ ) to run. 
 
 **Why is there a difference between using jruby-complete and the system installed jruby**
 
