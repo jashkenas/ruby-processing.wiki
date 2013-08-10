@@ -4,7 +4,7 @@
 
 **array_2d.rb:25 warning: ambiguous Java methods found, using stroke(float)**
 
-This is because you are using an overloaded java method, ie one that takes more than one type of argument, background for example can also take an image argument, and stroke an int. Generally you should not worry about such messages as jruby makes the a sensible choice for you, it is just being noisy about it. 
+This is because you are using an overloaded java method, ie one that takes more than one type of argument, background for example can also take an image argument, and stroke an int. Generally you should not worry about such messages as jruby makes a sensible choice for you, it is just being noisy about it. 
 
 **Can I avoid getting messages about overloaded methods when calling java?**
 
