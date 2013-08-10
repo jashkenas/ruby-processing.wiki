@@ -13,8 +13,9 @@ Yes you can provide [signature-specific aliases][] for overloaded methods, for f
 # signature-specific aliases for overloaded methods
 java_alias :background_int, :background, [Java::int]
 java_alias :fill_int, :fill, [Java::int]
-background 0
-fill 0
+# using alias in place of regular method
+background_int 0
+fill_int 0
 ```
 **Can I export my sketches to javascript, coffeescript?**
 
