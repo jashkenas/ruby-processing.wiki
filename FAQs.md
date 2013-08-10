@@ -1,0 +1,35 @@
+**Why do I keep getting these warning messages when I run ruby-processing?**
+**array_2d.rb:20 warning: ambiguous Java methods found, using background(int)**
+**array_2d.rb:25 warning: ambiguous Java methods found, using stroke(float)**
+
+This is because you are using an overloaded java method, ie one that takes more than one type of argument, background for example can also take an image argument, and stroke an int. Generally you should not worry about such messages as jruby makes the a sensible choice for you, it is just being noisy about it. 
+
+**Can I avoid getting messages about overloaded methods when calling java?**
+
+Yes you can provide [signature-specific aliases][] for overloaded methods, for frequently called methods this might be worth doing, as it reduce the 'overhead' of the look up calls. But for the sake of simplicity, we've not bothered, but there is nothing to stop you though. 
+
+**Can I export my sketches to javascript, coffeescript?**
+
+Absolutely not, this is a feature of vanilla processing (which is parsed code). Here treat processing code as if it were java, making use of jruby to integrate it into ruby. Nothing to stop you from inventing some cool parser, interpreter, whatever.
+
+**Why can't I install ruby-processing-2.X.X from rubygems?**
+
+They are a non-profit organisation, and can't afford to continue to serve up large gems for free, so they made a policy decision to limit the size of gems they host (the original ruby-processing easily exceeds that limit, and the current version is somewhat bigger). The easiest way to get ruby-processing now is to download the archived latest release and build it on your machine, it is very easy though.
+
+**How does the --noruby flag work?**
+
+Normally running ruby-processing is a two stage process which can kick off from either ruby or jruby, the second stage needs to use jruby, this can be provided by the system installed jruby (using jruby launcher) or by by the included jruby-complete (which is called from java). The --nojruby flag starts ruby-processing from java using jruby-complete.jar.
+
+**Why is jruby-complete still included in ruby-processing?**
+
+* The jruby-complete is required to support application export (then only java run-time is needed to run the application).
+* Certain sketches, particularly the GLSL shader sketches need to use jruby-complete (_use --nojruby flag_) to run. 
+
+**Why is there a difference between using jruby-complete and the system installed jruby**
+
+* According to headius (aka Charles Nutter), there are certain things that happen in the jruby-launcher that can affect permission etc. So for example when using the "fisica" library some 'protected' variables are visible using an installed jruby, but not when using jruby-complete. Unfortunately this a rare instance when system jruby actually works better than jruby-complete. For some other sketches, notably GLSL shader sketches you might need to use the --nojruby flag to get them to run (beyond our control).
+* However if you want use rubygems in your sketches, you absolutely need to use the system installed jruby, and make sure those sketches are also installed using jruby.
+
+
+
+[signature-specific aliases]:https://github.com/jruby/jruby/wiki/ImprovingJavaIntegrationPerformance/
