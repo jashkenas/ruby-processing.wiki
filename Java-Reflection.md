@@ -5,7 +5,7 @@ void someFunction(){
   do stuff..
 }
 ```
-In ruby-processing we have overridden the thread convenience method to be much more ruby like (in keeping with ruby Thread, whilst actually using java thread under hood) to take a block.
+In ruby-processing we have overridden the thread convenience method to be much more ruby like (in keeping with ruby Thread, whilst actually using a java thread under hood) to take a block.
 ```ruby
 thread do
   some stuff..
