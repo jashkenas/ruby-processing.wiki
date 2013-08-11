@@ -11,9 +11,67 @@ thread do
   some stuff..
 end
 ```
-Actually we don't really need this convenience function in ruby-processing I've just overridden it to prevent any confusion it is just as easy to use the existing Thread syntax...
+Actually we don't really need this convenience function in ruby-processing we've just overridden it to prevent any confusion, it is just as easy to use the existing Thread syntax...
 ```ruby
 Thread.new do
   some stuff..
 end
 ```
+Another example where reflection gets pressed into action is the recommended way that you "registerMethods" with the processing Applet from a processing library, this is done using reflection as follows
+
+```java
+public BasicLibrary(PApplet parent) {
+    this.parent = parent;
+    parent.registerMethod("dispose", this);
+  }
+
+  public void dispose() {
+    // Anything in here will be called automatically when 
+    // the parent sketch shuts down. For instance, this might
+    // shut down a thread used by this library.
+  }
+```
+You have to go through hoops to replicate this in ruby but it can be done:-
+
+```ruby
+require 'jruby/core_ext'
+
+class TestRegister
+
+  def initialize parent
+    parent.java_send :registerMethod, [Java::JavaLang::String, java.lang.Object], :draw, self
+    parent.java_send :registerMethod, [Java::JavaLang::String, java.lang.Object], :pre, self
+  end
+
+  def self.pre
+    puts "before draw"
+    $app.background(100)
+  end
+
+  def self.draw
+    puts "at begin draw"
+    $app.fill(200, 100)
+    $app.ellipse(100, 100, 60, 60)
+  end
+
+end
+
+cls = TestRegister.become_java!
+```
+The magic in the last line ensures that the TestRegister class becomes java, so that when you pass self, it is a java.lang.Object. And believe it or not this actually works see following sketch:-
+
+```ruby
+load "./register.rb"
+
+def setup
+  size 200, 200
+  fred = TestRegister.new self
+  no_loop
+end
+
+def draw
+  fill(0, 0, 200)
+  ellipse(120, 120, 60, 60)
+end
+```
+![test.png](http://4.bp.blogspot.com/-N5DFziCzFkI/URT6gEfBPCI/AAAAAAAAD-U/HsyeyPp7BUk/s400/test.png)
