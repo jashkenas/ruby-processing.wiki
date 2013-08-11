@@ -24,6 +24,8 @@ this repository (to your local machine) to stay completely up to date.
 
 [[Using Contributed Processing Libraries]]
 
+[[Java Reflection]]
+
 [[Sketch Watching and Live Coding]]
 
 [[Exporting Applications]]
