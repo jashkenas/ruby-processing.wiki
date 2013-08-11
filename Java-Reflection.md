@@ -37,22 +37,25 @@ You have to go through hoops to replicate this in ruby but it can be done:-
 require 'jruby/core_ext'
 
 class TestRegister
-
+  attr_reader :parent
   def initialize parent
-    parent.java_send :registerMethod, [Java::JavaLang::String, java.lang.Object], :draw, self
-    parent.java_send :registerMethod, [Java::JavaLang::String, java.lang.Object], :pre, self
+    @parent = parent
+    register = parent.java_method :registerMethod, [Java::JavaLang::String, java.lang.Object]
+    register.call(:draw, self)
+    register.call(:pre, self)
   end
 
-  def self.pre
+  def pre
     puts "before draw"
-    $app.background(100)
+    parent.background(100)
   end
 
-  def self.draw
+  def draw
     puts "at begin draw"
-    $app.fill(200, 100)
-    $app.ellipse(100, 100, 60, 60)
+    parent.fill(200, 100)
+    parent.ellipse(100, 100, 60, 60)
   end
+
 
 end
 
