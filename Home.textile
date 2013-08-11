@@ -40,5 +40,5 @@ see https://github.com/jashkenas/ruby-processing/releases, or clone this repo.
 
 </div>
 
-[CHANGELOG][]
-[CHANGELOG]:https://github.com/jashkenas/ruby-processing/blob/master/CHANGELOG
+
+"CHANGELOG":https://github.com/jashkenas/ruby-processing/blob/master/CHANGELOG
