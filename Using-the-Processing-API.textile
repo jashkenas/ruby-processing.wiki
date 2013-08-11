@@ -97,5 +97,5 @@ File.open("data.txt").each_line do |line|
   end
 end
 ```
-NB @map@ is the ruby function not be confused with @processing@ @map@ which you may also see used in examples.
+NB @map@ here is the ruby function, not be confused with @processing@ @map@, which you may also see used in examples.
 If you feel moved to push some of the samples even more towards the Ruby way, those contributions are warmly welcomed.
