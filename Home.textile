@@ -37,7 +37,8 @@ see https://github.com/jashkenas/ruby-processing/releases, or clone this repo.
 
 [[Other Resources]]
 
-[CHANGELOG][]
-[CHANGELOG]:https://github.com/jashkenas/ruby-processing/blob/master/CHANGELOG
 
 </div>
+
+[CHANGELOG][]
+[CHANGELOG]:https://github.com/jashkenas/ruby-processing/blob/master/CHANGELOG
