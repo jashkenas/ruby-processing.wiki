@@ -78,3 +78,5 @@ def draw
 end
 ```
 ![test.png](http://4.bp.blogspot.com/-N5DFziCzFkI/URT6gEfBPCI/AAAAAAAAD-U/HsyeyPp7BUk/s400/test.png)
+
+Anyone who can get registerMethod("MouseEvent") or registerMethod("KeyEvent") to actually work in ruby-processing might find this useful, also please report how you got it to work!!!
