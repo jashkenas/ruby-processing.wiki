@@ -7,7 +7,9 @@
 # It could take a little while to download...
 sudo gem install ruby-processing
 #
-# To get the current version, either download an auto-build release see https://github.com/jashkenas/ruby-processing/releases, or clone this repo.
+# To get the current version, either download an auto-build release 
+see https://github.com/jashkenas/ruby-processing/releases, or clone 
+this repo.
 </pre>
 
 <div style="font-size: 150%; padding: 0 0 20px 0;">
