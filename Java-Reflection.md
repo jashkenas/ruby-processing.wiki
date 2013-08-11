@@ -79,4 +79,4 @@ end
 ```
 ![test.png](http://4.bp.blogspot.com/-N5DFziCzFkI/URT6gEfBPCI/AAAAAAAAD-U/HsyeyPp7BUk/s400/test.png)
 
-Anyone who can get registerMethod("mouseEvent") or registerMethod("keyEvent") to actually work in ruby-processing might find this useful, also please report how you got it to work!!!
+Anyone who can get registerMethod("mouseEvent") or registerMethod("keyEvent") to actually work in ruby-processing might find this useful, please be kind enough to let us know how you got it to work!!!
