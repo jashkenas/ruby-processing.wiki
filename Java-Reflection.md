@@ -11,3 +11,9 @@ thread do
   some stuff..
 end
 ```
+Actually we don't really need this convenience function in ruby-processing I've just overridden it to prevent any confusion it is just as easy to use the existing Thread syntax...
+```ruby
+Thread.new do
+  some stuff..
+end
+```
