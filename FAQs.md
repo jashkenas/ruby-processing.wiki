@@ -44,6 +44,23 @@ Normally running ruby-processing is a two stage process which can kick off from 
 Create a 'data' folder if you haven't got one already in that folder create a file "java_args.txt" add the usual jvm command line options to the file eg
 -Xms256m -Xmx256m (if using jruby this gets converted to -J-Xms256m -J-Xmx256m under the hood)
 
+**Can I still write sketches wrapped as a class?**
 
+Absolutely this is still a valid sketch
+```ruby
+class My_Sketch < Processing::App
+  def setup
+    size 100, 100
+  end
+end
+```
+However it is unnecessary to provide such a wrapper (it gets added for you). It is even possible to write, completely minimalist sketch such as the following, but that is just a hack for a bit of fun.
+```ruby
+S, V, D = 400, [], 0.02
+
+def draw
+  S.times { |a| V << [a, rand * S]; g = noise(V[a][0] * D, V[a][1] * D) * 6; point(V[a][0] += sin(g), V[a][1] += cos(g))}
+end
+```
 
 [signature-specific aliases]:https://github.com/jruby/jruby/wiki/ImprovingJavaIntegrationPerformance/
