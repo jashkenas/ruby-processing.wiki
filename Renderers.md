@@ -12,6 +12,6 @@ size(WIDTH, HEIGHT, P3D)
 ```
 ### PDF
 The PDF renderer draws 2D graphics directly to an Acrobat PDF file. This produces excellent results when you need vector shapes for high-resolution output or printing.
-``ruby
+```ruby
 size(WIDTH, HEIGHT, PDF)
 ```
