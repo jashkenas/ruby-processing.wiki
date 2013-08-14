@@ -54,7 +54,7 @@ class My_Sketch < Processing::App
   end
 end
 ```
-However it is unnecessary to provide such a wrapper (it gets added for you). It is even possible to write, completely minimalist sketch such as the following, but that is just a hack for a bit of fun.
+However it is unnecessary to provide such a wrapper (it gets added for you). It is even possible to write, a completely minimalist sketch such as the following, but this just a hack for a bit of fun (translated from a vanilla processing sketch by R Brauer). This sketch relies on the fact that if you do not supply setup or size that they get added for you by default.
 ```ruby
 S, V, D = 400, [], 0.02
 
