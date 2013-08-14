@@ -30,6 +30,8 @@ this repository (to your local machine) to stay completely up to date.
 
 [[Exporting Applications]]
 
+[[Render Modes]]
+
 [[Ruby-Processing Internals and JRuby Tricks]] 
 
 [[Using Rubygems]]
