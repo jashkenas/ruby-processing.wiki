@@ -12,6 +12,7 @@ You need to be aware where your gems will get installed, which is {USER.HOME}/.g
 ```bash
 sudo pacman -S processing # currently processing-2.0.2
 ```
+This will be useful if for nothing other than making it easy to install regular processing libaries, and exploring their examples.
 ### Ubuntu and other debian flavours
 Download and unzip [tarball][] into /opt (well that is where, _by convention_, such packages live), then create a symbolic link to jruby executable using update-alternatives as follows:-
 ```
