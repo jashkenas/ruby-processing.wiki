@@ -80,3 +80,4 @@ end
 ![test.png](http://4.bp.blogspot.com/-N5DFziCzFkI/URT6gEfBPCI/AAAAAAAAD-U/HsyeyPp7BUk/s400/test.png)
 
 Anyone who can get registerMethod("mouseEvent") or registerMethod("keyEvent") to actually work in ruby-processing might find this useful, please be kind enough to let us know how you got it to work!!!
+Yet another daft usage in processing in is in the callback for "selectInput", it really is dreadful stuff, you get into the realms of exceptions that you can't handle (java.lang.reflect.InvocationCallbackException) all to produce some poxy convenience method...
