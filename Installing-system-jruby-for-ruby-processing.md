@@ -8,7 +8,10 @@ Installation is a simple as
 sudo pacman -Syu # make sure you are up to date
 sudo pacman -S jruby # currently installs jruby-1.7.4, you can ignore issue with ffi that has been fixed since
 ```
-You need to be aware where your gems will get installed, which is {USER.HOME}/.gem/ruby/2.0.0. So it is best to set GEM_HOME environment in your .bashrc, and add ${GEM_HOME}/bin to your path as well (now your gem installed executables should run).
+You need to be aware where your gems will get installed, which is {USER.HOME}/.gem/ruby/2.0.0. So it is best to set GEM_HOME environment in your .bashrc, and add ${GEM_HOME}/bin to your path as well (now your gem installed executables should run). Whilst you are at you might as well install vanilla linux.
+```bash
+sudo pacman -S processing # currently processing-2.0.2
+```
 ### Ubuntu and other debian flavours
 Download and unzip [tarball][] into /opt (well that is where, _by convention_, such packages live), then create a symbolic link to jruby executable using update-alternatives as follows:-
 ```
