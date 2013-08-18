@@ -29,7 +29,7 @@ end
 
 # Asks the user to choose an editor.
 # Returns either a Pathname object or nil (if canceled)
-def pickImage
+def pick_image
   # Create a FileChooser
   fc = JXChooser.new("Image Chooser")
   fc.set_dialog_title("Please select an image")
@@ -51,7 +51,7 @@ def pickImage
   end
 end
 
-puts "The user picked: #{pickImage}"
+puts "The user picked: #{pick_image}"
 
 # EOF 
 ```
