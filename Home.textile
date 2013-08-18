@@ -38,6 +38,8 @@ this repository (to your local machine) to stay completely up to date.
 
 [[Control Panel]]
 
+[[A File Chooser for Ruby-Processing]] 
+
 [[Gallery]]
 
 [[Other Resources]]
