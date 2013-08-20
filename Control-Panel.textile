@@ -6,6 +6,7 @@ class PanelTest < Processing::App
 
   def setup
     control_panel do |c|
+      c.look_feel "Nimbus"  # since processing-2.1.4 set look and feel (optional, metal by default)
       c.slider :opacity
       c.slider(:app_width, 5..60, 20) { reset! }
       c.menu(:options, ['one', 'two', 'three'], 'two') {|m| load_menu_item(m) }
