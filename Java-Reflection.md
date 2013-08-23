@@ -17,7 +17,7 @@ Thread.new do
   some stuff..
 end
 ```
-Another example where reflection is used for callbacks is in the "selectInput" method, this method is now deprecated in ruby-processing (and probably we couldn't get it to work anyway).  Fortunately we can do better again in ruby-processing, checkout the [file_chooser](https://github.com/jashkenas/ruby-processing/wiki/A-File-Chooser-for-Ruby-Processing) library, which uses JFileChooser under the hood, but we have created a much more ruby-like experience.
+Another example where reflection is used for callbacks is in the "selectInput" method, this method is now deprecated in ruby-processing (and probably we couldn't get it to work anyway).  Fortunately we can do better again in ruby-processing, checkout the [file_chooser](https://github.com/jashkenas/ruby-processing/wiki/A-File-Chooser-for-Ruby-Processing) library, which uses JFileChooser under the hood, but we have created a more capable (easy setup of file filters) much more ruby-like experience, with block encapsulation.
 
 A further example where reflection gets pressed into action is the recommended way that you "registerMethods" with the processing Applet from a processing library, this is done using reflection as follows
 
