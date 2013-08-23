@@ -17,7 +17,9 @@ Thread.new do
   some stuff..
 end
 ```
-Another example where reflection gets pressed into action is the recommended way that you "registerMethods" with the processing Applet from a processing library, this is done using reflection as follows
+Another example where reflection is used for callbacks is in the "selectInput" method, this method is now deprecated in ruby-processing (and probably we couldn't get it to work anyway).  Fortunately we can do better again in ruby-processing, checkout the [file_chooser](https://github.com/jashkenas/ruby-processing/wiki/A-File-Chooser-for-Ruby-Processing) library, which uses JFileChooser under the hood, but we have created a much more ruby-like experience.
+
+A further example where reflection gets pressed into action is the recommended way that you "registerMethods" with the processing Applet from a processing library, this is done using reflection as follows
 
 ```java
 public BasicLibrary(PApplet parent) {
@@ -80,4 +82,3 @@ end
 ![test.png](http://4.bp.blogspot.com/-N5DFziCzFkI/URT6gEfBPCI/AAAAAAAAD-U/HsyeyPp7BUk/s400/test.png)
 
 Anyone who can get registerMethod("mouseEvent") or registerMethod("keyEvent") to actually work in ruby-processing might find this useful, please be kind enough to let us know how you got it to work!!!
-Yet another daft usage of reflection in vanilla processing in is in the callback for [selectInput](http://processing.org/reference/selectInput_.html), it really is dreadful stuff (it is what you might call optimistic programming at best), you quickly get into the realms of exceptions that you can't handle (java.lang.reflect.InvocationCallbackException) all to produce some poxy convenience method...
