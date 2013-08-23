@@ -1,57 +1,28 @@
-Until I get round to implementing a file chooser library here is jruby example you might like to use in ruby-processing.
+Rather than trying to implement the vanilla processing convenience function "selectInput" which relies on dodgy java reflection nonsense we provide a more ruby like file chooser (built on JFileChooser). Like the control panel library the file_chooser takes a block (instead of string reflection method)
 ```ruby
-require 'rbconfig'
-require 'pathname'
+load_library :file_chooser
+attr_reader :img
 
-System = Java::JavaLang::System
-JFile = Java::JavaIo::File
-JXChooser = Java::javax::swing::JFileChooser
+###########
+# example file chooser (in this case image file chooser) you could
+# of course encapsulate image loading and resizing in the block.
+# borrows heavily off control_panel. 
+###########
 
-class ImageFilter < Java::javax::swing::filechooser::FileFilter
-  def accept fobj
-    return [".png",".jpg"].include? File.extname(fobj.to_s).downcase
-    return fobj.isDirectory
-  end
-
-  def getDescription
-    "Image Files"
-  end
-end
-
-
-# Detect OS
-OS = case RbConfig::CONFIG['host_os']
-  when /darwin/      then :mac
-  when /mswin|mingw/ then :windows
-else
-  :unix
-end
-
-# Asks the user to choose an editor.
-# Returns either a Pathname object or nil (if canceled)
-def pick_image
-  # Create a FileChooser
-  fc = JXChooser.new("Image Chooser")
-  fc.set_dialog_title("Please select an image")
-  fc.setFileFilter ImageFilter.new
-  
-  if :mac == OS
-    fc.setCurrentDirectory(JFile.new(System.getProperty("user.home") << "/Pictures"))
-  elsif :windows == OS
-    fc.setCurrentDirectory(JFile.new(System.getProperty("user.dir")))
-  else
-    fc.setCurrentDirectory(JFile.new(System.getProperty("user.home")))
-  end
-
-  success = fc.show_open_dialog(nil)
-  if success == JXChooser::APPROVE_OPTION
-    return Pathname.new(fc.get_selected_file.get_absolute_path)
-  else
-    nil
+def setup
+  size 600, 600
+  file_chooser do |fc|
+    fc.look_feel "Nimbus"
+    fc.set_filter "Image Files",  [".png", ".jpg"]
+    my_file = fc.display
+    @img = load_image(my_file)
+    img.resize(width, height)
   end
 end
 
-puts "The user picked: #{pick_image}"
-
-# EOF 
+def draw
+  image img, 0, 0
+end
 ```
+![chooser](http://1.bp.blogspot.com/-yZw28klDZHA/UhcyH-HbyxI/AAAAAAAAEHo/XQ090Y8e2mM/s320/chooser.png)
+![sketch](http://2.bp.blogspot.com/-IZxz6KcX2h0/UhcyLJFm3BI/AAAAAAAAEHw/loJfZ47Vjw0/s320/sketch.png)
