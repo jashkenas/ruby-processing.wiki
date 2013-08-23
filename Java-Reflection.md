@@ -17,7 +17,7 @@ Thread.new do
   some stuff..
 end
 ```
-Another example where we can do better in ruby-processing, is in a replacement for the "selectInput" convenience method. This method also relies on reflection, and is now deprecated in ruby-processing ( _and probably wouldn't work anyway_ ). See the [file_chooser](https://github.com/jashkenas/ruby-processing/wiki/A-File-Chooser-for-Ruby-Processing) library, which uses JFileChooser under the hood, but we have created a more capable (easy setup of file filters) much more ruby-like experience, with block encapsulation. You could of course roll your own File Chooser implementation, if you create something better please let us know.
+Another example where we can do better in ruby-processing, is in a replacement for the "selectInput" convenience method. This method also relies on reflection, and is now deprecated in ruby-processing ( _and probably wouldn't work anyway_ ). See the [file_chooser](https://github.com/jashkenas/ruby-processing/wiki/A-File-Chooser-for-Ruby-Processing) library, which uses JFileChooser under the hood, but we have created a more capable chooser (easy setup of file filters), and a much more ruby-like experience, with block encapsulation. You could of course roll your own File Chooser implementation, if you create something better please let us know.
 
 A further example where reflection gets pressed into action is the recommended way that you "registerMethods" with the processing Applet from a processing library, this is done using reflection as follows
 
