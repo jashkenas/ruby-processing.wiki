@@ -4,9 +4,9 @@ load_library :file_chooser
 attr_reader :img
 
 ###########
-# example file chooser (in this case image file chooser) you could
+# Example file chooser (in this case image file chooser), 
 # the image loading and resizing is encapsulated in the block.
-# borrows heavily off control_panel. 
+# Borrows heavily off control_panel. 
 ###########
 
 def setup
