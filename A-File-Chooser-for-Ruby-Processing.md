@@ -1,4 +1,4 @@
-Rather than trying to implement the vanilla processing convenience function "selectInput", which relies on dodgy java reflection nonsense, we provide a more ruby like file chooser (built on JFileChooser). Like the control_panel library, the file_chooser takes a block ( _instead of a string reflection method_ )
+Rather than trying to implement the vanilla processing convenience function "selectInput", which relies on dodgy java reflection nonsense, we provide a more ruby like file chooser (built on JFileChooser). Like the control_panel library, the file_chooser takes a block ( _instead of a string reflection method_ ). On linux the "Gtk+" look and feel might be preferred.
 ```ruby
 load_library :file_chooser
 attr_reader :img
