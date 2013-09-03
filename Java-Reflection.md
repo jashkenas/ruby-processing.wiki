@@ -25,6 +25,7 @@ Another example where we can do better in ruby-processing, is in a replacement f
 A further example where reflection gets pressed into action ( _in vanilla processing_ ) is the recommended way that you "registerMethods" with the processing Applet from a processing library, this is done using reflection as follows
 
 ```java
+// in java processing
 public BasicLibrary(PApplet parent) {
     this.parent = parent;
     parent.registerMethod("dispose", this);
@@ -39,6 +40,7 @@ public BasicLibrary(PApplet parent) {
 You have to go through hoops to replicate this in ruby but it can be done:-
 
 ```ruby
+# in ruby-processing using reflection
 require 'jruby/core_ext'
 
 class TestRegister
@@ -69,6 +71,7 @@ cls = TestRegister.become_java!
 The magic in the last line ensures that the TestRegister class becomes java, so that when you pass self, it is a java.lang.Object. And believe it or not this actually works see following sketch:-
 
 ```ruby
+# test class ruby-processing
 load "./register.rb"
 
 def setup
