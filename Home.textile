@@ -16,6 +16,8 @@ this repository (to your local machine) to stay completely up to date.
 
 [[Getting Started]]
 
+[[For Windows Users]]
+
 [[FAQs]]
 
 [[Using the Processing API]]
