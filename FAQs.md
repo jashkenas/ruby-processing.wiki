@@ -42,7 +42,7 @@ Normally running ruby-processing is a two stage process which can kick off from 
 **How do increase the memory limit?**
 
 Create a 'data' folder if you haven't got one already in that folder create a file "java_args.txt" add the usual jvm command line options to the file eg
--Xms756m -Xmx756m (if using jruby this gets converted to -J-Xms756m -J-Xmx756m under the hood, note since jdk7 the limits may already be higher, and should not set lower limits)
+-Xms756m -Xmx756m (if using jruby this gets converted to -J-Xms756m -J-Xmx756m under the hood, note since jdk7 the limits may already be higher, and should not set lower limits than the default).
 
 **Can I still write sketches wrapped as a class?**
 
