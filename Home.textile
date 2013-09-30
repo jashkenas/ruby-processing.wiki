@@ -3,7 +3,7 @@
 </div>
 
 <pre style="width: 320px;">
-# Only the Legacy Version ( *2 years old* ) is available as a pre-built rubygems gem!
+# Only the Legacy Version (which is 2 years old) is available as a pre-built rubygems gem!
 # It could take a little while to download...
 sudo gem install ruby-processing
 #
