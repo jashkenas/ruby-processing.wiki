@@ -7,5 +7,5 @@ When building on windows it might be better to do
 ```bash
 rake install
 ```
-rather just rake ( _which defaults to rake "build and test"_ ) as the tests may not be working on windows.
+rather just ``rake`` ( _which defaults to rake "build and test"_ ) as the tests may not be working on windows.
 [gist here]:https://gist.github.com/monkstone/6521219
