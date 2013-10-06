@@ -4,7 +4,7 @@ Processing has a wealth of pure-Java libraries for PDF export, video, audio, Ope
 
 To stay up-to-date with Ruby-Processing, as it develops, you can start "watching" it here on GitHub, or grab the RSS feed for "cutting-edge developments":http://github.com/feeds/jashkenas/commits/ruby-processing/master.
 
-There's now a forum, kindly provided by the Processing folks. "Come on in and join the conversation.":https://forum.processing.org/processing-with-other-languages
+There's now a forum, kindly provided by the Processing folks. "Come on in and join the conversation.":https://forum.processing.org/two
 
 If you're just learning to code for the first time, Ruby-Processing includes many of the examples from Daniel Shiffman's "Learning Processing":http://www.learningprocessing.com/, an introductory textbook.
 
