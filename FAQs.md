@@ -27,22 +27,22 @@ They are a non-profit organisation, and can't afford to continue to serve up lar
 
 **How does the --noruby flag work?**
 
-Normally running ruby-processing is a two stage process which can kick off from either ruby or jruby, the second stage needs to use jruby, this can be provided by the system installed jruby (using jruby launcher) or by by the included jruby-complete (which is called from java). The '--nojruby' flag starts ruby-processing from java using jruby-complete.jar.
+Normally running ruby-processing is a two stage process which can kick off from either ruby or jruby, the second stage needs to use jruby, this can be provided by the system installed jruby (using jruby launcher) or by by the included jruby-complete (which is called from java). The ``--nojruby`` flag starts ruby-processing from java using jruby-complete.jar.
 
 **Why is jruby-complete still included in ruby-processing?**
 
 * The jruby-complete is required to support application export (then only java run-time is needed to run the application). But it may be worth investigating [this alternative](https://github.com/jruby/jruby/wiki/StandaloneJarsAndClasses) approach to providing a standalone app.
-* Certain sketches, particularly the GLSL shader sketches need to use jruby-complete ( _use --nojruby flag_ ) to run. 
+* Certain sketches, particularly the GLSL shader sketches need to use jruby-complete ( use ``--nojruby`` flag ) to run. 
 
 **Why is there a difference between using jruby-complete and the system installed jruby**
 
-* According to headius (aka Charles Nutter), there are certain things that happen in the jruby-launcher that can affect permission etc. So for example when using the "fisica" library some 'protected' variables are visible using an installed jruby, but not when using jruby-complete. Unfortunately this a rare instance when system jruby actually works better than jruby-complete. For some other sketches, notably GLSL shader sketches you might need to use the --nojruby flag to get them to run (beyond our control).
-* However if you want use rubygems in your sketches, you absolutely need to use the system installed jruby, and make sure those gems are also installed using jruby ( _this is the main reason for changing to use system jruby by default_ ).
+* According to headius (aka Charles Nutter), there are certain things that happen in the jruby-launcher that can affect permission etc. So for example when using the "fisica" library some 'protected' variables are visible using an installed jruby, but not when using jruby-complete. Unfortunately this a rare instance when system jruby actually works better than jruby-complete. For some other sketches, notably GLSL shader sketches you might need to use the ``--nojruby`` flag to get them to run (beyond our control).
+* However if you want use rubygems in your sketches, you absolutely need to use the system installed jruby, and make sure those gems are also installed using ``jruby`` ( _this is the main reason for changing to use system jruby by default_ ).
 
 **How do increase the memory limit?**
 
 Create a 'data' folder if you haven't got one already in that folder create a file "java_args.txt" add the usual jvm command line options to the file eg
--Xms756m -Xmx756m (if using jruby this gets converted to -J-Xms756m -J-Xmx756m under the hood, note since jdk7 the limits may already be higher, and should not set lower limits than the default).
+``-Xms756m -Xmx756m`` (if using jruby this gets converted to ``-J-Xms756m -J-Xmx756m`` under the hood, note since jdk7 the limits may already be higher, and should not set lower limits than the default).
 
 **Can I still write sketches wrapped as a class?**
 
