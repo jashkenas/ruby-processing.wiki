@@ -25,7 +25,7 @@ Absolutely not, this is a feature of vanilla processing (which is antlr parsed c
 
 They are a non-profit organisation, and can't afford to continue to serve up large gems for free, so they made a policy decision to limit the size of gems they host (the original ruby-processing easily exceeds that limit, and the current version is somewhat bigger). The easiest way to get ruby-processing now, is to download the archived latest release and build it on your machine, it is very easy though.
 
-**How does the --noruby flag work?**
+**How does the ``--noruby`` flag work?**
 
 Normally running ruby-processing is a two stage process which can kick off from either ruby or jruby, the second stage needs to use jruby, this can be provided by the system installed jruby (using jruby launcher) or by by the included jruby-complete (which is called from java). The ``--nojruby`` flag starts ruby-processing from java using jruby-complete.jar.
 
@@ -42,7 +42,7 @@ Normally running ruby-processing is a two stage process which can kick off from 
 **How do increase the memory limit?**
 
 Create a 'data' folder if you haven't got one already in that folder create a file "java_args.txt" add the usual jvm command line options to the file eg
-``-Xms756m -Xmx756m`` (if using jruby this gets converted to ``-J-Xms756m -J-Xmx756m`` under the hood, note since jdk7 the limits may already be higher, and should not set lower limits than the default).
+``-Xms756m -Xmx756m`` (if using jruby this gets converted to ``-J-Xms756m -J-Xmx756m`` under the hood, note since jdk7 the limits may already be higher, and limits should not set lower than the default).
 
 **Can I still write sketches wrapped as a class?**
 
