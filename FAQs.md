@@ -25,7 +25,7 @@ Absolutely not, this is a feature of vanilla processing (which is antlr parsed c
 
 They are a non-profit organisation, and can't afford to continue to serve up large gems for free, so they made a policy decision to limit the size of gems they host (the original ruby-processing easily exceeds that limit, and the current version is somewhat bigger). The easiest way to get ruby-processing now, is to download the archived latest release and build it on your machine, it is very easy though.
 
-**How does the ``--noruby`` flag work?**
+**How does the ``--nojruby`` flag work?**
 
 Normally running ruby-processing is a two stage process which can kick off from either ruby or jruby, the second stage needs to use jruby, this can be provided by the system installed jruby (using jruby launcher) or by by the included jruby-complete (which is called from java). The ``--nojruby`` flag starts ruby-processing from java using jruby-complete.jar.
 
