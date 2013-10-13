@@ -42,6 +42,8 @@ this repository (to your local machine) to stay completely up to date.
 
 [[A File Chooser for Ruby-Processing]] 
 
+[[The Vecmath Library]]
+
 [[Gallery]]
 
 [[Other Resources]]
