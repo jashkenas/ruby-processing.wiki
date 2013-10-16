@@ -44,6 +44,10 @@ Normally running ruby-processing is a two stage process which can kick off from 
 Create a 'data' folder if you haven't got one already in that folder create a file "java_args.txt" add the usual jvm command line options to the file eg
 ``-Xms756m -Xmx756m`` (if using jruby this gets converted to ``-J-Xms756m -J-Xmx756m`` under the hood, note since jdk7 the limits may already be higher, and limits should not set lower than the default).
 
+**What other options can I pass to the jvm**
+
+Apparently ``-XX:+TieredCompilation`` might be worth trying. Tiered compilation, introduced in Java SE 7, brings client startup speeds to the server VM so this might be particularly interesting to users of 64 bit java (that defaults to server mode).
+
 **Can I still write sketches wrapped as a class?**
 
 Absolutely this is still a valid sketch
