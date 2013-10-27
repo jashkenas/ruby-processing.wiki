@@ -9,3 +9,5 @@ depending on your setup you may be able to test the build
 ```bash
 rake test
 ```
+
+[windows installer here](http://jruby.org/download)
