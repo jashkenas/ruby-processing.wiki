@@ -3,11 +3,11 @@
 </div>
 
 <pre style="width: 320px;">
-# Only the Legacy Version (which is 2 years old) is available as a pre-built rubygems gem!
+# Only the Legacy Version (which is 2 years old processing-1.5, jruby 1.6) is available as a pre-built rubygems gem!
 # It could take a little while to download...
 sudo gem install ruby-processing
 #
-# To get the current version, either download an auto-build release 
+# To get the current version (processing-2.1, jruby 1.7.6), either download an auto-build release 
 see https://github.com/jashkenas/ruby-processing/releases, or clone 
 this repository (to your local machine) to stay completely up to date.
 </pre>
