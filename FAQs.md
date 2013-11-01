@@ -23,7 +23,7 @@ Absolutely not, this is a feature of vanilla processing (which is antlr parsed c
 
 **Why can't I install ruby-processing-2.X.X from rubygems?**
 
-They are a non-profit organisation, and can't afford to continue to serve up large gems for free, so they made a policy decision to limit the size of gems they host (the original ruby-processing easily exceeds that limit, and the current version is somewhat bigger). The easiest way to get ruby-processing now, is to download the archived latest release and build it on your machine, it is very easy though.
+They are a non-profit organisation, and can't afford to continue to serve up large gems for free, so they made a policy decision to limit the size of the gems they host (the original ruby-processing easily exceeds that limit, and the current version is somewhat bigger). The easiest way to get ruby-processing now, is to download the archived latest release and build it on your machine, it is very easy though. If we could rely on a stable classpath, we may able to return to rubygems distribution sans jruby-complete, and using a pre-installed vanilla processing to to provide the required jars.
 
 **How does the ``--nojruby`` flag work?**
 
