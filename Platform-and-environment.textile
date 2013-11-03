@@ -4,7 +4,7 @@ I've found that ruby-processing runs just fine with both Oracle java 7 and OpenJ
 
 h3. Ruby
 
-Currently you can get away with MRI ruby (but then do not use bundler on the install as that will tie you to jruby). But the preferred option is to have jruby installed (at least jruby-1.7.4, preferably to match jruby-complete installed by ruby-processing).  
+Currently you can get away with MRI ruby (but then do not use bundler on the install as that will tie you to jruby). But the preferred option is to have jruby installed (at least jruby-1.7.4, but preferably to match jruby-complete installed by ruby-processing).  
 
 h3. Platform
 
