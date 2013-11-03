@@ -8,7 +8,7 @@ cd ruby-processing
 bundle install # ties ruby-processing to jruby, and installs build dependencies 
 rake       # This builds, and tests the ruby-processing-2.3.1.gem (an external minitest is preferred)
 jruby -S gem install ruby-processing-2.3.1.gem  # to install locally may need sudo access
-or if not using an installed jruby (or if you have a clever way of managing gem hell)
+# or if not using an installed jruby (or if you have a clever way of managing gem hell)
 gem install ruby-processing-2.3.1.gem  # to install locally may need sudo access
 ```
 
