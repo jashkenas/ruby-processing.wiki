@@ -4,12 +4,15 @@ Building and installing from the cloned repo unix:-
 ```bash
 git clone https://github.com/jashkenas/ruby-processing.git
 cd ruby-processing
-bundle install #Installs dependencies specified in Gemfile ties you to jruby, *optional bundler is not a requirement*
-rake       # This builds, and tests the ruby-processing-2.3.0.gem (external minitest is preferred)
-jruby -S gem install ruby-processing-2.3.0.gem  # to install locally may need sudo access
+# optional for bundler users
+bundle install # ties ruby-processing to jruby, and installs build dependencies 
+rake       # This builds, and tests the ruby-processing-2.3.1.gem (an external minitest is preferred)
+jruby -S gem install ruby-processing-2.3.1.gem  # to install locally may need sudo access
+or if not using an installed jruby (or if you have a clever way of managing gem hell)
+gem install ruby-processing-2.3.1.gem  # to install locally may need sudo access
 ```
 
-Windows user might prefer to use "github for windows":http://windows.github.com/ to clone repo, I'm not sure there is a rake for windows, so some terminal work will be required.
+Windows user might prefer to use "github for windows":http://windows.github.com/ to clone repo, I'm not sure there is a rake-gui for windows, so some terminal work will be required.
 
 Alternatively there is a "zipped source for latest release here.":https://github.com/jashkenas/ruby-processing/releases Simply unzip/untar the archive in your local directory and use rake as described previously.
 
