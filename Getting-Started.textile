@@ -29,7 +29,7 @@ rp5 unpack samples
 rp5 --nojruby run samples/contributed/jwishy.rb
 ```
 
-Or if jruby is your default ruby, or you have smart version control system
+Or if jruby is your default ruby, or you have smart ruby version control system
 
 ```bash
 rp5 unpack samples
