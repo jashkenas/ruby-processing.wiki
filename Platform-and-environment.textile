@@ -1,6 +1,6 @@
 h3. Java
 
-I've found that ruby-processing runs just fine with both Oracle java 7 and OpenJDK 7 on linux, however the processing guys are not convinced, and include a doctored version of the Oracle jre (jdk for the Mac) in their distribution (I don't think you can use this for ruby-processing). You should have at a minimum a java 7 jre installed (for the Mac the safest bet is to install the jdk1.7.0_45 from Oracle which is only available as 64bit version). The adventurous might be interested to know Oracle java 8 can also be used (since processing-2.1), and performance improvements have been seen.
+I've found that ruby-processing runs just fine with both Oracle java 7 and OpenJDK 7 on linux, however the processing guys are not convinced, and include a doctored version of the Oracle jre (jdk for the Mac) in their distribution (I don't think you can use this for ruby-processing). You should have at a minimum a java 7 jre installed (for the Mac the safest bet is to install the jdk1.7.0_45 from Oracle which is only available as a 64bit version). The adventurous might be interested to know Oracle java 8 can also be used (since processing-2.1), and performance improvements have been seen.
 
 h3. Ruby
 
