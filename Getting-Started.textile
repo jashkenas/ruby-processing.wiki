@@ -22,6 +22,19 @@ Ruby-Processing provides you with the @rp5@ command, which is what you'll use to
 jruby -S rp5 unpack samples
 jruby -S rp5 run samples/contributed/jwishy.rb
 ```
+Or if not using an installed jruby
+
+```bash
+rp5 unpack samples
+rp5 --nojruby run samples/contributed/jwishy.rb
+```
+
+Or if jruby is your default ruby, or you have smart version control system
+
+```bash
+rp5 unpack samples
+rp5 run samples/contributed/jwishy.rb
+```
 
 And voilà.
 
