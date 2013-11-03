@@ -4,7 +4,7 @@ Building and installing from the cloned repo unix:-
 ```bash
 git clone https://github.com/jashkenas/ruby-processing.git
 cd ruby-processing
-bundle install #Installs dependencies specified in Gemfile, *optional bundler is not a requirement*
+bundle install #Installs dependencies specified in Gemfile ties you to jruby, *optional bundler is not a requirement*
 rake       # This builds, and tests the ruby-processing-2.3.0.gem (external minitest is preferred)
 jruby -S gem install ruby-processing-2.3.0.gem  # to install locally may need sudo access
 ```
