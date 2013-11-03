@@ -1,12 +1,16 @@
+h3. Java
+
+I've found that ruby-processing runs just fine with both Oracle java 7 and OpenJDK 7 on linux, however the processing guys are not convinced and include a doctored version of the Oracle jre (jdk for the Mac) in their distribution. You should have at a minimum a java 7 jre installed (for the Mac the safest bet is to install the jdk1.70_45 from Oracle which is only available as 64bit).
+
+h3. Ruby
+
+Currently you can get away with MRI ruby (but then do not use bundler on the install as that will tie you to jruby). But the preferred option is to have jruby installed (at least jruby-1.7.4, preferably to match jruby-complete installed by ruby-processing).  
+
 h3. Platform
 
-
 Read processing-2.1 platform requirements according to the processing developers "here":http://wiki.processing.org/w/Supported_Platforms. This is particularly import for Mac and Windows users.
-
-Personally I've found that ruby-processing runs just fine with both Oracle java 7 and OpenJDK 7 on linux, so I take their full recommendations with a pinch of salt. In fact to get InvokeDynamic performance improvements available with jruby-1.7.4 you should do just that...
 However you do need a relatively decent graphics card to run sketches in P2D, or P3D mode (ideally the graphics card should support OPENGL 3.0+, _we test for this during install_ on linux and Mac, which is used under the hood by both P2D and P3D since processing-2.0) 
 
 h3. Software requirements
 
-
-You need a java runtime which can be Oracle java 7, OpenJDK 7. You also should have some form of ruby installed.  The install has been tested with MRI versions 1.9.3, 2.0, and an installed jruby (version 1.7.6). There is no absolute requirement to have jruby installed, because ruby-processing installs jruby-complete (jruby-1.7.6) but see "using rubygems":https://github.com/jashkenas/ruby-processing/wiki/Using-RubyGems for why you might want to.
+To use the auto-download build script (linux/Mac) you should have wget installed, certainly since processing-2.1 (which includes a bundled jre) you might prefer to just copy the processing/zip/tar into the vendors folder (as recommended for Windows users). Do the same for jruby-complete if you haven't got wget.
