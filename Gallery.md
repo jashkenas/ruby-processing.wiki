@@ -4,9 +4,9 @@ h3. Projects
 
 * [Basis][] provides a set of classes for easily plotting and interacting with data in arbitrary rectilinear 2D coordinate systems by specifying their basis vectors. Here is a [short guide][].
 * [Twitter Emotion Graphs][] Graphing the emotional state of Twitter in real-time
-* [pARP][]:http://saaientist.blogspot.com/2009/01/to-find-structural-variation-look-at.html: A DNA visualization and analysis application)
-* [Stalagmites][]:http://davidguttman.com/stalagmites
-* [Obama's Buzz][]:http://www.flickr.com/photos/epiphanizer/sets/72157608705277527/
+* [pARP][]
+* [Stalagmites][]
+* [Obama's Buzz][]
 * [Various scripts][]:http://github.com/TomK32/ruby-processing-samples: by Thomas R. Koll
 * [WeathRb][]:http://github.com/ih57452/WeathRb/tree/master: A weather radar data viewer.
 * [JRmidi][]:http://gist.github.com/189610: basic MIDI I/O-class with examples here:  http://gist.github.com/189611 http://gist.github.com/189613
@@ -34,3 +34,5 @@ h3. Web Applet (_feature no longer available_)
 [short guide]:http://avishek.net/blog/?p=562.
 [Twitter Emotion Graphs]:http://davidguttman.com/twitter_emotion_graphs
  [pARP]:http://saaientist.blogspot.com/2009/01/to-find-structural-variation-look-at.html
+[Stalagmites]:http://davidguttman.com/stalagmites
+[Obama's Buzz]:http://www.flickr.com/photos/epiphanizer/sets/72157608705277527/
