@@ -2,7 +2,7 @@ This gallery is for sharing what's possible with Ruby-Processing. If you're work
 
 h3. Projects
 
-* [Basis][]provides a set of classes for easily plotting and interacting with data in arbitrary rectilinear 2D coordinate systems by specifying their basis vectors. Here is a [short guide][]:http://avishek.net/blog/?p=562.
+* [Basis][] provides a set of classes for easily plotting and interacting with data in arbitrary rectilinear 2D coordinate systems by specifying their basis vectors. Here is a [short guide][].
 * [Twitter Emotion Graphs][]:http://davidguttman.com/twitter_emotion_graphs Graphing the emotional state of Twitter in real-time
 * [pARP][]:http://saaientist.blogspot.com/2009/01/to-find-structural-variation-look-at.html: A DNA visualization and analysis application)
 * [Stalagmites][]:http://davidguttman.com/stalagmites
@@ -31,3 +31,4 @@ h3. Web Applet (_feature no longer available_)
 [Web Applet]:http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/sand_traveler/index.html and code [Updated for processing-2.0][]:http://learning-ruby-processing.blogspot.co.uk/2013/02/sand-traveller-refactored-and-updated.html
 
 [Basis]:https://github.com/asengupta/Basis
+[short guide]:http://avishek.net/blog/?p=562.
