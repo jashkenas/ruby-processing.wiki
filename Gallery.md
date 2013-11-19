@@ -16,10 +16,10 @@ This gallery is for sharing what's possible with Ruby-Processing. If you're work
 ### Context Free Art
 
 * jashkenas version (stand alone library)
-[context_free][]:https://github.com/jashkenas/context_free
+[context_free][]
 
 * monkstone version (now available as an installable gem)
-[cf3ruby][]:https://github.com/monkstone/cf3ruby
+[cf3ruby][]
 ```bash
 jruby -S gem install cf3
 ```
