@@ -43,3 +43,5 @@ jruby -S gem install cf3
 [Presentation]:http://visuellemusik.vi.funpic.de/visualsynth.pdf
 [HD-Video]:http://www.vimeo.com/8181648
 [Interference]:http://gist.github.com/278929
+[context_free]:https://github.com/jashkenas/context_free
+[cf3ruby]:https://github.com/monkstone/cf3ruby
