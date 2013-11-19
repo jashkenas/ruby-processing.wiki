@@ -1,13 +1,21 @@
-All of the core Processing methods are available in Ruby-Processing, often in the standard Ruby under_score_fashion. So, the "Processing API":http://processing.org/reference/index.html is a good place to start.
+All of the core Processing methods are available in Ruby-Processing, often in the standard Ruby under_score_fashion. So, the [Processing API][] is a good place to start.
 
-Processing has a wealth of pure-Java libraries for PDF export, video, audio, OpenGL graphics, animation, typography, physics, raytracing, and many others, several of which come included with Ruby-Processing. You can find the rest at the "Processing Libraries Page":http://processing.org/reference/libraries, and download them and drop them into your @library@ folder.
+Processing has a wealth of pure-Java libraries for PDF export, video, audio, OpenGL graphics, animation, typography, physics, raytracing, and many others, several of which come included with Ruby-Processing. You can find the rest at the [Processing Libraries Page][], and download them and drop them into your `library` folder.
 
-To stay up-to-date with Ruby-Processing, as it develops, you can start "watching" it here on GitHub, or grab the RSS feed for "cutting-edge developments":http://github.com/feeds/jashkenas/commits/ruby-processing/master.
+To stay up-to-date with Ruby-Processing, as it develops, you can start "watching" it here on GitHub, or grab the RSS feed for [cutting-edge developments][]
 
-There's now a forum, kindly provided by the Processing folks. "Come on in and join the conversation.":http://forum.processing.org/two/categories/hardware-other-languages
+There's now a forum, kindly provided by the Processing folks. [Come on in and join the conversation][].
 
-If you're just learning to code for the first time, Ruby-Processing includes many of the examples from Daniel Shiffman's "Learning Processing":http://www.learningprocessing.com/, an introductory textbook.
+If you're just learning to code for the first time, Ruby-Processing includes many of the examples from Daniel Shiffman's [Learning Processing][], an introductory textbook.
 
-A very simple Textmate Bundle was created to run directly your ruby processing project in textmate : "link":http://github.com/tibastral/ruby-processing-tmbundle
+A very simple Textmate Bundle was created to run directly your ruby processing project in textmate : [link][]
 
-Alternatively install the jEdit community download "rp5.xml":http://community.jedit.org/?q=filestore/browse/20 commando file and (create/run/watch/app/applet) all from within the jEdit ide/editor. Another option for vim users is to run the sketch you are currently editing @:!rp5 run %@, there should also be way of creating a repl.
+Alternatively install the jEdit community download [rp5.xml][] commando file and (create/run/watch/app/applet) all from within the jEdit ide/editor. Another option for vim users is to run the sketch you are currently editing `:!rp5 run %`, there should also be way of creating a repl.
+
+[Processing API]:http://processing.org/reference/index.html
+[Processing Libraries Page]:http://processing.org/reference/libraries
+[cutting-edge developments]:http://github.com/feeds/jashkenas/commits/ruby-processing/master
+[Come on in and join the conversation]:http://forum.processing.org/two/categories/hardware-other-languages
+[Learning Processing]:http://www.learningprocessing.com/
+[link]:http://github.com/tibastral/ruby-processing-tmbundle
+[rp5.xml]:http://community.jedit.org/?q=filestore/browse/20
