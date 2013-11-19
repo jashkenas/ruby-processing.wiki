@@ -21,6 +21,6 @@ end
 
 This code will create a sketch with a control panel for adjusting the value of the `@opacity`, `@app_width`, `@options`, and `@paused` instance variables. The button will call the `reset!` method when clicked (a method defined by you in your sketch). The @app_width@ slider will range from 5 to 60 instead of (the default) 0 to 100. The instance variable will be initialized at 20 when the sketch is loaded. The `app_width` and `options` controls have had callbacks attached to them. The callbacks will run, passing in the value of the control, any time the control changes. It all looks like this:
 
-!http://s3.amazonaws.com/jashkenas/images/control_panel.png!
+![control panel](http://s3.amazonaws.com/jashkenas/images/control_panel.png)
 
 (`control_panel` replaces the previous `has_slider` functionality)
