@@ -28,7 +28,6 @@ jruby -S gem install cf3
 
 * Sand Traveler original [Web Applet][]
 
-[Web Applet]:http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/sand_traveler/index.html and code [Updated for processing-2.0][]:http://learning-ruby-processing.blogspot.co.uk/2013/02/sand-traveller-refactored-and-updated.html
 
 [Basis]:https://github.com/asengupta/Basis
 [short guide]:http://avishek.net/blog/?p=562.
@@ -45,3 +44,4 @@ jruby -S gem install cf3
 [Interference]:http://gist.github.com/278929
 [context_free]:https://github.com/jashkenas/context_free
 [cf3ruby]:https://github.com/monkstone/cf3ruby
+[Web Applet]:http://s3.amazonaws.com/jashkenas/ruby_processing_gallery/sand_traveler/index.html and code [Updated for processing-2.0]:http://learning-ruby-processing.blogspot.co.uk/2013/02/sand-traveller-refactored-and-updated.html
