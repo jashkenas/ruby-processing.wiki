@@ -1,6 +1,6 @@
 This gallery is for sharing what's possible with Ruby-Processing. If you're working on something, feel free to add a link to it here (these examples may need updating to run with ruby-processing-2.3.0, and web applets are no-longer available).
 
-h3. Projects
+###  Projects
 
 * [Basis][] provides a set of classes for easily plotting and interacting with data in arbitrary rectilinear 2D coordinate systems by specifying their basis vectors. Here is a [short guide][].
 * [Twitter Emotion Graphs][] Graphing the emotional state of Twitter in real-time
@@ -13,7 +13,7 @@ h3. Projects
 * [Oskar][]:http://gist.github.com/251981: MIDI-"VJ"-application:  [Presentation][]:http://visuellemusik.vi.funpic.de/visualsynth.pdf, [HD-Video][]:http://www.vimeo.com/8181648 - homage to Oskar Fischinger, pioneer in "visual music"
 * [Interference][]:http://gist.github.com/278929: Music generation by set operations - [Sound Example][]:http://soundcloud.com/visuelle-musik/interference/s:8Zlrd (set A, set B, result sets), [Quick Reference][]:http://visuellemusik.vi.funpic.de/interference.pdf
 
-h3. Context Free Art
+### Context Free Art
 
 * jashkenas version (stand alone library)
 [context_free][]:https://github.com/jashkenas/context_free
@@ -24,7 +24,7 @@ h3. Context Free Art
 jruby -S gem install cf3
 ```
 
-h3. Web Applet (_feature no longer available_)
+### Web Applet (_feature no longer available_)
 
 * Sand Traveler original [Web Applet][]
 
