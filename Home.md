@@ -1,6 +1,4 @@
-<div style="float: right;">
-!http://s3.amazonaws.com/jashkenas/images/ruby.jpg!
-</div>
+![ruby](http://s3.amazonaws.com/jashkenas/images/ruby.jpg)
 
 <pre style="width: 320px;">
 # A two year old legacy version (processing-1.5.1, jruby 1.6.5) is available as a pre-built rubygems gem!
