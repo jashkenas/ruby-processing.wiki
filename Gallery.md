@@ -3,7 +3,7 @@ This gallery is for sharing what's possible with Ruby-Processing. If you're work
 h3. Projects
 
 * [Basis][] provides a set of classes for easily plotting and interacting with data in arbitrary rectilinear 2D coordinate systems by specifying their basis vectors. Here is a [short guide][].
-* [Twitter Emotion Graphs][]:http://davidguttman.com/twitter_emotion_graphs Graphing the emotional state of Twitter in real-time
+* [Twitter Emotion Graphs][] Graphing the emotional state of Twitter in real-time
 * [pARP][]:http://saaientist.blogspot.com/2009/01/to-find-structural-variation-look-at.html: A DNA visualization and analysis application)
 * [Stalagmites][]:http://davidguttman.com/stalagmites
 * [Obama's Buzz][]:http://www.flickr.com/photos/epiphanizer/sets/72157608705277527/
@@ -32,3 +32,5 @@ h3. Web Applet (_feature no longer available_)
 
 [Basis]:https://github.com/asengupta/Basis
 [short guide]:http://avishek.net/blog/?p=562.
+[Twitter Emotion Graphs]:http://davidguttman.com/twitter_emotion_graphs
+ [pARP]:http://saaientist.blogspot.com/2009/01/to-find-structural-variation-look-at.html
