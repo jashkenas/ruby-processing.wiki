@@ -1,4 +1,4 @@
-All of the Processing methods, as explained in the [Processing Language API]:http://processing.org/reference/index.html, are available as instance methods on your Processing::App. (frame_rate, ellipse, and the 158 others.) This makes it easy as pie to use them within your sketch ( _NB: sketch below is a complete valid sketch, it does not need to be wrapped as a class_ ).
+All of the Processing methods, as explained in the [Processing Language API][], are available as instance methods on your Processing::App. (frame_rate, ellipse, and the 158 others.) This makes it easy as pie to use them within your sketch ( _NB: sketch below is a complete valid sketch, it does not need to be wrapped as a class_ ).
 
 ``` ruby
 # Triangles gone wild
@@ -99,3 +99,5 @@ end
 ```
 NB `map` here is the ruby function, not be confused with `processing` `map`, which you may also see used in examples.
 If you feel moved to push some of the samples even more towards the Ruby way, those contributions are warmly welcomed.
+
+[Processing Language API]:http://processing.org/reference/index.html
