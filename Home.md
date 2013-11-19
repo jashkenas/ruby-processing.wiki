@@ -12,7 +12,7 @@ see https://github.com/jashkenas/ruby-processing/releases, or clone
 this repository (to your local machine) to stay completely up to date.
 </pre>
 
-<div style="font-size: 150%; padding: 0 0 20px 0;">
+
 [[A brief history]]
 
 [[Getting Started]]
@@ -50,7 +50,7 @@ this repository (to your local machine) to stay completely up to date.
 [[Other Resources]]
 
 
-</div>
 
 
-"Changelog":https://github.com/jashkenas/ruby-processing/blob/master/CHANGELOG
+[Changelog][]
+[Changelog]:https://github.com/jashkenas/ruby-processing/blob/master/CHANGELOG
