@@ -7,9 +7,9 @@ h3. Projects
 * [pARP][]
 * [Stalagmites][]
 * [Obama's Buzz][]
-* [Various scripts][]:http://github.com/TomK32/ruby-processing-samples: by Thomas R. Koll
-* [WeathRb][]:http://github.com/ih57452/WeathRb/tree/master: A weather radar data viewer.
-* [JRmidi][]:http://gist.github.com/189610: basic MIDI I/O-class with examples here:  http://gist.github.com/189611 http://gist.github.com/189613
+* [Various scripts][] : by Thomas R. Koll
+* [WeathRb][] : A weather radar data viewer.
+* [JRmidi][] : basic MIDI I/O-class with examples here:  http://gist.github.com/189611 http://gist.github.com/189613
 * [Oskar][]:http://gist.github.com/251981: MIDI-"VJ"-application:  [Presentation][]:http://visuellemusik.vi.funpic.de/visualsynth.pdf, [HD-Video][]:http://www.vimeo.com/8181648 - homage to Oskar Fischinger, pioneer in "visual music"
 * [Interference][]:http://gist.github.com/278929: Music generation by set operations - [Sound Example][]:http://soundcloud.com/visuelle-musik/interference/s:8Zlrd (set A, set B, result sets), [Quick Reference][]:http://visuellemusik.vi.funpic.de/interference.pdf
 
@@ -36,3 +36,8 @@ h3. Web Applet (_feature no longer available_)
  [pARP]:http://saaientist.blogspot.com/2009/01/to-find-structural-variation-look-at.html
 [Stalagmites]:http://davidguttman.com/stalagmites
 [Obama's Buzz]:http://www.flickr.com/photos/epiphanizer/sets/72157608705277527/
+[Various scripts]:http://github.com/TomK32/ruby-processing-samples
+[WeathRb]:http://github.com/ih57452/WeathRb/tree/master
+[JRmidi]:http://gist.github.com/189610
+http://gist.github.com/189611 
+http://gist.github.com/189613
