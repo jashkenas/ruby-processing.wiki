@@ -1,4 +1,4 @@
-All of the Processing methods, as explained in the "Processing Language API":http://processing.org/reference/index.html, are available as instance methods on your Processing::App. (frame_rate, ellipse, and the 158 others.) This makes it easy as pie to use them within your sketch ( _NB: sketch below is a complete valid sketch, it does not need to be wrapped as a class_ ).
+All of the Processing methods, as explained in the [Processing Language API]:http://processing.org/reference/index.html, are available as instance methods on your Processing::App. (frame_rate, ellipse, and the 158 others.) This makes it easy as pie to use them within your sketch ( _NB: sketch below is a complete valid sketch, it does not need to be wrapped as a class_ ).
 
 ``` ruby
 # Triangles gone wild
@@ -15,9 +15,9 @@ def draw
 end
 ```
 
-Some variables that you might expect to find under their Processing names will be available by more Rubyish monikers, keyPressed becomes @key_pressed?@ and mousePressed becomes @mouse_pressed?@. The functions keyPressed, mousePressed become @key_pressed@ and @mouse_pressed@ ie without @?@.  And some things are better done with regular Ruby than with Processing; instead of using @load_strings("file.txt")@ to read in a file, consider @File.readlines("file.txt")@. For math you should prefer @x.to_f@ and @x**3@ to @Float(x)@ and @pow(x, 3)@.
+Some variables that you might expect to find under their Processing names will be available by more Rubyish monikers, keyPressed becomes `key_pressed?` and mousePressed becomes `mouse_pressed?`. The functions keyPressed, mousePressed become `key_pressed` and `mouse_pressed` ie without `?`.  And some things are better done with regular Ruby than with Processing; instead of using `load_strings("file.txt")` to read in a file, consider `File.readlines("file.txt")`. For math you should prefer `x.to_f` and `x**3` to `Float(x)` and `pow(x, 3)`.
 
-Because of this method madness, Processing::Apps have a convenience method for searching through them. @$app.find_method("ellipse")@ will return a list of the method names that may match what you're looking for: "ellipse", "ellipseMode", and "ellipse_mode".
+Because of this method madness, Processing::Apps have a convenience method for searching through them. `$app.find_method("ellipse")` will return a list of the method names that may match what you're looking for: "ellipse", "ellipseMode", and "ellipse_mode".
 
 h2. Including Processing API Methods In Your Own Classes
 
@@ -97,5 +97,5 @@ File.open("data.txt").each_line do |line|
   end
 end
 ```
-NB @map@ here is the ruby function, not be confused with @processing@ @map@, which you may also see used in examples.
+NB `map` here is the ruby function, not be confused with `processing` `map`, which you may also see used in examples.
 If you feel moved to push some of the samples even more towards the Ruby way, those contributions are warmly welcomed.
