@@ -9,7 +9,7 @@ It will pack up your app, its data folder, all of the libraries that it's loadin
 For Windows and Linux, the .app acts as a folder containing executable programs. You can rename it or share it as is (one caveat is that any custom ruby-libraries need be to wrapped in an eponymous folder, as per the original library, and not nested see vecmath library).
 
 
-This almost certainly won't work like this since oracle jdk7 you help fix it as a Mac user we need an new Info.plist.erb
+Illustration below almost certainly won't work since oracle jdk7, you help fix it as a Mac user we need an new Info.plist.erb.
 
 ![dock](http://s3.amazonaws.com/jashkenas/images/dock_ruby_processing_app.png)
 
