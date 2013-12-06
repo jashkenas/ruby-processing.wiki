@@ -16,7 +16,7 @@ Windows user might prefer to use "github for windows":http://windows.github.com/
 
 Alternatively there is a "zipped source for latest release here.":https://github.com/jashkenas/ruby-processing/releases Simply unzip/untar the archive in your local directory and use rake as described previously.
 
-Ruby-Processing provides you with the @rp5@ command, which is what you'll use to run all the Ruby-Processing commands. Try typing @rp5 --help@ to get a brief overview of the options. If you're ready to try out an example, then let's get started by unpacking the folder of samples so that you can examine and run them. Go to a folder where you'd like to store the samples, and type:
+Ruby-Processing provides you with the `rp5` command, which is what you'll use to run all the Ruby-Processing commands. Try typing `rp5 --help` to get a brief overview of the options. If you're ready to try out an example, then let's get started by unpacking the folder of samples so that you can examine and run them. Go to a folder where you'd like to store the samples, and type:
 
 ```bash
 jruby -S rp5 unpack samples
@@ -45,7 +45,7 @@ See also examples from the "Learning Processing":http://learningprocessing.com b
 h2. Making Your Own
 
 Since the latest release bare sketches are preferred, although class wrapped sketches are still supported.
-Because every sketch has a @setup@ method, called once at the start, and a @draw@ method, called continuously as it animates; Ruby-Processing includes a sketch creator to get you started on the right foot with the proper (minimal) boilerplate. Using @rp5 create my_sketch 800 600@, will generate a Processing::App that's 800 by 600 pixels in size, and just displays a blank window. 
+Because every sketch has a `setup` method, called once at the start, and a `draw` method, called continuously as it animates; Ruby-Processing includes a sketch creator to get you started on the right foot with the proper (minimal) boilerplate. Using `rp5 create my_sketch 800 600`, will generate a Processing::App that's 800 by 600 pixels in size, and just displays a blank window. 
 
 ```ruby
 def setup
