@@ -12,9 +12,9 @@ jruby -S gem install ruby-processing-2.3.1.gem  # to install locally may need su
 gem install ruby-processing-2.3.1.gem  # to install locally may need sudo access especially ubuntu
 ```
 
-Windows user might prefer to use "github for windows":http://windows.github.com/ to clone repo, I'm not sure there is a rake-gui for windows, so some terminal work will be required.
+Windows user might prefer to use [github for windows](http://windows.github.com/) to clone repo, I'm not sure there is a rake-gui for windows, so some terminal work will be required.
 
-Alternatively there is a "zipped source for latest release here.":https://github.com/jashkenas/ruby-processing/releases Simply unzip/untar the archive in your local directory and use rake as described previously.
+Alternatively there is a [zipped source for latest release here.](https://github.com/jashkenas/ruby-processing/releases) Simply unzip/untar the archive in your local directory and use rake as described previously.
 
 Ruby-Processing provides you with the `rp5` command, which is what you'll use to run all the Ruby-Processing commands. Try typing `rp5 --help` to get a brief overview of the options. If you're ready to try out an example, then let's get started by unpacking the folder of samples so that you can examine and run them. Go to a folder where you'd like to store the samples, and type:
 
