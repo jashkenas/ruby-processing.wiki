@@ -1,5 +1,5 @@
-Read platform requirements "here":https://github.com/jashkenas/ruby-processing/wiki/Platform-and-Environment
-Before you start you might wish to install jruby on your system see "here":http://www.jruby.org/
+Read platform requirements [here]:https://github.com/jashkenas/ruby-processing/wiki/Platform-and-Environment
+Before you start you might wish to install jruby on your system see [here]:http://www.jruby.org/
 Building and installing from the cloned repo unix:-
 ```bash
 git clone https://github.com/jashkenas/ruby-processing.git
