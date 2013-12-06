@@ -42,7 +42,7 @@ And voilà.
 
 See also examples from the [Learning Processing](http://learningprocessing.com) book, check out [Learning Processing with Ruby](http://github.com/jashkenas/learning-processing-with-ruby), and [download the examples](http://github.com/jashkenas/learning-processing-with-ruby/zipball/master) (note many of the sketches will need updating for processing-2.0, and the latest ruby-processing).
 
-h2. Making Your Own
+## Making Your Own
 
 Since the latest release bare sketches are preferred, although class wrapped sketches are still supported.
 Because every sketch has a `setup` method, called once at the start, and a `draw` method, called continuously as it animates; Ruby-Processing includes a sketch creator to get you started on the right foot with the proper (minimal) boilerplate. Using `rp5 create my_sketch 800 600`, will generate a Processing::App that's 800 by 600 pixels in size, and just displays a blank window. 
@@ -57,7 +57,7 @@ def draw
 end
 ```
 
-h2. P3D sketches
+## P3D sketches
 
 `jruby -S rp5 create my_sketch --p3d 800 600`
 
@@ -71,6 +71,6 @@ def draw
 end
 ```
 
-h2. Windows caveats
+## Windows caveats
    
 Gem install didn't seem to create environment variable **RP5_ROOT** upon which ruby-processing depends.  Adding this environment variable to the path of the gem seemed to do the trick.  If you're getting some errors where you don't know what's going on this might be the issue. 
