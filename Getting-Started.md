@@ -40,7 +40,7 @@ And voilà.
 
 ![jwishy](http://s3.amazonaws.com/jashkenas/images/jwishy.png)
 
-See also examples from the [Learning Processing](http://learningprocessing.com) book, check out [Learning Processing with Ruby]:(http://github.com/jashkenas/learning-processing-with-ruby), and [download the examples](http://github.com/jashkenas/learning-processing-with-ruby/zipball/master) (note many of the sketches will need updating for processing-2.0, and the latest ruby-processing).
+See also examples from the [Learning Processing](http://learningprocessing.com) book, check out [Learning Processing with Ruby](http://github.com/jashkenas/learning-processing-with-ruby), and [download the examples](http://github.com/jashkenas/learning-processing-with-ruby/zipball/master) (note many of the sketches will need updating for processing-2.0, and the latest ruby-processing).
 
 h2. Making Your Own
 
