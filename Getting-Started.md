@@ -59,7 +59,7 @@ end
 
 h2. P3D sketches
 
-@jruby -S rp5 create my_sketch --p3d 800 600@
+`jruby -S rp5 create my_sketch --p3d 800 600`
 
 ```ruby
 def setup
@@ -73,4 +73,4 @@ end
 
 h2. Windows caveats
    
-Gem install didn't seem to create environment variable %RP5_ROOT% upon which ruby-processing depends.  Adding this environment variable to the path of the gem seemed to do the trick.  If you're getting some errors where you don't know whats going on this might be the issue. 
+Gem install didn't seem to create environment variable **RP5_ROOT** upon which ruby-processing depends.  Adding this environment variable to the path of the gem seemed to do the trick.  If you're getting some errors where you don't know what's going on this might be the issue. 
