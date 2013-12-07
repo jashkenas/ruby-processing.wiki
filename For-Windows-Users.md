@@ -1,13 +1,4 @@
 ### This a bit theoretical (untested, please correct me if I am wrong) ###
-If you don't have jruby-1.7.8 installed you can read about the [windows installer here](http://jruby.org/download), which ideally you should install. Otherwise you will need to have a regular ruby installed (at least version 1.9.3). The windows install relies on you manually supplying jruby-complete(version).jar and the distribution processing(version).zip, these should both be placed in the vendors/windows folder (edit the Rakefile if you are using 64bit version of processing, currently designed to use processing-2.1b1).
+If you don't have jruby-1.7.9 installed you can read about the [windows installer here](http://jruby.org/download), which ideally you should install. Otherwise you will need to have a regular ruby installed (at least version 1.9.3). In any event you will need to have java installed (preferably jdk1.7.0_045), you cannot rely on the version included with processing. In addition to setting the processing root it may also be necessary to set the path to ruby-processing root in the .rp5rc file. The post installer uses wget to download jruby-complete, however if you haven't got wget, you can manually download jruby-complete and put in the the vendors folder and re-run `install_jruby_complete`
 
-**Note** for the development version you only need to put the jruby-complete in the vendors folder if you haven't got wget installed
 
-Then all you need to do build and install ruby-processing is to cd to ruby-processing
-```bash
-rake 
-```
-depending on your setup you may be able to test the build
-```bash
-rake test
-```
