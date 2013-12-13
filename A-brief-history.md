@@ -9,6 +9,6 @@ To facilitate the use of rubygems with ruby-processing, the default setting was 
 Return to rubygem hosting, by using vanilla processing jars in-situ to provide processing jars (via classpath) and installed jruby (add jruby-complete post install option). Get the [development version][] here.
 
 [CHANGELOG]:https://github.com/jashkenas/ruby-processing/blob/master/CHANGELOG
-[November 2012]:http://learning-ruby-processing.blogspot.co.uk/2013/11/working-towards-returing-to-ruby.html
+[November 2012]:http://learning-ruby-processing.blogspot.co.uk/2012/12/testing-ruby-processing-with-processing.html
 
 [development version]:https://github.com/monkstone/JRubyArt
