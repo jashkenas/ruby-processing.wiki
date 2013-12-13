@@ -6,6 +6,9 @@ Starting in [November 2012][], Martin Prout (monkstone) began work on updating r
 To facilitate the use of rubygems with ruby-processing, the default setting was changed to using an external (installed jruby). The fisica library also requires an external jruby. However certain sketches, notably shader and image manipulation sketches seem to require the vendored jruby to run (using the --nojruby flag). The change to using processing-2.1 (last previous was processing-2.0.3) is also very significant since default version of java is now java 7 (also it has become dangerous to assume that java is pre-installed). The build script is now platform dependent.
 
 ### Future
-Return to rubygem hosting, by using vanilla processing jars in-situ to provide processing jars (via classpath) and installed jruby (offering jruby-complete as a post install option?).
+Return to rubygem hosting, by using vanilla processing jars in-situ to provide processing jars (via classpath) and installed jruby (add jruby-complete post install option). Get the [development version][] here.
+
 [CHANGELOG]:https://github.com/jashkenas/ruby-processing/blob/master/CHANGELOG
-[November 2012]:http://learning-ruby-processing.blogspot.co.uk/2012/12/testing-ruby-processing-with-processing.html . Work in progress see [development branch]:https://github.com/monkstone/ruby-processing .
+[November 2012]:http://learning-ruby-processing.blogspot.co.uk/2013/11/working-towards-returing-to-ruby.html
+
+[development version]:https://github.com/monkstone/JRubyArt
