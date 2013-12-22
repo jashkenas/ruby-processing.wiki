@@ -1,7 +1,7 @@
 ## Windows and Mac
 For Windows and Mac users you could probably do much worse than following [Jruby.org][] instructions. 
 ## Linux
-For most linux users `rvm` will probably be a pain, and further the distro supplied version of `jruby` will be hopelessly out of date (with the exception of ArchLinux). 
+For most individual linux users `rvm` will probably be a pain, and further the distro supplied version of `jruby` will be hopelessly out of date (with the exception of ArchLinux). 
 ### ArchLinux 
 Installation is a simple as
 ```bash
