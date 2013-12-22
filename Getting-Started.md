@@ -1,6 +1,8 @@
 Read platform requirements [here](https://github.com/jashkenas/ruby-processing/wiki/Platform-and-Environment). Before you start you might wish to install jruby on your system see [jruby site](http://www.jruby.org/), you will also need to install vanilla processing (processing-2.0.3 MacOSX, and preferably processing-2.1.0 for everyone else, although other versions may also work). You will also need to set your `PROCESSING_ROOT` in your `.rp5rc` configuration file, this is easiest done by running the `SetProcessingRoot.pde` (see this [gist](https://gist.github.com/monkstone/7438749)) sketch from the vanilla processing ide.
 
 ```bash
+gem install ruby-processing
+install_jruby_complete   # uses wget to download and install jruby-complete-1.7.9.jar
 rp5 unpack samples
 rp5 run samples/contributed/jwishy.rb
 ```
