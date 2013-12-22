@@ -49,5 +49,6 @@ end
 ```
 
 ## Windows caveats
-   
+You may not have `wget` installed, if so you can download the jar into the `vendors` folder, before running 'install_jruby_complete`
+    
 Gem install didn't seem to create environment variable **RP5_ROOT** upon which ruby-processing depends.  Adding this environment variable to the path of the gem seemed to do the trick.  If you're getting some errors where you don't know what's going on this might be the issue. 
