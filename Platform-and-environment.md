@@ -4,7 +4,7 @@ I've found that ruby-processing runs just fine with both Oracle java 7 and OpenJ
 
 ### Ruby
 
-You can install ruby-processing using MRI ruby (but should consider installing jruby to use gems with ruby-processing). 
+You can install ruby-processing using MRI ruby version 1.9.3+ (but should consider installing jruby-1.7.9 to use gems with ruby-processing). 
 
 ### Platform
 
