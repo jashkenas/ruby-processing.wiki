@@ -1,3 +1,11 @@
+**Why are the processing jars no longer included in the ruby-processing gem**
+
+Blame the rubygems guys (well don't blame them really in tis entirely understandable), they are not for profit organisation, so they can't afford to deliver large gems for free. 
+
+**Why are the jruby-complete jars no longer included in the ruby-processing gem**
+
+Same as above, although future versions of jruby-complete (version 9000) might be getting smaller.
+
 **Why do I keep getting these warning messages when I run ruby-processing?**
 
 **array_2d.rb:20 warning: ambiguous Java methods found, using background(int)**
