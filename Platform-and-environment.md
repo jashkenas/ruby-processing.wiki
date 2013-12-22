@@ -11,6 +11,6 @@ You can install ruby-processing using MRI ruby version 1.9.3+ (but should consid
 Read processing-2.1 platform requirements according to the processing developers "here":http://wiki.processing.org/w/Supported_Platforms. This is particularly import for Mac and Windows users.
 However you do need a relatively decent graphics card to run sketches in P2D, or P3D mode (ideally the graphics card should support OPENGL 3.0+, _we test for this during install_ on linux and Mac, which is used under the hood by both P2D and P3D since processing-2.0) 
 
-h3. Software requirements
+### Software requirements
 
 Ideally you will have `wget` installed, but you can get by without it you should have installed version of vanilla processsing.
