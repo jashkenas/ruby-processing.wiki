@@ -13,4 +13,4 @@ However you do need a relatively decent graphics card to run sketches in P2D, or
 
 ### Software requirements
 
-Ideally you will have `wget` installed, but you can get by without it you should have installed version of vanilla processsing.
+Ideally you will have `wget` installed, but you can get by without it you should have a recent installed version of vanilla processsing.
