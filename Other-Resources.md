@@ -2,7 +2,7 @@ All of the core Processing methods are available in Ruby-Processing, often in th
 
 Processing has a wealth of pure-Java libraries for PDF export, video, audio, OpenGL graphics, animation, typography, physics, raytracing, and many others, several of which come included with Ruby-Processing. You can find the rest at the [Processing Libraries Page][], and download them and drop them into your `library` folder, actually since processing-2.0 many libararies can be installed from the processing ide.
 
-To stay up-to-date with Ruby-Processing, as it develops, you can start "watching" the development branch [bleeding-edge developments][]
+To stay up-to-date with Ruby-Processing, as it develops, you can start "watching" the development branch for [bleeding-edge developments][]
 
 There's now a forum, kindly provided by the Processing folks. [Come on in and join the conversation][].
 
