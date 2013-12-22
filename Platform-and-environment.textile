@@ -1,10 +1,10 @@
 h3. Java
 
-I've found that ruby-processing runs just fine with both Oracle java 7 and OpenJDK 7 on linux, however the processing guys are not convinced, and include a doctored version of the Oracle jre (jdk for the Mac) in their distribution (I don't think you can use this for ruby-processing). You should have at a minimum a java 7 jre installed (for the Mac the safest bet is to install the jdk1.7.0_45 from Oracle which is only available as a 64bit version). The adventurous might be interested to know Oracle java 8 can also be used (since processing-2.1), and performance improvements have been seen.
+I've found that ruby-processing runs just fine with both Oracle java 7 and OpenJDK 7 on linux, however the processing guys are not convinced, and include a doctored version of the Oracle jre (jdk for the Mac) in their distribution since processing-2.1.0 (I don't think you can use this for ruby-processing). You should have at a minimum a java 6 jre installed for the Mac, and java 7 Windows and Linux. The adventurous might be interested to know Oracle java 8 can also be used (since processing-2.1), and performance improvements have been seen.
 
 h3. Ruby
 
-Currently you can get away with MRI ruby (but then do not use bundler on the install as that will tie you to jruby). But the preferred option is to have jruby installed (at least jruby-1.7.4, but preferably to match the version of jruby-complete installed by ruby-processing).  
+You can install ruby-processing using MRI ruby (but should consider installing jruby to use gems with ruby-processing). 
 
 h3. Platform
 
@@ -13,4 +13,4 @@ However you do need a relatively decent graphics card to run sketches in P2D, or
 
 h3. Software requirements
 
-To use the auto-download build script (linux/Mac) you should have wget installed, certainly since processing-2.1 (which includes a bundled jre) you might prefer to just copy the processing/zip/tar into the vendors folder (as recommended for Windows users). Do the same for jruby-complete if you haven't got wget. Bundler is entirely optional but promises deliver you from gem hell. Mac users might use some management system (RVM etc) to manage their ruby environment but this could come a cost you are trusting someone else or at least a script they've written to manage your system, it is up to you.
+Ideally you will have `wget` installed, but you can get by without it you should have installed version of vanilla processsing.
