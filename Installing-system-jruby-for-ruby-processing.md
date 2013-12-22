@@ -1,7 +1,7 @@
 ## Windows and Mac
 For Windows and Mac users you could probably do much worse than following [Jruby.org][] instructions. 
 ## Linux
-For most linux users RVM will be a pain, and further the distro supplied version of ruby-processing will be hopelessly out of date (with the exception of ArchLinux). 
+For most linux users `rvm` will probably be a pain, and further the distro supplied version of `jruby` will be hopelessly out of date (with the exception of ArchLinux). 
 ### ArchLinux 
 Installation is a simple as
 ```bash
@@ -16,7 +16,7 @@ This will be useful if for nothing other than making it easy to install regular 
 ### Ubuntu and other debian flavours
 Download and unzip [tarball][] into /opt (well that is where, _by convention_, such packages live), then create a symbolic link to jruby executable using update-alternatives as follows:-
 ```
-sudo update-alternatives --install /usr/bin/jruby ruby /opt/jruby-1.7.6/bin/jruby 100
+sudo update-alternatives --install /usr/bin/jruby ruby /opt/jruby-1.7.9/bin/jruby 100
 ```
 On ubuntu/kubuntu at least, you usually need sudo to install gems, and they get installed in /var/lib/gems/1.9.1 so you might like to set your GEM_HOME and PATH environmental variables appropriately. To be sure, it probably best to install ruby-processing and any other gems you might like to use ( _with ruby-processing_ ) using:-
 ```
