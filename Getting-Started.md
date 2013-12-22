@@ -1,39 +1,14 @@
-Read platform requirements [here](https://github.com/jashkenas/ruby-processing/wiki/Platform-and-Environment)
-Before you start you might wish to install jruby on your system see [here](http://www.jruby.org/)
-Building and installing from the cloned repo unix:-
-```bash
-git clone https://github.com/jashkenas/ruby-processing.git
-cd ruby-processing
-# optional step for bundler users
-bundle install # can be used to tie ruby-processing to jruby, and installs build dependencies 
-rake       # This builds, and tests the ruby-processing-2.3.1.gem (an external minitest is preferred)
-jruby -S gem install ruby-processing-2.3.1.gem  # to install locally may need sudo access
-# or if not using an installed jruby (or if you have a clever way of managing gem hell)
-gem install ruby-processing-2.3.1.gem  # to install locally may need sudo access especially ubuntu
-```
-
-Windows user might prefer to use [github for windows](http://windows.github.com/) to clone repo, I'm not sure there is a rake-gui for windows, so some terminal work will be required.
-
-Alternatively there is a [zipped source for latest release here.](https://github.com/jashkenas/ruby-processing/releases) Simply unzip/untar the archive in your local directory and use rake as described previously.
-
-Ruby-Processing provides you with the `rp5` command, which is what you'll use to run all the Ruby-Processing commands. Try typing `rp5 --help` to get a brief overview of the options. If you're ready to try out an example, then let's get started by unpacking the folder of samples so that you can examine and run them. Go to a folder where you'd like to store the samples, and type:
+Read platform requirements [here](https://github.com/jashkenas/ruby-processing/wiki/Platform-and-Environment). Before you start you might wish to install jruby on your system see [here](http://www.jruby.org/), you will also need to install vanilla processing (processing-2.0.3 MacOSX, and preferably processing-2.1.0 for everyone else, although other versions may also work). You will also need to set your `PROCESSING_ROOT` in your '.rp5rc` configuration file, this is easiest done by running the `SetProcessingRoot.pde` (see this gist) sketch from the vanilla processing ide.
 
 ```bash
-jruby -S rp5 unpack samples
-jruby -S rp5 run samples/contributed/jwishy.rb
+rp5 unpack samples
+rp5 run samples/contributed/jwishy.rb
 ```
 Or if not using an installed jruby
 
 ```bash
 rp5 unpack samples
 rp5 --nojruby run samples/contributed/jwishy.rb
-```
-
-Or if jruby is your default ruby, or you have smart ruby version control system
-
-```bash
-rp5 unpack samples
-rp5 run samples/contributed/jwishy.rb
 ```
 
 And voilà.
