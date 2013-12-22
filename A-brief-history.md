@@ -6,7 +6,7 @@ Starting in [November 2012][], Martin Prout (monkstone) began work on updating r
 To facilitate the use of rubygems with ruby-processing, the default setting was changed to using an external (installed jruby). The fisica library also requires an external jruby. However certain sketches, notably shader and image manipulation sketches seem to require the vendored jruby to run (using the --nojruby flag). The change to using processing-2.1 is also very significant since default version of java is now java 7, does not seem to play well on the Mac (which is why we are recommending processing-2.0.3 on the Mac also it has become dangerous to assume that java is pre-installed eg MacOSX Mavericks). Ruby-processing returned as a rubygem release 22 December 2013.
 
 ### Future
-More performance improvements are expected from jruby-9000 and jdk8 both due to be released in 2014. Get the [development version][] here.
+More performance improvements are expected from jruby-9000 and jdk8 both due to be released in 2014. Get the [development version][] of ruby-processing here.
 
 [CHANGELOG]:https://github.com/jashkenas/ruby-processing/blob/master/CHANGELOG
 [November 2012]:http://learning-ruby-processing.blogspot.co.uk/2012/12/testing-ruby-processing-with-processing.html
