@@ -18,10 +18,10 @@ Download and unzip [tarball][] into /opt (well that is where, _by convention_, s
 ```
 sudo update-alternatives --install /usr/bin/jruby ruby /opt/jruby-1.7.9/bin/jruby 100
 ```
-On ubuntu/kubuntu at least, you usually need sudo to install gems, and they get installed in /var/lib/gems/1.9.1 so you might like to set your GEM_HOME and PATH environmental variables appropriately. To be sure, it probably best to install ruby-processing and any other gems you might like to use ( _with ruby-processing_ ) using:-
+On ubuntu/kubuntu at least, you usually need sudo to install gems, and they get installed in /var/lib/gems/1.9.1 so you might like to set your GEM_HOME and PATH environmental variables appropriately. To be absolutely sure, it probably best to install ruby-processing and any other gems you might like to use ( _with ruby-processing_ ) using:-
 ```
 sudo jruby -S gem install my_gem.gem
 ```
-
+Although this may not be necessary depending on your setup (`gem install ..` may suffice).
 [tarball]:http://jruby.org/download
 [Jruby.org]:http://jruby.org/getting-started
