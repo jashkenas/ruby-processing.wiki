@@ -1,8 +1,8 @@
 All of the core Processing methods are available in Ruby-Processing, often in the standard Ruby under_score_fashion. So, the [Processing API][] is a good place to start.
 
-Processing has a wealth of pure-Java libraries for PDF export, video, audio, OpenGL graphics, animation, typography, physics, raytracing, and many others, several of which come included with Ruby-Processing. You can find the rest at the [Processing Libraries Page][], and download them and drop them into your `library` folder.
+Processing has a wealth of pure-Java libraries for PDF export, video, audio, OpenGL graphics, animation, typography, physics, raytracing, and many others, several of which come included with Ruby-Processing. You can find the rest at the [Processing Libraries Page][], and download them and drop them into your `library` folder, actually since processing-2.0 many libararies can be installed from the processing ide.
 
-To stay up-to-date with Ruby-Processing, as it develops, you can start "watching" it here on GitHub, or grab the RSS feed for [cutting-edge developments][]
+To stay up-to-date with Ruby-Processing, as it develops, you can start "watching" the development branch [bleeding-edge developments][]
 
 There's now a forum, kindly provided by the Processing folks. [Come on in and join the conversation][].
 
@@ -14,7 +14,7 @@ Alternatively install the jEdit community download [rp5.xml][] commando file and
 
 [Processing API]:http://processing.org/reference/index.html
 [Processing Libraries Page]:http://processing.org/reference/libraries
-[cutting-edge developments]:http://github.com/feeds/jashkenas/commits/ruby-processing/master
+[bleeding-edge developments]:https://github.com/monkstone/JRubyArt
 [Come on in and join the conversation]:http://forum.processing.org/two/categories/hardware-other-languages
 [Learning Processing]:http://www.learningprocessing.com/
 [link]:http://github.com/tibastral/ruby-processing-tmbundle
