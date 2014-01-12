@@ -2,7 +2,7 @@ Read platform requirements [here](https://github.com/jashkenas/ruby-processing/w
 
 ```bash
 gem install ruby-processing
-install_jruby_complete   # uses wget to download and install jruby-complete-1.7.9.jar
+install_jruby_complete   # uses wget to download and install jruby-complete-1.7.10.jar
 rp5 unpack samples
 rp5 run samples/contributed/jwishy.rb
 ```
