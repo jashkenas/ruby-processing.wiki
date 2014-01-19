@@ -1,7 +1,7 @@
 ### This a bit theoretical (untested, please correct me if I am wrong) ###
 You should have regular (vanilla) processing installed.
 
-At a minimum you will need to java installed ( _preferably `jdk1.7.0_45`_ ), you cannot rely on the version included with processing. You will also need a version of ruby installed, preferably jruby-1.7.10, which you can get here [windows installer](http://jruby.org/download). You can get by with a regular ruby installation (at least version 1.9.3), but you would need to use the --nojruby option on all sketches.  
+At a minimum you will need to java installed ( _preferably `jdk1.7.0_51`_ ), you cannot rely on the version included with processing. You will also need a version of ruby installed, preferably jruby-1.7.10, which you can get here [windows installer](http://jruby.org/download). You can get by with a regular ruby installation (at least version 1.9.3), but you would need to use the --nojruby option on all sketches.  
 
 ###Configuration###
 In addition to setting the processing root (if you follow [PhiLhos](http://forum.processing.org/two/discussion/comment/7726#Comment_7726) lead this could be `c:/Java/Processing-2.1.0`, note no stupid folder names with spaces or other daft/illegal characters) it may also be necessary to set the path to ruby-processing root `RP5_HOME` in the .rp5rc file ( _because of lack of relative path support?_ ). The post installer uses wget to download jruby-complete, however if you haven't got wget, you can manually download jruby-complete and put in the the vendors folder and re-run `install_jruby_complete`
