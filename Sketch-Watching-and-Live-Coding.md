@@ -14,7 +14,7 @@ irb(main):003:1> end
 irb(main):004:0> $app.background = 0.5, 0.5, 0.5, 0.035
 ```
 
-This opens up the *WishyWorm* example in a window, and redefines the `bluish` method to return a function of the `y_wiggle`. The blue begins to pulse. Then the background is set to be a mostly transparent gray. For ruby-processing-1.0.11 [pry][] does work as well but is a bit flakey in my hands.
+This opens up the *WishyWorm* example in a window, and redefines the `bluish` method to return a function of the `y_wiggle`. The blue begins to pulse. Then the background is set to be a mostly transparent gray. For ruby-processing-1.0.11 [pry][] was reported as working. It also seems to work with current version but it is a bit flakey in my hands.
 
 ![jwishy pic](http://s3.amazonaws.com/jashkenas/images/jwishy_trans.png)
 
