@@ -1,6 +1,6 @@
 **Why are the processing jars no longer included in the ruby-processing gem**
 
-Blame the rubygems guys (well don't blame them really it is entirely understandable), they are not for profit organisation, so they can't afford to deliver large gems for free. 
+Blame the rubygems guys (well don't blame them really it is entirely understandable), they are not for profit organisation, so they can't afford to deliver large gems for free, further jars are not guareanteed to be cross platform compatible. 
 
 **Why are the jruby-complete jars no longer included in the ruby-processing gem**
 
