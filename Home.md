@@ -6,7 +6,8 @@
 gem install ruby-processing
 ```
 However this version of ruby-processing depends on you having a locally installed version of 
-<a href="http://processing.org/tutorials/gettingstarted/">vanilla processing</a> and you should install that first (processing-2.0.3 for Mac and processing-2.1.0 for everyone else) see getting started for detailed instructions (you also need to set `PROCESSING_ROOT` in `.rp5rc`.
+<a href="http://processing.org/tutorials/gettingstarted/">vanilla processing</a> 
+and you should install that first (processing-2.0.3 for Mac and processing-2.1.0 for everyone else) see getting started for detailed instructions (you also need to set `PROCESSING_ROOT` in `.rp5rc`.
 </pre>
 
 
