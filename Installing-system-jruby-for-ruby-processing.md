@@ -1,5 +1,5 @@
 ## Windows and Mac
-For Windows and Mac users you could probably do much worse than following [Jruby.org][] instructions. 
+For Windows and Mac users you could probably do much worse than following [JRuby.org][] instructions. 
 ## Linux
 For most individual linux users `rvm` will probably be a pain, and further the distro supplied version of `jruby` will be hopelessly out of date (with the exception of ArchLinux). 
 ### ArchLinux 
@@ -24,4 +24,4 @@ sudo jruby -S gem install my_gem.gem
 ```
 Although this may not be necessary depending on your setup (`gem install ..` may suffice).
 [tarball]:http://jruby.org/download
-[Jruby.org]:http://jruby.org/getting-started
+[JRuby.org]:http://jruby.org/getting-started
