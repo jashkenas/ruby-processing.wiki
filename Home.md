@@ -2,9 +2,9 @@
 
 <pre style="width: 320px;">
 * The current version of ruby-processing is now available from <a href="http://rubygems.org/gems/ruby-processing">rubygems.org</a>
-```bash
+<br><b>
 gem install ruby-processing
-```
+</b><br/>
 However this version of ruby-processing depends on you having a locally installed version
 of <a href="http://processing.org/tutorials/gettingstarted/">vanilla processing</a> and you should install that first (processing-2.0.3 for Mac and 
 processing-2.1.0 for everyone else). You also need to set the `PROCESSING_ROOT` in `.rp5rc`
