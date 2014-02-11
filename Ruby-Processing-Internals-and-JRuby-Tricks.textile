@@ -27,7 +27,11 @@ For a fuller description of JRuby internals, take a look at "JRuby Wiki":https:/
 
 * Since JRuby-1.7 there has been much performance tuning read about "Invoke-Dynamic":https://github.com/jruby/jruby/wiki/PerformanceTuning here, currently it is turned off by default, with an expectation that by jdk8 (Spring 2014) and jruby-9000 (that version number might be a joke) it will be on by default.
 
-* JRuby 1.7.5 is very, very close to 100% compatible with the Ruby language (version-1.9.3). Any libraries that are pure-Ruby and stay away from POSIX-only functions or platform-specific features are generally compatible with JRuby. You even use the @--2.0@ flag to set ruby-2.0 compatibility @export JRUBY_OPTS=--2.0@ or @compat.version=2.0@ in .jrubyrc (in home or even local directory).
+* JRuby 1.7.10 is very, very close to 100% compatible with the Ruby language (version-1.9.3). Any libraries that are pure-Ruby and stay away from POSIX-only functions or platform-specific features are generally compatible with JRuby. You even use the @--2.0@ flag to set ruby-2.0 compatibility @export JRUBY_OPTS=--2.0@ or @compat.version=2.0@ in .jrubyrc (in home or even local directory, configuring jruby).
+
+* Configuring jruby
+
+Should you require anything more complicated read about "configuring jruby here.":https://github.com/jruby/jruby/wiki/ConfiguringJRuby
 
 h2. JRuby Tricks & Tips
 
@@ -66,7 +70,3 @@ JRuby does a wonderful thing with Ruby's blocks, where a block can be converted 
   button = javax.swing.JButton.new "Press me!"
   button.add_action_listener {|event| event.source.text = "I done been pressed." }
 ```
-
-Configuring jruby
-
-Should you require anything more complicated read about [configuring jruby here]:https://github.com/jruby/jruby/wiki/ConfiguringJRuby
