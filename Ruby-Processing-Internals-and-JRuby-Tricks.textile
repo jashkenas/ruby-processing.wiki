@@ -34,7 +34,7 @@ Should you require anything more complicated read about "configuring jruby here.
 
 h2. JRuby Tricks & Tips
 
-These tricks are taken from the JRuby wiki page "Calling Java from JRuby":http://wiki.jruby.org/wiki/Calling_Java_from_JRuby, and more are available there.
+These tricks are taken from the JRuby wiki page "Calling Java from JRuby":https://github.com/jruby/jruby/wiki/CallingJavaFromJRuby, and more are available there.
 
 Ruby-Processing already does a @require 'java'@ for you, which gives you access to many of the core Java libraries from Ruby-space. For example, it allows you to refer to name-spaced java classes by their full paths. The following code pops open a Swing window:
 
