@@ -30,7 +30,6 @@ For a fuller description of JRuby internals, take a look at "JRuby Wiki":https:/
 * JRuby 1.7.10 is very, very close to 100% compatible with the Ruby language (version-1.9.3). Any libraries that are pure-Ruby and stay away from POSIX-only functions or platform-specific features are generally compatible with JRuby. You even use the @--2.0@ flag to set ruby-2.0 compatibility @export JRUBY_OPTS=--2.0@ or @compat.version=2.0@ in .jrubyrc (in home or even local directory, configuring jruby).
 
 * Configuring jruby
-
 Should you require anything more complicated read about "configuring jruby here.":https://github.com/jruby/jruby/wiki/ConfiguringJRuby
 
 h2. JRuby Tricks & Tips
