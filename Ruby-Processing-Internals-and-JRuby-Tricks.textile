@@ -66,3 +66,7 @@ JRuby does a wonderful thing with Ruby's blocks, where a block can be converted 
   button = javax.swing.JButton.new "Press me!"
   button.add_action_listener {|event| event.source.text = "I done been pressed." }
 ```
+
+Configuring jruby
+
+Should you require anything more complicated read about [configuring jruby here]:https://github.com/jruby/jruby/wiki/ConfiguringJRuby
