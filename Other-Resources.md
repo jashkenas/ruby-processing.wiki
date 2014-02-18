@@ -6,7 +6,7 @@ To stay up-to-date with Ruby-Processing, as it develops, you can start "watching
 
 There's now a forum, kindly provided by the Processing folks. [Come on in and join the conversation][].
 
-If you're just learning to code for the first time, Ruby-Processing includes many of the examples from Daniel Shiffman's [Learning Processing][], an introductory textbook.
+If you're just learning to code for the first time, Ruby-Processing includes many of the examples from Daniel Shiffman's [Learning Processing][], an introductory textbook. Or there is the more up to date [The Nature of Code][] also by Daniel Shiffman, and the majority of the examples have been ported to ruby by [Pierre-Pat here][]
 
 A very simple Textmate Bundle was created to run directly your ruby processing project in textmate : [link][]
 
@@ -19,3 +19,5 @@ Alternatively install the jEdit community download [rp5.xml][] commando file and
 [Learning Processing]:http://www.learningprocessing.com/
 [link]:http://github.com/tibastral/ruby-processing-tmbundle
 [rp5.xml]:http://community.jedit.org/?q=filestore/browse/20
+[The Nature of Code]:http://natureofcode.com/
+[Pierre-Pat here]:https://github.com/pierre-pat/The-Nature-of-Code-Examples
