@@ -1,6 +1,6 @@
 All of the core Processing methods are available in Ruby-Processing, often in the standard Ruby under_score_fashion. So, the [Processing API][] is a good place to start.
 
-Processing has a wealth of pure-Java libraries for PDF export, video, audio, animation, typography, physics, raytracing, and many others. You can find the rest at the [Processing Libraries Page][], and download them and drop them into your `library` folder. Actually since processing-2.0 many libararies can be installed from the processing ide, but this now only a subset of available libraries toxiclibs libraries for example are not included. Then there are rubygems....
+Processing has a wealth of pure-Java libraries for PDF export, video, audio, animation, typography, physics, raytracing, and many others. You can find the rest at the [Processing Libraries Page][], and download them and drop them into your `library` folder. Actually since processing-2.0 many libraries can be installed from the processing ide, but this now only a subset of available libraries toxiclibs libraries for example are not included. Then there are rubygems....
 
 To stay up-to-date with Ruby-Processing, as it develops, you can start "watching" the development branch for [bleeding-edge developments][]
 
