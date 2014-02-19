@@ -50,4 +50,4 @@ jruby -S gem install cf3
 [Sound Example]:http://soundcloud.com/visuelle-musik/interference/s:8Zlrd 
 [Quick Reference]:http://visuellemusik.vi.funpic.de/interference.pdf
 [The Nature of Code Examples]:https://github.com/pierre-pat/The-Nature-of-Code-Examples
-[The Nature of Code Examples]:http://natureofcode.com/
+[The Nature of Code]:http://natureofcode.com/
