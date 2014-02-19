@@ -2,7 +2,7 @@ This gallery is for sharing what's possible with Ruby-Processing. If you're work
 
 ###  Projects
 
-* [The Nature of Code Examples][] A port of code from Dan Shiffmans Nature of Code to ruby-processing by Pierre
+* [The Nature of Code Examples][] A port of code from Dan Shiffmans [Nature of Code][] to ruby-processing by Pierre
 * [Basis][] provides a set of classes for easily plotting and interacting with data in arbitrary rectilinear 2D coordinate systems by specifying their basis vectors. Here is a [short guide][].
 * [Twitter Emotion Graphs][] Graphing the emotional state of Twitter in real-time
 * [pARP][]
@@ -50,3 +50,4 @@ jruby -S gem install cf3
 [Sound Example]:http://soundcloud.com/visuelle-musik/interference/s:8Zlrd 
 [Quick Reference]:http://visuellemusik.vi.funpic.de/interference.pdf
 [The Nature of Code Examples]:https://github.com/pierre-pat/The-Nature-of-Code-Examples
+[The Nature of Code Examples]:http://natureofcode.com/
