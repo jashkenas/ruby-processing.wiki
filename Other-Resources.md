@@ -1,3 +1,7 @@
+[[Editors and other resources]]
+
+[[Books and Code Examples]]
+
 All of the core Processing methods are available in Ruby-Processing, often in the standard Ruby under_score_fashion. So, the [Processing API][] is a good place to start.
 
 Processing has a wealth of pure-Java libraries for PDF export, video, audio, animation, typography, physics, raytracing, and many others. You can find the rest at the [Processing Libraries Page][], and download them and drop them into your `library` folder. Actually since processing-2.0 many libraries can be installed from the processing ide, but this now only a subset of available libraries toxiclibs libraries for example are not included. Then there are rubygems, avoid those with native code extensions, unless there's a `java` alternative....
@@ -5,8 +9,6 @@ Processing has a wealth of pure-Java libraries for PDF export, video, audio, ani
 To stay up-to-date with Ruby-Processing, as it develops, you can start "watching" the development branch for [bleeding-edge developments][]
 
 There's now a forum, kindly provided by the Processing folks. [Come on in and join the conversation][].
-
-If you're just learning to code for the first time, the recently updated [learning processing with ruby][] includes most of the examples from Daniel Shiffman's [Learning Processing][], an introductory textbook. Or there is the more up to date [The Nature of Code][] also by Daniel Shiffman, and this case majority of the examples have been ported to ruby by [Pierre-Pat here][]. Even more processing books are listed at [processing.org]. If you want get serious with ruby there's Sandi Metz's [Practical Object-Oriented Design][] which should help guide you to good programming.
 
 
 
