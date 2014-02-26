@@ -38,11 +38,7 @@ see getting started for detailed instructions.
 
 [[Using Rubygems]]
 
-[[Control Panel]]
-
-[[A File Chooser for Ruby-Processing]] 
-
-[[The Vecmath Library]]
+[[Built in Ruby Processing Libraries]] 
 
 [[Gallery]]
 
