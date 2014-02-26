@@ -24,10 +24,6 @@ see getting started for detailed instructions.
 
 [[Java and Ruby Libraries]]
 
-[[Using Contributed Processing Libraries]]
-
-[[Java Reflection]]
-
 [[Sketch Watching and Live Coding]]
 
 [[Exporting Applications]]
