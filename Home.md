@@ -20,11 +20,11 @@ see getting started for detailed instructions.
 
 [[FAQs]]
 
- [[Render Modes]]
-
-[[Advanced Topics]]
+[[Render Modes]]
 
 [[Built-in Ruby Processing Libraries]] 
+
+[[Advanced Topics]]
 
 [[Gallery]]
 
