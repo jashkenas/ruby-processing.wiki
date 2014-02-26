@@ -24,7 +24,7 @@ see getting started for detailed instructions.
 
 [[Advanced Topics]]
 
-[[Builtin Ruby Processing Libraries]] 
+[[Built-in Ruby Processing Libraries]] 
 
 [[Gallery]]
 
