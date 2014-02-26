@@ -1,1 +1,1 @@
-Boids
+This is really just an example of the type of library you can make for yourself, but here it has been promoted to a built-in ruby-processing library.
