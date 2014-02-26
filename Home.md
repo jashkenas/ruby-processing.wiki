@@ -16,8 +16,6 @@ see getting started for detailed instructions.
 
 [[Getting Started]]
 
-[[For Windows Users]]
-
 [[FAQs]]
 
 [[Render Modes]]
