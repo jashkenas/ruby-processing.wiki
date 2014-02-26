@@ -1,5 +1,3 @@
-[[For Windows Users]]
-
 Read platform requirements [here](https://github.com/jashkenas/ruby-processing/wiki/Platform-and-Environment). Before you start you might wish to install jruby on your system see [jruby site](http://www.jruby.org/getting-started), you will also need to [install vanilla processing](http://processing.org/tutorials/gettingstarted/) ([processing-2.0.3](https://processing.org/download/) MacOSX, and preferably [processing-2.1.0](https://processing.org/download/) for everyone else, although other versions may also work). You will also need to set your `PROCESSING_ROOT` in your `.rp5rc` configuration file, this is easiest done by running the `SetProcessingRoot.pde` (see this [gist](https://gist.github.com/monkstone/7438749)) sketch from the vanilla processing ide. Anyone tried installing processing using [homebrew](https://github.com/phinze/homebrew-cask/blob/master/Casks/processing.rb) on MacOSX?
 
 ```bash
@@ -51,6 +49,7 @@ end
 ```
 
 ## Windows caveats
+See also [[For Windows Users]]
 You may not have `wget` installed, if so you can download the jar into the `vendors` folder, before running 'install_jruby_complete`
     
 Gem install didn't seem to create environment variable **RP5_ROOT** upon which ruby-processing depends.  Adding this environment variable to the path of the gem seemed to do the trick.  If you're getting some errors where you don't know what's going on this might be the issue.  For permanent solution amend your .rp5rc configuration file.
