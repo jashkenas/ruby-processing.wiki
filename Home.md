@@ -32,7 +32,7 @@ see getting started for detailed instructions.
 
 [[Ruby-Processing Internals and JRuby Tricks]] 
 
-[[Using Rubygems]]
+[[Advanced Topics]]
 
 [[Built in Ruby Processing Libraries]] 
 
