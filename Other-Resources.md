@@ -16,10 +16,8 @@ If you're just learning to code for the first time, the recently updated [learni
 [Come on in and join the conversation]:http://forum.processing.org/two/categories/hardware-other-languages
 [Learning Processing]:http://www.learningprocessing.com/
 [learning processing with ruby]:https://github.com/ruby-processing/learning-processing-with-ruby
-[link]:http://github.com/tibastral/ruby-processing-tmbundle
-[rp5.xml]:http://community.jedit.org/?q=filestore/browse/20
+
 [The Nature of Code]:http://natureofcode.com/
 [Pierre-Pat here]:https://github.com/pierre-pat/The-Nature-of-Code-Examples
 [processing.org]:http://www.processing.org/books/
 [Practical Object-Oriented Design]:http://www.poodr.com/
-[plugin]:http://plugins.netbeans.org/plugin/38549
