@@ -1,17 +1,21 @@
-[[Using Rubygems]]
+[[Sketch Watching and Live Coding]]
 
-[[Using Processing Libraries]]
-
-[[Java Reflection]]
+[[Exporting Applications]]
 
 [[Using the Processing API]]
 
 [[Java and Ruby Libraries]]
 
-[[Sketch Watching and Live Coding]]
+[[Ruby-Processing Internals and JRuby Tricks]]
 
-[[Exporting Applications]]
+[[Using Rubygems]]
 
+[[Using Other Processing Libraries]]
 
+[[Using the Processing API]]
+
+[[Java and Ruby Libraries]]
 
 [[Ruby-Processing Internals and JRuby Tricks]]
+
+[[Java Reflection]]
