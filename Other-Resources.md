@@ -8,9 +8,7 @@ There's now a forum, kindly provided by the Processing folks. [Come on in and jo
 
 If you're just learning to code for the first time, the recently updated [learning processing with ruby][] includes most of the examples from Daniel Shiffman's [Learning Processing][], an introductory textbook. Or there is the more up to date [The Nature of Code][] also by Daniel Shiffman, and this case majority of the examples have been ported to ruby by [Pierre-Pat here][]. Even more processing books are listed at [processing.org]. If you want get serious with ruby there's Sandi Metz's [Practical Object-Oriented Design][] which should help guide you to good programming.
 
-A very simple Textmate Bundle was created to run directly your ruby processing project in textmate : [link][]
 
-Alternatively install the jEdit community download [rp5.xml][] commando file and (create/run/watch/app) all from within the jEdit ide/editor. Another option for vim users is to run the sketch you are currently editing `:!rp5 run %`, there should also be way of creating a repl. There is even a [plugin][] for NetBeans (by the jruby guys) for the really serious.
 
 [Processing API]:http://processing.org/reference/index.html
 [Processing Libraries Page]:http://processing.org/reference/libraries
