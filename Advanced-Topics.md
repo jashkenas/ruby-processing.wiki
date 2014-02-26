@@ -12,6 +12,6 @@
 
 [[Exporting Applications]]
 
-[[Render Modes]]
+
 
 [[Ruby-Processing Internals and JRuby Tricks]]
