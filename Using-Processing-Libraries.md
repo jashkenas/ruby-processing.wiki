@@ -1,4 +1,4 @@
-### Installing processing libraries ###
+### Installing contributed processing libraries ###
 Install regular processing, if you have not already done so ( _this is highly recommended for users of external processing libraries, Mac users can even use the downloaded binary in the vendors folder, to install vanilla processing_ ).
 Since processing-2.0 it is possible to install many [Contributed][] libraries directly via the processing ide (see [Contributed][] where some [Legacy][] libraries are also listed). Other processing libraries should be manually installed following the [Legacy][] libraries instructions. However some [Legacy][] and other libraries may need updating to work with processing-2.0 (and hence ruby-processing-2.0+).
 ### Loading processing libraries in a sketch ###
