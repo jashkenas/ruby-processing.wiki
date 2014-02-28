@@ -1,6 +1,6 @@
 **Why are the processing jars no longer included in the ruby-processing gem**
 
-Blame the rubygems guys (well don't blame them really it is entirely understandable), they are not for profit organisation, so they can't afford to deliver large gems for free, further jars are not guareanteed to be cross platform compatible. 
+Blame the rubygems guys (well don't blame them really it is entirely understandable), they are not for profit organisation, so they can't afford to deliver large gems for free, further jars are not guaranteed to be cross platform compatible anymore. 
 
 **Why are the jruby-complete jars no longer included in the ruby-processing gem**
 
@@ -29,28 +29,28 @@ fill_int 0
 
 Absolutely not, this is a feature of vanilla processing (which is antlr parsed code). Here processing code is treated as if it were java, making use of jruby to integrate it with ruby. Nothing to stop you from inventing some cool parser, interpreter, whatever.
 
-**How does the ``--nojruby`` flag work?**
+**How does the `--nojruby` flag work?**
 
-Normally running ruby-processing is a two stage process which can kick off from either ruby or jruby, the second stage needs to use jruby, this can be provided by the system installed jruby (using jruby launcher) or by by the included jruby-complete (which is called from java). The ``--nojruby`` flag starts ruby-processing from java using jruby-complete.jar.
+Normally running ruby-processing is a two stage process which can kick off from either ruby or jruby, the second stage needs to use jruby, this can be provided by the system installed jruby (using jruby launcher) or by by the included jruby-complete (which is called from java). The `--nojruby` flag starts ruby-processing from java using jruby-complete.jar.
 
 **Why is jruby-complete still included in ruby-processing?**
 
 * The jruby-complete is required to support application export (then only java run-time is needed to run the application). But it may be worth investigating [this alternative](https://github.com/jruby/jruby/wiki/StandaloneJarsAndClasses) approach to providing a standalone app.
-* Certain sketches, particularly the GLSL shader sketches need to use jruby-complete ( use ``--nojruby`` flag ) to run. 
+* Certain sketches, particularly the GLSL shader sketches need to use jruby-complete ( use `--nojruby` flag ) to run. 
 
 **Why is there a difference between using jruby-complete and the system installed jruby**
 
-* According to headius (aka Charles Nutter), there are certain things that happen in the jruby-launcher that can affect permission etc. So for example when using the "fisica" library some 'protected' variables are visible using an installed jruby, but not when using jruby-complete. Unfortunately this a rare instance when system jruby actually works better than jruby-complete. For some other sketches, notably GLSL shader sketches you might need to use the ``--nojruby`` flag to get them to run (beyond our control).
-* However if you want use rubygems in your sketches, you absolutely need to use the system installed jruby, and make sure those gems are also installed using ``jruby`` ( _this is the main reason for changing to use system jruby by default_ ).
+* According to headius (aka Charles Nutter), there are certain things that happen in the jruby-launcher that can affect permission etc. So for example when using the "fisica" library some 'protected' variables are visible using an installed jruby, but not when using jruby-complete. Unfortunately this a rare instance when system jruby actually works better than jruby-complete. For some other sketches, notably GLSL shader sketches you might need to use the `--nojruby` flag to get them to run (beyond our control).
+* However if you want use rubygems in your sketches, you absolutely need to use the system installed jruby, and make sure those gems are also installed using `jruby` ( _this is the main reason for changing to use system jruby by default_ ).
 
 **How do increase the memory limit?**
 
 Create a 'data' folder if you haven't got one already in that folder create a file "java_args.txt" add the usual jvm command line options to the file eg
-``-Xms756m -Xmx756m`` (if using jruby this gets converted to ``-J-Xms756m -J-Xmx756m`` under the hood, note since jdk7 the limits may already be higher, and limits should not set lower than the default).
+`-Xms756m -Xmx756m` (if using jruby this gets converted to `-J-Xms756m -J-Xmx756m` under the hood, note since jdk7 the limits may already be higher, and limits should not set lower than the default).
 
 **What other options can I pass to the jvm**
 
-Apparently ``-XX:+TieredCompilation`` might be worth trying. Tiered compilation, introduced in Java SE 7, brings client startup speeds to the server VM so this might be particularly interesting to users of 64 bit java (that defaults to server mode).
+Apparently `-XX:+TieredCompilation` might be worth trying. Tiered compilation, introduced in Java SE 7, brings client startup speeds to the server VM so this might be particularly interesting to users of 64 bit java (that defaults to server mode).
 
 **Can I still write sketches wrapped as a class?**
 
