@@ -36,7 +36,7 @@ Normally running ruby-processing is a two stage process which can kick off from 
 **Why is jruby-complete still included in ruby-processing?**
 
 * The jruby-complete is required to support application export (then only java run-time is needed to run the application). But it may be worth investigating [this alternative](https://github.com/jruby/jruby/wiki/StandaloneJarsAndClasses) approach to providing a standalone app.
-* Certain sketches, particularly the GLSL shader sketches, and those using load_image need to use jruby-complete (use `--nojruby` flag) to run. 
+* Certain sketches, particularly the GLSL shader sketches, and those using load_image need to use jruby-complete (use `--nojruby` flag) to run them. 
 
 **Why is there a difference between using jruby-complete and the system installed jruby**
 
