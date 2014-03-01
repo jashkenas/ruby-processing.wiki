@@ -1,6 +1,5 @@
 h3. Schema:
-![schema](http://3.bp.blogspot.com/-YEEXaH4VCJA/UxG5TNBCPQI/AAAAAAAAESc/aYW6QlQ7HQw/s400/ruby-processing.png)
-You may find this "schema":https://github.com/jashkenas/ruby-processing/wiki/Schema helpful?
+<p><img src="http://3.bp.blogspot.com/-YEEXaH4VCJA/UxG5TNBCPQI/AAAAAAAAESc/aYW6QlQ7HQw/s400/ruby-processing.png" alt="" /></p>
 
 h3. The Guts:
 
