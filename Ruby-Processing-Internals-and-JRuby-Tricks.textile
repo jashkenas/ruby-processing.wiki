@@ -1,3 +1,7 @@
+h3. Schema:
+
+You may find this "schema":https://github.com/jashkenas/ruby-processing/wiki/Schema helpful?
+
 h3. The Guts:
 
 Ruby-Processing uses regular Ruby for generating sketches, exporting applications and applets; and uses Java via JRuby for running Processing. The main class, @Processing::App@, inherits from Processing's PApplet, and has access to all of the PApplet's methods and fields. When you call methods inside of your sketch, they may end up being called within JRuby-space, or out in Java-space, depending on whether the method is defined in the @Processing::App@ or the @processing.core.PApplet@. For most methods defined in the Processing API, it entails calling into Java, with JRuby taking care of translating all the arguments and the return value. However, a handful of useful methods (like load_library, render_mode, and many of the math functions) are defined in JRuby.
