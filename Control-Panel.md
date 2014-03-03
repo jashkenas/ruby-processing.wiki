@@ -2,7 +2,7 @@ Inspired by Nodebox, Ruby-Processing provides a way to control the instance vari
 
 ``` ruby
 
-  load_library "control_panel"
+  load_library :control_panel
   attr_reader :panel, :hide
 
   def setup
