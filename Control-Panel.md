@@ -1,7 +1,7 @@
 Inspired by Nodebox, Ruby-Processing provides a way to control the instance variables of your sketch with a control panel. You can create sliders, buttons, menus and checkboxes that set instance variables on your sketch. Since ruby-processing-2.0 you need to explicitly set the panel visible from the processing sketch (see included examples). Start by loading in the `control_panel` library, and then define your panel like so:
 
 ``` ruby
-class PanelTest < Processing::App
+
   load_library "control_panel"
   attr_reader :panel, :hide
 
@@ -18,9 +18,14 @@ class PanelTest < Processing::App
       @panel = true
     end
   end
-
+  
+  def draw
+    unless hide
+      panel.set_visible true
+      @hide = true
+    end
   # Rest of the code follows
-end
+
 ```
 
 This code will create a sketch with a control panel for adjusting the value of the `@opacity`, `@app_width`, `@options`, and `@paused` instance variables. The button will call the `reset!` method when clicked (a method defined by you in your sketch). The `app_width` slider will range from 5 to 60 instead of (the default) 0 to 100. The instance variable will be initialized at 20 when the sketch is loaded. The `app_width` and `options` controls have had callbacks attached to them. The callbacks will run, passing in the value of the control, any time the control changes. It all looks like this:
