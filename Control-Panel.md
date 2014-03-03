@@ -3,8 +3,11 @@ Inspired by Nodebox, Ruby-Processing provides a way to control the instance vari
 ``` ruby
 class PanelTest < Processing::App
   load_library "control_panel"
+  attr_reader :panel, :hide
 
   def setup
+    size(200, 200)
+    @hide = false
     control_panel do |c|
       c.look_feel "Nimbus"  # since processing-2.1.4 set look and feel (optional, metal by default)
       c.slider :opacity
@@ -12,6 +15,7 @@ class PanelTest < Processing::App
       c.menu(:options, ['one', 'two', 'three'], 'two') {|m| load_menu_item(m) }
       c.checkbox :paused
       c.button :reset!
+      @panel = true
     end
   end
 
