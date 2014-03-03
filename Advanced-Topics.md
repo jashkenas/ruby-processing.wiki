@@ -1,5 +1,7 @@
 [[Control Panel]]
 
+[[A File Chooser for Ruby Processing]]
+
 [[Sketch Watching and Live Coding]]
 
 [[Exporting Applications]]
