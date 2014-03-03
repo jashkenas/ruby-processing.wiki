@@ -19,3 +19,5 @@
 [[Ruby-Processing Internals and JRuby Tricks]]
 
 [[Java Reflection]]
+
+[[Control Panel]]
