@@ -1,3 +1,5 @@
+[[Control Panel]]
+
 [[Sketch Watching and Live Coding]]
 
 [[Exporting Applications]]
@@ -19,5 +21,3 @@
 [[Ruby-Processing Internals and JRuby Tricks]]
 
 [[Java Reflection]]
-
-[[Control Panel]]
