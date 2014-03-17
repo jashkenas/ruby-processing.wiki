@@ -44,16 +44,16 @@ win = javax.swing.JFrame.new('A Window')
 win.set_visible(true)
 ```
 
-To gain access to java classes stored in jar files, simply require the jar. To load java classes into your namespace, you can @import@ them:
+To gain access to java classes stored in jar files, simply require the jar. To load java classes into your namespace, you can @java_import@ them:
 
 ```ruby
-  import "com.giganticorp.audio.AudioAnalyzer"
+  java_import "com.giganticorp.audio.AudioAnalyzer"
   analyzer = AudioAnalyzer.new
 ```
 
 All Java camel-cased method names on imported classes will become available to you as their Ruby underscored counterparts, so @clapHandsIfHappy@ => @clap_hands_if_happy@. All Java objects gain a handful of additional methods: @java_class@ returns the Java class of a given object, and @java_kind_of?@ lets you know if your object is an instance of a given Java class.
 
-JRuby's open classes allow you to add methods to existing Java classes, but your additions will only be available from the JRuby side. Watch out for class name collisions between core Ruby classes and imported Java ones. If you @import "java.lang.Thread"@ and then write @MyThread < Thread@, MyThread will actually inherit from core Ruby's Thread and not the java one that you just imported.
+JRuby's open classes allow you to add methods to existing Java classes, but your additions will only be available from the JRuby side. Watch out for class name collisions between core Ruby classes and imported Java ones. If you @java_import "java.lang.Thread"@ and then write @MyThread < Thread@, MyThread will actually inherit from core Ruby's Thread and not the java one that you just imported.
 
 JRuby classes can mix in Java interfaces as modules in order to implement them.
 
