@@ -16,7 +16,7 @@ h3. JRuby's Guts
 
 For a fuller description of JRuby internals, take a look at "JRuby Wiki":https://github.com/jruby/jruby/wiki, but here's a brief overview:
 
-* JRuby uses a Java port of Ruby's parser.
+* JRuby is a 100% Java implementation of the Ruby programming language. It is Ruby for the JVM.
 
 * Internally, Java can handle many different JRuby runtimes running in separate threads. All objects have a reference to the runtime that they belong to, and cannot be transported across runtimes without being serialized.
 
