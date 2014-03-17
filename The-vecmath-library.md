@@ -12,4 +12,8 @@ Valid Operations with Vec2D and Vec3D:-
  a = b - c # where a is new vector b and c are both vectors
  a -= c    # the assignment form is also valid
 ```
-Otherwise most operations are very similar to PVector excepting normalize! should be used to normalize the current vector whereas normalize returns a a normalized copy the original vector.
+Otherwise most operations are very similar to PVector excepting normalize! should be used to normalize the current vector whereas normalize returns a a normalized copy the original vector. The above operations lend themselves to the creation of more functional code in ruby processing such as the following:-
+
+```ruby
+a = array_of_vec2d.inject(Vec2D.new) # where a is an object of the Vec2D equal to the sum of an array Vec2D
+```
