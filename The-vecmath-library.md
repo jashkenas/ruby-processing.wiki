@@ -4,11 +4,12 @@ This library now replaces the arcball library, so where previously you may have 
 Valid Operations with Vec2D and Vec3D:-
 ```ruby
  a = b * c # where a is new vector b is the original and c is a scalar
- a *= c # assignment form is also valid
+ a *= c    # the assignment form is also valid, where c is the scalar
  a = b / c # where a is new vector b is the original and c is a scalar
- a /= c # assignment form is also valid
+ a /= c    # the assignment form is also valid where c is the scalar
  a = b + c # where a is new vector b and c are both vectors
- a += c # assignment form is also valid
+ a += c    # the assignment form is also valid
  a = b - c # where a is new vector b and c are both vectors
- a -= c # assignment form is also valid
+ a -= c    # the assignment form is also valid
 ```
+Otherwise most operations are very similar to PVector excepting normalize! should be used to normalize the current vector whereas normalize returns a a normalized copy the original vector.
