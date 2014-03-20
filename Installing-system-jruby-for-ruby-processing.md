@@ -8,9 +8,9 @@ Installation is a simple as
 sudo pacman -Syu # make sure you are up to date
 sudo pacman -S jruby # currently installs jruby-1.7.11
 ```
-You need to be aware where your gems will get installed, which is {USER.HOME}/.gem/ruby/2.0.0. So it is best to set GEM_HOME environment in your .bashrc, and add ${GEM_HOME}/bin to your path as well (now your gem installed executables should run). Whilst you are at you might as well install vanilla linux.
+You need to be aware where your gems will get installed, which is {USER.HOME}/.gem/ruby/2.1.0. So it is best to set GEM_HOME environment in your .bashrc, and add ${GEM_HOME}/bin to your path as well (now your gem installed executables should run). Whilst you are at you might as well install vanilla linux.
 ```bash
-sudo pacman -S processing # currently processing-2.1.0
+sudo pacman -S processing # currently processing-2.1.1
 ```
 This will be useful if for nothing other than making it easy to install regular processing libaries, and exploring their examples.
 ### Ubuntu and other debian flavours
