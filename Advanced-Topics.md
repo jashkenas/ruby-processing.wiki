@@ -8,8 +8,6 @@
 
 [[Using the Processing API]]
 
-[[Java and Ruby Libraries]]
-
 [[Ruby-Processing Internals and JRuby Tricks]]
 
 [[Using Rubygems]]
