@@ -17,4 +17,10 @@ Otherwise most operations are very similar to PVector excepting normalize! shoul
 ```ruby
 # where a is an object of the Vec2D equal to the sum of an array Vec2D
 a = array_of_vec2d.inject(Vec2D.new){|c, d| c + d} 
+a = array_of_vec2d.inject(Vec2D.new, :+) # can also be used as the short form option
+```
+PVector has limit function, which sets magnitude to a max value conditionally, both Vec2D and Vec3D use set_mag with an optional block that evaluates to a boolean to achieve the same outcome eg
+```ruby
+# where MAX_SPEED is a scalar, and speed is a Vec2D or Vec3D
+speed.set_mag(MAX_SPEED){speed.mag_squared > MAX_SPEED**2} 
 ```
