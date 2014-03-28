@@ -27,7 +27,7 @@ Valid Operations with Vec2D and Vec3D:-
 # assignment form
  a -= c    # where a is the original vector and c is a vector
 ```
-Otherwise most operations are very similar to PVector excepting normalize!, that should be used to normalize the current vector, whereas bare normalize does not change the original (it returns a normalized copy the original vector). The above operations are mor in keeping with ruby syntax, and lend themselves to the creation of more functional code, such as the following:-
+Otherwise most operations are very similar to PVector excepting normalize!, that should be used to normalize the current vector, whereas bare normalize does not change the original (it returns a normalized copy the original vector). The above operations are more in keeping with ruby syntax, and lend themselves to the creation of more functional code, such as the following:-
 
 ```ruby
 # where a is an object of the Vec2D equal to the sum of an array Vec2D
