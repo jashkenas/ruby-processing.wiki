@@ -5,18 +5,25 @@ Valid Operations with Vec2D and Vec3D:-
 ```ruby
 # creating a new vector
  a = b * c # a is the new vector b is the original vector and c is a scalar
+
 # assignment form
  a *= c    # a is the original vector, and c is a scalar
+
 # creating a new vector
  a = b / c # where a is new vector b is the original and c is a scalar
+
 # assignment form
  a /= c    # a is the original vector, and c is a scalar
+
 # creating a new vector
  a = b + c # where a is new vector b and c are both vectors
+
 # assignment form
  a += c    # where a is the original vector and c is a vector
+
 # creating a new vector
  a = b - c # where a is new vector b and c are both vectors
+
 # assignment form
  a -= c    # where a is the original vector and c is a vector
 ```
