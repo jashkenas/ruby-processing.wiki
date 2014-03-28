@@ -38,6 +38,6 @@ a = array_of_vec2d.inject(Vec2D.new, :+)
 ```
 PVector has a limit function, which sets magnitude to a max value conditionally, both Vec2D and Vec3D use set_mag with an optional block that evaluates to a boolean to achieve the same outcome eg
 ```ruby
-# where MAX_SPEED is a scalar, and speed is a Vec2D or Vec3D
+# where MAX_SPEED is a scalar, and speed is a Vec2D or Vec3D object
 speed.set_mag(MAX_SPEED){speed.mag_squared > MAX_SPEED**2} 
 ```
