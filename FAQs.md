@@ -50,7 +50,7 @@ Create a 'data' folder if you haven't got one already in that folder create a fi
 
 **What other options can I pass to the jvm**
 
-Apparently `-XX:+TieredCompilation` might be worth trying. Tiered compilation, introduced in Java SE 7, brings client startup speeds to the server VM so this might be particularly interesting to users of 64 bit java (that defaults to server mode).
+If you are using jdk8 `-XX:+TieredCompilation` is definetly worth trying. Tiered compilation, introduced in Java SE 7, brings client startup speeds to the server VM so this might be particularly interesting to users of 64 bit java (that defaults to server mode).
 
 **Can I still write sketches wrapped as a class?**
 
