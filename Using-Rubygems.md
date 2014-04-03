@@ -5,7 +5,7 @@ jruby -S gem install ruby-processing-2.1.2.gem # the jruby -S prefix may not alw
 ``` 
 * Install all the gems you want use with jruby or ruby-processing the same way
 ```bash
-jruby -S gem install some_gem #some gem is a remote rubygem gem, jruby -S prefix may not always be required
+jruby -S gem install some_gem #some_gem is a remote rubygem gem, jruby -S prefix may not always be required
 ```
 
 When running the sketch use the local version of JRuby, to be sure that you can access the installed gems...
