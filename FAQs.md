@@ -37,12 +37,12 @@ Normally running ruby-processing is a two stage process which can kick off from 
 
 * The jruby-complete is required to support application export (then only java run-time is needed to run the application). But it may be worth investigating [this alternative](https://github.com/jruby/jruby/wiki/StandaloneJarsAndClasses) approach to providing a standalone app.
 * Certain sketches, particularly the GLSL shader sketches, and those using load_image need to use jruby-complete (use `--nojruby` flag) to run them. 
-* Running with jruby-complete used to mean you can't use rubygems however now there is [rpbundle](http://rubygems.org/gems/rpbundle) that allows you to do just that,
+* Running with jruby-complete used to mean you can't use rubygems however now there is [rpbundle][] that allows you to do just that,
 
 **Why is there a difference between using jruby-complete and the system installed jruby**
 
 * According to headius (aka Charles Nutter), there are certain things that happen in the jruby-launcher that can affect permission etc. So for example when using the "fisica" library some 'protected' variables are visible using an installed jruby, but not when using jruby-complete. Unfortunately this a rare instance when system jruby actually works better than jruby-complete. For some other sketches, notably GLSL shader sketches you might need to use the `--nojruby` flag to get them to run (beyond our control).
-* However if you want use rubygems in your sketches, you absolutely need to use the system installed jruby, and to be safe install them using `jruby` to make sure they are jruby compatible. It is up to you how you manage your gems, some people use bundler (I prefer defining my own GEM_HOME, that way I only have one set of gems to worry about).
+* However if you want use rubygems in your sketches, you absolutely need to use the system installed jruby (or [rpbundle][]), and to be safe install them using `jruby` to make sure they are jruby compatible. It is up to you how you manage your gems, some people use bundler (I prefer defining my own GEM_HOME, that way I only have one set of gems to worry about).
 
 **How do increase the memory limit?**
 
@@ -71,5 +71,5 @@ def draw
   S.times { |a| V << [a, rand * S]; g = noise(V[a][0] * D, V[a][1] * D) * 6; point(V[a][0] += sin(g), V[a][1] += cos(g))}
 end
 ```
-
+[rpbundle]:http://rubygems.org/gems/rpbundle
 [signature-specific aliases]:https://github.com/jruby/jruby/wiki/ImprovingJavaIntegrationPerformance/
