@@ -87,7 +87,7 @@ Simple but crude, ensure you have a user bin folder (and that it is on your PATH
 export JAVA_HOME="/opt/jdk1.8.0"
 ${JAVA_HOME}/bin/java $@
 ```
-and make it executable `chmod +x bin/java`
+and make it executable `chmod +x bin/java`, but depends on convention that `home/bin` trumps `/usr/bin`
 
 ### Windows
 some nice person will edit this? Setting `JAVA_HOME` might do it.
@@ -103,8 +103,8 @@ prints out `1.8.0` with above setup.
 
 **How do I optimise performance (make use of jvm flags)**
 
-1. Edit your `.bashrc` (for global configuration, NB: jruby-complete may also pick up this configuration up, especially if you kick-off ruby-processing with an installed jruby) `-XX:+TieredCompilation` on its own seems to work best.
+1. Edit your `.jrubyrc` in $HOME (for global configuration, NB: jruby-complete may also pick up this configuration up, especially if you kick-off ruby-processing with an installed jruby), apparently you can also have a `.jrubyrc` in a local folder and that takes precedence.  
 
-2. Edit `data/jruby_args.txt` in your local folder
+2. Edit `data/jruby_args.txt` in your local folder `-XX:+TieredCompilation` on its own seems to work best.
 
 
