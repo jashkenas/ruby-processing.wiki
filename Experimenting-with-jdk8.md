@@ -1,5 +1,5 @@
 ### Debian linux
-If you are on any variant of Debian linux (Mint / Ubuntu etc), there is the convenience of being able to set alternative java using update alternatives:-
+If you are on any variant of Debian linux (Mint / Ubuntu etc), there is the convenience of being able to set alternative java using update-alternatives:-
 ```bash
 su -c "update-alternatives --config java"
 ```
