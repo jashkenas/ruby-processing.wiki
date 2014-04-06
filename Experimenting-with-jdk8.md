@@ -21,7 +21,7 @@ There are 3 choices for the alternative java (providing /usr/bin/java).
 Press enter to keep the current choice[*], or type selection number: 
 ```
 ### ArchLinux
-A bit drastic but you could use this script to change the symbolic links
+A bit drastic but you can use this script to change the symbolic links
 ```bash
 #!/bin/bash
 # This script iterates all symlinks in the BIN_DIR directory that have the same JDK path as 'java'
