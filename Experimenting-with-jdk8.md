@@ -93,7 +93,7 @@ and make it executable `chmod +x bin/java`, but depends on convention that `home
 some nice person will edit this? Setting `JAVA_HOME` might do it.
 ### MacOSX
 some nice person with a rollneck sweater will edit this? Setting `JAVA_HOME` might do it.
-### Using jEdit
+### Using jEdit macro & commando files
 bash macro
 ```java
 // rp5.bsh
