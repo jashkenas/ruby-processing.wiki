@@ -103,6 +103,7 @@ setenv("GEM_HOME", "/home/tux/.gem/ruby/2.1.0");
 setenv("GEM_PATH", "/home/tux/.gem/ruby/2.1.0");
 new console.commando.CommandoDialog(view,"commando.rp5");
 ```
+jEdit commando file
 ```xml
 <!-- Monkstone, 2013-August-16 for ruby-processing > 2.0.12 -->
 <COMMANDO>
