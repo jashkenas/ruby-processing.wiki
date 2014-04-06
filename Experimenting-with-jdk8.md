@@ -21,12 +21,13 @@ There are 3 choices for the alternative java (providing /usr/bin/java).
 Press enter to keep the current choice[*], or type selection number: 
 ```
 ### Other linux
-Simple but crude, ensure you have a user bin folder (and that it is on your PATH) create a bash script as follows, and make it executable `chmod +x bin/java`
+Simple but crude, ensure you have a user bin folder (and that it is on your PATH) create a bash script as follows, 
 ```bash
 #!/usr/bin/env bash
 export JAVA_HOME="/opt/jdk1.8.0"
 ${JAVA_HOME}/bin/java $@
 ```
+and make it executable `chmod +x bin/java`
 
 ### Windows
 some nice person will edit this? Setting `JAVA_HOME` might do it.
