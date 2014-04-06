@@ -23,9 +23,9 @@ Press enter to keep the current choice[*], or type selection number:
 ### Other linux
 
 ### Windows
-some nice person will edit this?
-### Mac
-some nice person with a rollneck sweater will edit this?
+some nice person will edit this? Setting `JAVA_HOME` might do it.
+### MacOSX
+some nice person with a rollneck sweater will edit this? Setting `JAVA_HOME` might do it.
 
 ### Tools/Configuration
 **How do I check which version of the JVM JRuby is running on?**
