@@ -21,6 +21,12 @@ There are 3 choices for the alternative java (providing /usr/bin/java).
 Press enter to keep the current choice[*], or type selection number: 
 ```
 ### Other linux
+
+### Windows
+some nice person will edit this?
+### Mac
+some nice person with a rollneck sweater will edit this?
+
 ### Tools/Configuration
 **How do I check which version of the JVM JRuby is running on?**
 ```bash
