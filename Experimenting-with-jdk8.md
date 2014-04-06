@@ -93,6 +93,76 @@ and make it executable `chmod +x bin/java`, but depends on convention that `home
 some nice person will edit this? Setting `JAVA_HOME` might do it.
 ### MacOSX
 some nice person with a rollneck sweater will edit this? Setting `JAVA_HOME` might do it.
+### Using jEdit
+bash macro
+```java
+// rp5.bsh
+//setenv("JAVA_HOME", "/opt/jdk1.7.0_51");
+setenv("JAVA_HOME", "/opt/jdk1.8.0");
+setenv("GEM_HOME", "/home/tux/.gem/ruby/2.1.0");
+setenv("GEM_PATH", "/home/tux/.gem/ruby/2.1.0");
+new console.commando.CommandoDialog(view,"commando.rp5");
+```
+```xml
+<!-- Monkstone, 2013-August-16 for ruby-processing > 2.0.12 -->
+<COMMANDO>
+<UI>
+<CAPTION LABEL="Run">
+<FILE_ENTRY LABEL="ruby file" VARNAME="file" EVAL="buffer.getName()"/>
+</CAPTION>
+<CAPTION LABEL="Path to rp5">
+<ENTRY LABEL="path" VARNAME="rp5path" DEFAULT=""/>
+</CAPTION>
+<CAPTION LABEL="Choose Run/Watch/Create/App">
+<CHOICE LABEL="Select" VARNAME="type" DEFAULT="run" >
+<OPTION  LABEL="run" VALUE="run"/>
+<OPTION LABEL="watch" VALUE="watch"/>
+<OPTION LABEL="create" VALUE="create"/>
+<OPTION LABEL="export app" VALUE="app"/>
+<OPTION LABEL="export applet" VALUE="applet"/>
+</CHOICE>
+</CAPTION>
+<CAPTION LABEL="JRuby Opt">
+<TOGGLE LABEL="jruby-complete" VARNAME="jruby" DEFAULT="FALSE"/>
+</CAPTION>
+</UI>
+
+<COMMANDS>
+
+<COMMAND SHELL="System" CONFIRM="FALSE">
+<!-- cd to working dir -->
+
+	  buf = new StringBuilder("cd ");
+	  buf.append(MiscUtilities.getParentOfPath(buffer.getPath()));
+	  buf.toString();
+	
+</COMMAND>
+
+
+
+<COMMAND SHELL="System" CONFIRM="FALSE">
+
+	  buf = new StringBuilder(rp5path);
+	  buf.append("rp5 ");
+	  if (jruby){
+	  buf.append("--nojruby ");
+	  }	 
+	  buf.append(type);
+	  buf.append(" "); 
+	  switch(type){
+	  case "run":
+	  case "watch":
+	      buf.append(file);
+	      break;
+	  }
+	  buf.toString();
+	
+</COMMAND>
+
+
+</COMMANDS>
+</COMMANDO>
+```
 
 ### Tools/Configuration
 **How do I check which version of the JVM JRuby is running on?**
