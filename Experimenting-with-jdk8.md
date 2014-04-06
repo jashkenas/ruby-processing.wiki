@@ -3,6 +3,10 @@ If you are on any variant of Debian linux, there is the convenience of being abl
 ```bash
 su -c "update-alternatives --config java"
 ```
+or
+```bash
+sudo update-alternatives --config java
+```
 Output
 ```bash
 There are 3 choices for the alternative java (providing /usr/bin/java).
