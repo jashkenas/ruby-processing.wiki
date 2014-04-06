@@ -36,7 +36,7 @@ prints out `1.8.0` with above setup.
 
 **How do I optimise performance (make use of jvm flags)**
 
-1. Edit your `.bashrc` (for global configuration, NB: jruby-complete may also pick up this configuration up, especially if you kick-off ruby-processing with an installed jruby)
+1. Edit your `.bashrc` (for global configuration, NB: jruby-complete may also pick up this configuration up, especially if you kick-off ruby-processing with an installed jruby) `-XX:+TieredCompilation` on its own seems to work best.
 
 2. Edit `data/jruby_args.txt` in your local folder
 
