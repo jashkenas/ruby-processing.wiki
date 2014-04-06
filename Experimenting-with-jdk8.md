@@ -1,3 +1,4 @@
+### Debian linux
 If you are on any variant of Debian linux, there is the convenience of being able to set alternative java using update alternatives:-
 ```bash
 su -c "update-alternatives --config java"
@@ -15,9 +16,12 @@ There are 3 choices for the alternative java (providing /usr/bin/java).
 
 Press enter to keep the current choice[*], or type selection number: 
 ```
+### Other linux
+### Tools/Configuration
 How do I check which version of the JVM JRuby is running on?
 ```bash
 jruby -rjava -e "puts java.lang.System.get_property('java.version')"
 ```
-prints out `1.8.0`
+prints out `1.8.0` with above setup.
+
 
