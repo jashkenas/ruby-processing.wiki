@@ -22,13 +22,13 @@ Press enter to keep the current choice[*], or type selection number:
 ```
 ### Other linux
 ### Tools/Configuration
-How do I check which version of the JVM JRuby is running on?
+**How do I check which version of the JVM JRuby is running on?**
 ```bash
 jruby -rjava -e "puts java.lang.System.get_property('java.version')"
 ```
 prints out `1.8.0` with above setup.
 
-How do I optimise performance (make use of jvm flags)
+**How do I optimise performance (make use of jvm flags)**
 
 1. Edit your .bashrc (for global configuration, NB: jruby-complete may also pick up this configuration up, especially if you kick-off ruby-processing with an installed jruby)
 
