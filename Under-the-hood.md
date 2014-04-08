@@ -2,7 +2,7 @@ Simple vanilla processing sketch:-
 
 CircleTest.pde
 ```java
-Circle circle;
+Circle circle; // a variable declared here is available in setup and draw
 
 void setup() {
   size(200, 200);
@@ -21,7 +21,7 @@ void draw() {
 Circle.pde (class in separate tab in ide)
 ```java
 class Circle {
-  float size;
+  float size; // a variable declared here is available in constructor and draw
   Circle(float sz) {
     size = sz;
   }
@@ -89,20 +89,20 @@ class Circle { // sketch width and height accessible to this java inner class
 
 circle_test.rb _a bare ruby sketch, why write boiler-plate if don't need to?_ 
 ```ruby
-attr_reader :circle
+attr_reader :circle # a convenience to create a getter in ruby
 
 def setup
   size 200, 200
-  @circle = Circle.new 100
+  @circle = Circle.new 100 # '@' prefix is required for assigment
 end
 
 def draw
   background 0
-  circle.draw
+  circle.draw             # using circle getter here
 end
 
 class Circle # cannot access Sketch width and height without using $app
-  attr_reader :size
+  attr_reader :size # a convenience to create a getter in ruby
 
   def initialize sz
     @size = sz
