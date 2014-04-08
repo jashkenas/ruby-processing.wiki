@@ -87,7 +87,7 @@ class Circle { // sketch width and height accessible to this java inner class
 
 ```
 
-circle_test.rb
+circle_test.rb _a bare ruby sketch, why write boiler-plate if don't need to?_ 
 ```ruby
 attr_reader :circle
 
