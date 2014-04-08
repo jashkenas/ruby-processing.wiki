@@ -15,6 +15,9 @@ void draw() {
 }
 ```
 
+
+
+
 Circle.pde (class in separate tab in ide)
 ```java
 class Circle {
@@ -109,5 +112,36 @@ class Circle # cannot access Sketch width and height without using $app
     fill 200
     ellipse $app.width / 2, $app.height / 2, size, size
   end
+end
+```
+
+As wrapped by ruby-processing before sending to jruby
+```ruby
+class Sketch
+  
+  attr_reader :circle
+  
+  def setup
+    size 200, 200
+    @circle = Circle.new 100
+  end
+  
+  def draw
+    background 0
+    circle.draw
+  end
+  
+  class Circle 
+    attr_reader :size
+    def initialize sz
+      @size = sz
+    end
+    
+    def draw
+      fill 200
+      ellipse $app.width / 2, $app.height / 2, size, size
+    end
+  end
+  
 end
 ```
