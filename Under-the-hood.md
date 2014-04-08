@@ -115,7 +115,7 @@ class Circle # cannot access Sketch width and height without using $app
 end
 ```
 
-As wrapped by ruby-processing before sending to jruby
+This bare sketch is wrapped for you by ruby-processing before sending to jruby
 ```ruby
 class Sketch < Processing::App
   
