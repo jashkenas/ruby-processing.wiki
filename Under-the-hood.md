@@ -117,7 +117,7 @@ end
 
 As wrapped by ruby-processing before sending to jruby
 ```ruby
-class Sketch
+class Sketch < Processing::App
   
   attr_reader :circle
   
