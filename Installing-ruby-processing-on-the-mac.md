@@ -11,7 +11,7 @@ brew install wget
 
 Step three install [Oracle java](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html)
 ```bash
-brew install java # installs latest Oracle jdk # currently jdk1.8.0
+brew install java # installs latest Oracle jdk, currently jdk1.8.0
 ```
 NB: this is not required for vanilla processing (which includes its own jdk1.7.45) but it is required for jruby and ruby-processing
 
