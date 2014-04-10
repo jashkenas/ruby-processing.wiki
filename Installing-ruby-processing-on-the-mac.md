@@ -9,7 +9,7 @@ Step two install [wget](https://www.gnu.org/software/wget/), unless you've alrea
 brew install wget
 ```
 
-Step three install [Oracle java](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html), you absolutely do not want any Aplle version of java
+Step three install [Oracle java](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html), you absolutely do not want any Apple version of java
 ```bash
 brew install java # installs latest Oracle jdk, currently jdk1.8.0
 ```
