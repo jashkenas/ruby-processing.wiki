@@ -13,11 +13,14 @@ Step three install [Oracle java](http://www.oracle.com/technetwork/java/javase/d
 ```bash
 brew install java # installs latest Oracle jdk # currently jdk1.8.0
 ```
+NB: this is not required for vanilla processing (which includes its own jdk1.7.45) but it is required for jruby and ruby-processing
 
 Step four install [processing](http://www.processing.org/)
 ```bash
 brew install processing # installs latest processing currently processing-2.1.1
 ```
+Use [SetProcessingRoot.pde](https://gist.github.com/monkstone/7438749) to create `.rp5rc` yaml configuration file (copy to processing ide and run the sketch). Or just use your favourite editor to edit `.rp5rc`.
+
 
 Step five install [rvm](https://rvm.io/), _I hate it, but I'm on linux_, but most people seem to need it
 ```bash
@@ -28,3 +31,9 @@ Step six install [jruby](http://jruby.org/)
 ```bash
 rvm install jruby
 ```
+
+Step seven install ruby-processing (using MRI ruby, you don't need jruby here)
+```bash
+gem install ruby-processing
+```
+
