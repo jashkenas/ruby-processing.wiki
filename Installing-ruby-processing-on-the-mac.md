@@ -27,7 +27,7 @@ Use [SetProcessingRoot.pde](https://gist.github.com/monkstone/7438749) to create
 curl -sSL https://get.rvm.io | bash -s stable
 ```
 
-Step six install [jruby](http://jruby.org/)
+### Step six install [jruby](http://jruby.org/)
 ```bash
 rvm install jruby
 ```
