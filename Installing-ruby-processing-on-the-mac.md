@@ -1,4 +1,4 @@
-Step one install [homebrew](http://brew.sh/)
+Step one install [homebrew](http://brew.sh/), this is required because Apple are stupid.
 ```bash
 ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 ```
