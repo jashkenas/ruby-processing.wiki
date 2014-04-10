@@ -57,4 +57,5 @@ Step 11 unless you have a favourite editor install [jedit](http://www.jedit.org/
 ```bash
 brew install jedit
 ```
+Use the macro and commando file here https://gist.github.com/monkstone/9636961 to configure jedit for ruby-processing.
 
