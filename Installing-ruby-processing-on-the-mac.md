@@ -13,7 +13,7 @@ Step three install [Oracle java](http://www.oracle.com/technetwork/java/javase/d
 ```bash
 brew install java # installs latest Oracle jdk, currently jdk1.8.0
 ```
-NB: this is not required for vanilla processing (which includes its own jdk1.7.45) but it is required for jruby and ruby-processing
+NB: this is not required for vanilla processing (which includes its own version of Oracles jdk1.7.45) but it is required for jruby and ruby-processing
 
 Step four install [processing](http://www.processing.org/)
 ```bash
