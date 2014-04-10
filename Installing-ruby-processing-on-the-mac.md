@@ -53,7 +53,7 @@ cd samples
 rake
 ```
 
-Step 11 unless you have a favourite editor install jedit
+Step 11 unless you have a favourite editor install [jedit](http://www.jedit.org/)
 ```bash
 brew install jedit
 ```
