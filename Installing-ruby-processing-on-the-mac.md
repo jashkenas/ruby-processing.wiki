@@ -39,7 +39,7 @@ gem install ruby-processing
 
 ### Step eight install jruby-complete (uses wget to download)
 ```bash
-INSTALL_JRUBY_COMPLETE
+install_jruby_complete
 ```
 
 ### Step nine unpack the samples
