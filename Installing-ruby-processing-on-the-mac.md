@@ -1,28 +1,28 @@
-Step one install [homebrew](http://brew.sh/), this is required because Apple are stupid.
+### Step one install [homebrew](http://brew.sh/), this is required because Apple are stupid.
 ```bash
 ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 ```
 or if already installed `brew upgrade` to make sure you are up to date
 
-Step two install [wget](https://www.gnu.org/software/wget/), unless you've already installed it
+### Step two install [wget](https://www.gnu.org/software/wget/), unless you've already installed it
 ```bash
 brew install wget
 ```
 
-Step three install [Oracle java](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html), you absolutely do not want any Apple version of java
+### Step three install [Oracle java](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html), you absolutely do not want any Apple version of java
 ```bash
 brew install java # installs latest Oracle jdk, currently jdk1.8.0
 ```
 NB: this is not required for vanilla processing (which includes its own version of Oracles jdk1.7.45) but it is required for jruby and ruby-processing
 
-Step four install [processing](http://www.processing.org/)
+### Step four install [processing](http://www.processing.org/)
 ```bash
 brew install processing # installs latest processing currently processing-2.1.1
 ```
 Use [SetProcessingRoot.pde](https://gist.github.com/monkstone/7438749) to create `.rp5rc` yaml configuration file (copy to processing ide and run the sketch). Or just use your favourite editor to edit `.rp5rc`.
 
 
-Step five install [rvm](https://rvm.io/), _I hate it, but I'm on linux_, but most people seem to need it
+### Step five install [rvm](https://rvm.io/), _I hate it, but I'm on linux_, but most people seem to need it
 ```bash
 curl -sSL https://get.rvm.io | bash -s stable
 ```
@@ -32,28 +32,28 @@ Step six install [jruby](http://jruby.org/)
 rvm install jruby
 ```
 
-Step seven install ruby-processing (using MRI ruby, you don't need jruby here)
+### Step seven install ruby-processing (using MRI ruby, you don't need jruby here)
 ```bash
 gem install ruby-processing
 ```
 
-Step eight install jruby-complete (uses wget to download)
+### Step eight install jruby-complete (uses wget to download)
 ```bash
 INSTALL_JRUBY_COMPLETE
 ```
 
-Step nine unpack the samples
+### Step nine unpack the samples
 ```bash
 rp5 unpack samples
 ```
 
-Step 10 run the demo
+### Step 10 run the demo
 ```bash
 cd samples
 rake
 ```
 
-Step 11 unless you have a favourite editor install [jedit](http://www.jedit.org/)
+### Step 11 unless you have a favourite editor install [jedit](http://www.jedit.org/)
 ```bash
 brew install jedit
 ```
