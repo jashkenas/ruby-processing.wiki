@@ -22,7 +22,8 @@ This gallery is for sharing what's possible with Ruby-Processing. If you're work
 * monkstone version (now available as an installable gem)
 [cf3ruby][]
 ```bash
-jruby -S gem install cf3
+jruby -S gem install cf3 # or
+gem install cf3 # if gem is using jruby (eg as set by rbenv, rvm or otherwised configured ruby
 ```
 
 ### Web Applet (_feature no longer available_)
