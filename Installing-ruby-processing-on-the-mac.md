@@ -4,7 +4,7 @@ ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 ```
 or if already installed `brew upgrade` to make sure you are up to date
 
-Step two install wget, unless you've already installed it
+Step two install [wget](https://www.gnu.org/software/wget/), unless you've already installed it
 ```bash
 brew install wget
 ```
@@ -35,5 +35,26 @@ rvm install jruby
 Step seven install ruby-processing (using MRI ruby, you don't need jruby here)
 ```bash
 gem install ruby-processing
+```
+
+Step eight install jruby-complete (uses wget to download)
+```bash
+INSTALL_JRUBY_COMPLETE
+```
+
+Step nine unpack the samples
+```bash
+rp5 unpack samples
+```
+
+Step 10 run the demo
+```bash
+cd samples
+rake
+```
+
+Step 11 unless you have a favourite editor install jedit
+```bash
+brew install jedit
 ```
 
