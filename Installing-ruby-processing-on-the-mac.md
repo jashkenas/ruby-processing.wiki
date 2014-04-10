@@ -47,13 +47,13 @@ INSTALL_JRUBY_COMPLETE
 rp5 unpack samples
 ```
 
-### Step 10 run the demo
+### Step ten run the demo
 ```bash
 cd samples
 rake
 ```
 
-### Step 11 unless you have a favourite editor install [jedit](http://www.jedit.org/)
+### Step eleven unless you have a favourite editor install [jedit](http://www.jedit.org/)
 ```bash
 brew install jedit
 ```
