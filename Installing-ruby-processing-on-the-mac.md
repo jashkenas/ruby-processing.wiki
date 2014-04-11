@@ -57,5 +57,6 @@ rake
 ```bash
 brew install jedit
 ```
+Install the commando plugin and anthying else you fancy from jedit (the ruby-plugin is out of date but can be used but it doesn't recognize latest syntax).
 Use the macro and commando file here https://gist.github.com/monkstone/9636961 to configure jedit for ruby-processing.
 
