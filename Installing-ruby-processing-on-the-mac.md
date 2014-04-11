@@ -13,7 +13,7 @@ brew install wget
 ```bash
 brew install java # installs latest Oracle jdk, currently jdk1.8.0
 ```
-NB: this is not required for vanilla processing (which includes its own version of Oracles jdk1.7.45) but it is required for jruby and ruby-processing
+NB: this is not required for vanilla processing (which includes its own version of Oracles jdk1.7.0_45) but it is required for jruby and ruby-processing
 
 ### Step four install [processing](http://www.processing.org/), give a [donation](https://processing.org/download/) to processing.org if you like
 ```bash
