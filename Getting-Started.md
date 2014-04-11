@@ -39,7 +39,7 @@ end
 
 ## P3D sketches
 
-`jruby -S rp5 create my_sketch --p3d 800 600`
+`rp5 create my_sketch --p3d 800 600`
 
 ```ruby
 def setup
