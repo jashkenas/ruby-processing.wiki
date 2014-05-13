@@ -1,3 +1,4 @@
+## Wait until is updated to processing-2.2
 ### Step one install [homebrew](http://brew.sh/), this is required because Apple are stupid.
 Full instructions at [homebrew wiki](https://github.com/Homebrew/homebrew/wiki/Installation).
 ```bash
