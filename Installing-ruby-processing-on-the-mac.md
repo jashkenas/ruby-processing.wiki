@@ -19,7 +19,7 @@ NB: this is not required for vanilla processing (which includes its own version 
 
 ### Step four install [processing](http://www.processing.org/), give a [donation](https://processing.org/download/) to processing.org if you like
 ```bash
-brew install processing # installs latest processing currently processing-2.1.2
+brew install processing # installs latest processing (wait for processing-2.2)
 ```
 Use [SetProcessingRoot.pde](https://gist.github.com/monkstone/7438749) to create `.rp5rc` yaml configuration file (copy to processing ide and run the sketch). Or just use your favourite editor to edit `.rp5rc`.
 
