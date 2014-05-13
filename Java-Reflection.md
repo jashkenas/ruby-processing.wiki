@@ -88,3 +88,6 @@ end
 ![test.png](http://4.bp.blogspot.com/-N5DFziCzFkI/URT6gEfBPCI/AAAAAAAAD-U/HsyeyPp7BUk/s400/test.png)
 
 Anyone who can get ``registerMethod("mouseEvent")`` or ``registerMethod("keyEvent")`` to actually work in ruby-processing might find this useful, please be kind enough to let us know how you got it to work!!!
+
+### New Strategy
+I have just created ArcBall (mouse drag to rotate and mousewheel zoom) functionality for ruby processing see [JRubyArt development branch](https://github.com/ruby-processing/JRubyArt) for details. I did this by writing a jruby java extension, this may well be the way forward to use the reflection capabilities built in to processing pre(), post(), draw(), etc. Creating the ArcBall extension is written up in [RVecMath repository](https://github.com/ruby-processing/RVecMath/wiki/ArcBall-functionality).
