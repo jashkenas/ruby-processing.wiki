@@ -12,7 +12,7 @@ brew install wget
 
 ### Step three install [Oracle java](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html), you absolutely do not want any Apple version of java
 
-NB: this is not required for vanilla processing (which includes its own version of Oracles jdk1.7.0_45) but it is required for jruby and ruby-processing
+NB: this is not required for vanilla processing (which includes its own version of Oracles jdk1.7.0_55) but it is required for jruby and ruby-processing
 
 ### Step four install [processing](http://www.processing.org/), give a [donation](https://processing.org/download/) to processing.org if you like
 
