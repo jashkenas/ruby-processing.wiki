@@ -2,6 +2,8 @@
 
 [[A File Chooser for Ruby Processing]]
 
+[[The Vecmath Library]]
+
 [[Sketch Watching and Live Coding]]
 
 [[Exporting Applications]]
