@@ -40,5 +40,5 @@ PVector has a limit function, which sets magnitude to a max value conditionally,
 ```ruby
 # where MAX_SPEED is a scalar, and speed is a Vec2D or Vec3D object
 speed.set_mag(MAX_SPEED){speed.mag > MAX_SPEED} 
-# NB: under the hood uses an efficient hypot function for mag
+# NB: under the hood an efficient hypot function is used for mag
 ```
