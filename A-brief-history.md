@@ -11,4 +11,4 @@ More performance improvements are expected from jruby-9000 and jdk8 both due to 
 [CHANGELOG]:https://github.com/jashkenas/ruby-processing/blob/master/CHANGELOG
 [November 2012]:http://learning-ruby-processing.blogspot.co.uk/2012/12/testing-ruby-processing-with-processing.html
 
-[development version]:https://github.com/monkstone/JRubyArt
+[development version]:https://github.com/ruby-processing/JRubyArt
