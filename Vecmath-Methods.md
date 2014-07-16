@@ -118,4 +118,4 @@
   a.z = b sets the z value of Vec3D a to the float b
   
 ### Usage of class methods Vec3D
-  Vec3D.new(a, b, c) were a, b, and c are all floats  
+  Vec3D.new(a, b, c) where a, b, and c are all floats  
