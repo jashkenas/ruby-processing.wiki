@@ -20,9 +20,9 @@ ideally wget
 7. `rp5 setup install` to download and install jruby-complete-1.7.13
 8. From home directory `rp5 unpack samples`
 9. `cd samples`
-10. `rake` runs contributed samples
+10. `rake` runs the contributed samples in a random order
 11. `rake shader` to run shader samples
-12. `rake vecmath` run vecmath library samples in a random order
+12. `rake vecmath` runs vecmath library
 13. Should you wish to run the spec tests, they need to be run using jruby so 
 
     `jruby -S rspec deglut_spec.rb` for example
