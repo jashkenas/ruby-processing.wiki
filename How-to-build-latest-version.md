@@ -9,7 +9,9 @@ ruby-compiler gem
 
 ideally wget
 ### Steps
-1. Clone this repo. Unless already configured, set processing root in .rp5rc (easy set using SetProcessingRoot.pde now included in samples directory).
+1. Clone this repo. Unless already configured, set processing root in .rp5rc (easy set using
+
+    SetProcessingRoot.pde now included in samples directory).
 2.  copy processing core.jar to the ruby-processing/lib directory.
 3. `cd ruby-processing`
 4. `rake` build extensions, build gem and runs tests
@@ -21,6 +23,7 @@ ideally wget
 10. `rake` runs contributed samples
 11. `rake shader` to run shader samples
 12. `rake vecmath` run vecmath library samples
-13. Should wish to run spec tests the need to be run using jruby
-so `jruby -S rspec deglut_spec.rb` for example
+13. Should wish to run spec tests the need to be run using jruby so 
+
+    `jruby -S rspec deglut_spec.rb` for example
 
