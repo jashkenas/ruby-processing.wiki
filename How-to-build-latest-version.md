@@ -9,7 +9,7 @@ ruby-compiler gem
 
 ideally wget
 ### Steps
-1. Clone the repo, unless already configured, set processing root in .rp5rc (easy set using SetProcessingRoot.pde include in samples directory).
+1. Clone the repo, unless already configured, set processing root in .rp5rc (easy set using SetProcessingRoot.pde now included in samples directory).
 2. copy processing core.jar to ruby-processing/lib directory.
 3. `cd ruby-processing`
 4. `rake` build extensions, build gem and runs tests
