@@ -14,7 +14,7 @@ ideally wget
 3. `cd ruby-processing`
 4. `rake` build extensions, build gem and runs tests
 5. `gem install ruby-processing-2.5.0.gem`
-6. `rp5 setup check` pre-install
+6. `rp5 setup check` pre-install (run again after)
 7. `rp5 setup install` to download and install jruby-complete-1.7.13
 8. From home directory `rp5 unpack samples`
 9. `cd samples`
