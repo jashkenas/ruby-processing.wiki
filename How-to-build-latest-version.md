@@ -22,7 +22,7 @@ ideally wget
 9. `cd samples`
 10. `rake` runs contributed samples
 11. `rake shader` to run shader samples
-12. `rake vecmath` run vecmath library samples
+12. `rake vecmath` run vecmath library samples in a random order
 13. Should you wish to run the spec tests, they need to be run using jruby so 
 
     `jruby -S rspec deglut_spec.rb` for example
