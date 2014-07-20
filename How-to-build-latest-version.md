@@ -11,7 +11,7 @@ ideally wget
 ### Steps
 1. Clone this repo. Unless already configured, set processing root in .rp5rc (easy set using
 
-    SetProcessingRoot.pde, which is included in the samples directory). Required to enable auto-copy core.jar, and for testing.
+    SetProcessingRoot.pde, which is included in the samples directory). Required to enable auto-copy of core.jar to lib (for compiling), and for testing.
 2. `cd ruby-processing`
 3. `rake` builds extension, builds the gem and runs tests
 4. `gem install ruby-processing-2.5.0.gem`
