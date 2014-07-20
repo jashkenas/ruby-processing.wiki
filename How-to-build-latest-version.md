@@ -12,18 +12,17 @@ ideally wget
 1. Clone this repo. Unless already configured, set processing root in .rp5rc (easy set using
 
     SetProcessingRoot.pde, which is included in the samples directory).
-2.  copy processing core.jar to the ruby-processing/lib directory.
-3. `cd ruby-processing`
-4. `rake` builds extension, builds the gem and runs tests
-5. `gem install ruby-processing-2.5.0.gem`
-6. `rp5 setup check` pre-install (run again after)
-7. `rp5 setup install` to download and install jruby-complete-1.7.13
-8. From home directory `rp5 unpack samples`
-9. `cd samples`
-10. `rake` runs the contributed samples in a random order
-11. `rake shader` to run shader samples
-12. `rake vecmath` runs vecmath library
-13. Should you wish to run the spec tests, they need to be run using jruby so 
+2. `cd ruby-processing`
+3. `rake` builds extension, builds the gem and runs tests
+4. `gem install ruby-processing-2.5.0.gem`
+5. `rp5 setup check` pre-install (run again after)
+6. `rp5 setup install` to download and install jruby-complete-1.7.13
+7. From home directory `rp5 unpack samples`
+8. `cd samples`
+9. `rake` runs the contributed samples in a random order
+10. `rake shader` to run shader samples
+11. `rake vecmath` runs vecmath library
+12. Should you wish to run the spec tests, they need to be run using jruby so 
 
     `jruby -S rspec deglut_spec.rb` for example
 
