@@ -1,7 +1,7 @@
 * System install JRuby (use rvm if you must).
 * Install the ruby-processing using the installed jruby (`sudo` prefix may be required on some systems)
 ```bash
-jruby -S gem install ruby-processing-2.1.2.gem # the jruby -S prefix may not always be required
+jruby -S gem install ruby-processing-2.4.4.gem # the jruby -S prefix may not always be required
 ``` 
 * Install all the gems you want use with jruby or ruby-processing the same way
 ```bash
