@@ -20,7 +20,7 @@ ideally wget
  
     also creates ~/.rp5rc (if it doesn't exist, and sets PROCESSING_ROOT to best guess)
 7. From home directory `rp5 setup unpack_samples`
-8. `cd rp5_samples`
+8. `cd rp_samples`
 9. `rake` runs the contributed samples in a random order
 10. `rake shader` to run shader samples
 11. `rake vecmath` runs vecmath/vec2d examples
