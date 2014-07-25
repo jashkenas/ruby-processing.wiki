@@ -19,8 +19,8 @@ ideally wget
 6. `rp5 setup install` to download and install jruby-complete-1.7.13
  
     also creates ~/.rp5rc (if it doesn't exist, and sets PROCESSING_ROOT to best guess)
-7. From home directory `rp5 unpack samples`
-8. `cd samples`
+7. From home directory `rp5 setup unpack_samples`
+8. `cd rp5_samples`
 9. `rake` runs the contributed samples in a random order
 10. `rake shader` to run shader samples
 11. `rake vecmath` runs vecmath/vec2d examples
