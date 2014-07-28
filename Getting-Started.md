@@ -21,7 +21,7 @@ And voilà.
 
 ![jwishy](http://s3.amazonaws.com/jashkenas/images/jwishy.png)
 
-See also examples from the [Learning Processing](http://learningprocessing.com) book, check out [Learning Processing with Ruby](https://github.com/ruby-processing/learning-processing-with-ruby). Yet more samples are available for the [Nature of Code](https://github.com/monkstone/The-Nature-of-Code-Examples) book by Daniel Shiffman.
+See also examples from the [Learning Processing](http://learningprocessing.com) book, check out [Learning Processing with Ruby](https://github.com/ruby-processing/learning-processing-with-ruby). Yet more samples are available for the [Nature of Code](https://github.com/monkstone/The-Nature-of-Code-Examples) book, also by Daniel Shiffman.
 
 ## Making Your Own
 
