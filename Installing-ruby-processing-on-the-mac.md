@@ -16,7 +16,7 @@ NB: this is not required for vanilla processing (which includes its own version 
 
 ### Step four install [processing](http://www.processing.org/), give a [donation](https://processing.org/download/) to processing.org if you like
 
-Use [SetProcessingRoot.pde](https://gist.github.com/monkstone/7438749) to create `.rp5rc` yaml configuration file (copy to processing ide and run the sketch). Or just use your favourite editor to edit `.rp5rc`.
+Use [configRP5.pde](https://gist.github.com/monkstone/7438749) to create `.rp5rc` yaml configuration file (copy to processing ide and run the sketch). Or just use your favourite editor to edit `.rp5rc`.
 
 
 ### Step five install [rvm](https://rvm.io/), _I hate it, but I'm on linux_, but most people seem to need it
@@ -36,17 +36,17 @@ gem install ruby-processing
 
 ### Step eight install jruby-complete (uses wget to download)
 ```bash
-install_jruby_complete
+rp5 setup install
 ```
 
 ### Step nine unpack the samples
 ```bash
-rp5 unpack samples
+rp5 setup unpack_samples
 ```
 
 ### Step ten run the demo
 ```bash
-cd samples
+cd rp_samples
 rake
 ```
 
