@@ -31,7 +31,7 @@ Absolutely not, this is a feature of vanilla processing (which is antlr parsed c
 
 **How does the `--nojruby` flag work?**
 
-Normally running ruby-processing is a two stage process which can kick off from either ruby or jruby, the second stage needs to use jruby, this can be provided by the system installed jruby (using jruby launcher) or by by the included jruby-complete (which is called from java). The `--nojruby` flag starts ruby-processing from java using jruby-complete.jar.
+Normally running ruby-processing is a two stage process which can kick off from either ruby or jruby, the second stage needs to use jruby, this can be provided by the system installed jruby (using jruby launcher) or by by the included jruby-complete (which is called from java). The `--nojruby` flag starts ruby-processing from java using jruby-complete.jar. Since ruby-processing-2.5.0 you can set `JRUBY: 'false'` in `~/.rp5rc` to avoid needing to to use `--nojruby` with every sketch when you haven't got jruby installed.
 
 **Why is jruby-complete still included in ruby-processing?**
 
