@@ -52,7 +52,7 @@ begin_shape # Vec2D example
   end
 end_shape(CLOSE)
 ```
-Where the renderer implements the Render interface, in this case the AppRender which achieves the same result as (it is just a convenience function, but is probably more efficient):-
+Where the renderer implements the Render interface, in this case the AppRender which achieves the same result as the following:- 
 ```ruby
 begin_shape # Vec2D example
   no_fill
@@ -62,3 +62,4 @@ begin_shape # Vec2D example
   end
 end_shape(CLOSE)
 ```
+Initially designed as a convenience function, but it mat be more efficient (less ruby to java conversion).
