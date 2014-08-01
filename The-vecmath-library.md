@@ -62,4 +62,4 @@ begin_shape # Vec2D example
   end
 end_shape(CLOSE)
 ```
-Initially designed as a convenience function, but it mat be more efficient (less ruby to java conversion).
+Initially designed as a convenience function, but it mat be more efficient (less ruby to java conversion). Currently the other implentation of the Render interface is the ShapeRender (but why not to povray obj etc in future).
