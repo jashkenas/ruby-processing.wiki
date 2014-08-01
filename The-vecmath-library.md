@@ -1,4 +1,4 @@
-This library now replaces the arcball library, so where previously you may have used ``load_library :arcball``, you now need to ``load_library :vecmath``. However the main purpose of this library is provide a more rubified version of the processing PVector class, that apart from not having a very ruby like interface, appears to be trying to do too much. PVector is designed to be used for both 2D and 3D vector work, the vecmath library separates out these concerns to two classes Vec2D and Vec3D. Theses classes provide most of the functionality of PVector, but in more ruby like manner.  There is much less need to use clone/copy with Vec2D and Vec3D ( _than use the unfathomable PVector get(), which is becoming copy() for processing-3.0_ ) owing to the fact that most operations (including +, -, /, *) return a new instance (allows chaining). For the future it might be nice to extend the vecmath library to support rotational geometry (AABB mesh etc), already included is Quaternion class but this is currently only designed to support arcball manipulations. Worked examples of the vecmath library are included in samples/processing_app/library/vecmath folder. 
+This library now replaces the arcball library, so where previously you may have used ``load_library :arcball``, you now need to ``load_library :vecmath``. However the main purpose of this library is provide a more rubified version of the processing PVector class, that apart from not having a very ruby like interface, appears to be trying to do too much. PVector is designed to be used for both 2D and 3D vector work, the vecmath library separates out these concerns to two classes Vec2D and Vec3D. Theses classes provide most of the functionality of PVector, but in more ruby like manner.  There is much less need to use clone/copy with Vec2D and Vec3D ( _than use the unfathomable PVector get(), which is becoming copy() for processing-3.0_ ) owing to the fact that most operations (including +, -, /, *) return a new instance (allows chaining). For the future it might be nice to extend the vecmath library to support rotational geometry (AABB, mesh etc), already included is Quaternion class but this is currently only designed to support arcball manipulations. Worked examples of the vecmath library are included in samples/processing_app/library/vecmath folder. 
 
 
 Valid Operations with Vec2D and Vec3D:-
@@ -41,4 +41,15 @@ PVector has a limit function, which sets magnitude to a max value conditionally,
 # where MAX_SPEED is a scalar, and speed is a Vec2D or Vec3D object
 speed.set_mag(MAX_SPEED){speed.mag > MAX_SPEED} 
 # NB: under the hood an efficient hypot function is used for mag
+```
+There is even a possiblity to write the Vec3D and Vec2D directly as processing vertices:-
+```ruby
+begin_shape # Vec2D example
+  no_fill
+  stroke(255)
+  morph.each do |v|
+    v.to_vertex(renderer)
+  end
+end_shape(CLOSE)
+```
 ```
