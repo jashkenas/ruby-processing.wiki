@@ -52,4 +52,13 @@ begin_shape # Vec2D example
   end
 end_shape(CLOSE)
 ```
+Where the renderer implements the Render interface, in this case the AppRender which achieves the same result as (it is just a convenience function, but is probably more efficient):-
+```ruby
+begin_shape # Vec2D example
+  no_fill
+  stroke(255)
+  morph.each do |v|
+    vertex(v.x, v.y)
+  end
+end_shape(CLOSE)
 ```
