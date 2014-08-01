@@ -62,4 +62,13 @@ begin_shape # Vec2D example
   end
 end_shape(CLOSE)
 ```
-Initially designed as a convenience function, but it mat be more efficient (less ruby to java conversion). Currently the other implentation of the Render interface is the ShapeRender (but why not to povray obj etc in future).
+Initially designed as a convenience function, but it mat be more efficient (less ruby to java conversion). Currently the other implentation of the Render interface is the ShapeRender (but why not to povray obj etc in future). For advanced usage of ShapeRender see [trefoil sketch](https://github.com/jashkenas/ruby-processing/blob/master/samples/processing_app/demos/graphics/trefoil.rb)
+```ruby
+# Triangle p0-p2-p1
+      n0.to_normal(renderer)
+      (p0 * s).to_vertex_uv(renderer, u0, v0)
+      n2.to_normal(renderer)
+      (p2 * s).to_vertex_uv(renderer, u1, v1)
+      n1.to_normal(renderer)
+      (p1 * s).to_vertex_uv(renderer, u1, v0) 
+```
