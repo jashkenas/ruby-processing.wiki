@@ -3,7 +3,7 @@ Processing provides a number of convenience methods, not all of which can be rea
 ### Methods being deprecated
 pow, second, minute, hour, day, month, year, sq,  degrees, radians, mag, println, hex, abs, binary, ceil, nf, nfc, nfp, nfs, round, trim, unbinary, unhex
 ## Alternatives
-1. `pow(a, b)` use `a**b` (ruby methods have always been preferred)
+1. `pow(a, b)` use `a**b` _ruby methods have always been preferred_
 2. `day` use `t = Time.now` and `t.day` _avoid magic methods_
 3. `hour` use `t = Time.now` and `t.hour` _avoid magic methods_
 4. `minute` use `t = Time.now` and `t.min` _avoid magic methods_
