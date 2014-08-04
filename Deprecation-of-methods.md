@@ -2,7 +2,7 @@
 Processing provides a number of convenience methods, not all of which can be readily implemented in ruby-processing. Some of these methods were/are provided in ruby-processing using a hack to make class methods available as instance methods, this is unsatisfactory, but also unecessary where good alternatives exist using ruby. The ruby-processing-2.5.1 does not remove these methods (but this is likely to happen on the next release ruby-processing-2.6.0, along with removal of the hack that provided them). 
 ### Methods being deprecated
 pow, second, minute, hour, day, month, year, sq,  degrees, radians, mag, println, hex, abs, binary, ceil, nf, nfc, nfp, nfs, round, trim, unbinary, unhex
-## Alternatives
+### Alternatives
 1. `pow(a, b)` use `a**b` _ruby methods have always been preferred_
 2. `day` use `t = Time.now` and `t.day` _avoid magic methods_
 3. `hour` use `t = Time.now` and `t.hour` _avoid magic methods_
