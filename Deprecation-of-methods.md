@@ -14,6 +14,9 @@ pow, second, minute, hour, day, month, year, sq,  degrees, radians, mag, println
 9. `radians(theta)` prefer `theta.radians` (in ruby everything is an object)
 10. `hex(string)` prefer `string.hex` (a regular ruby method)
 11. `println(val)` prefer `puts val`
+12. `abs(val)` prefer `val.abs` (in ruby everything is an object)
+13. `round(val)` prefer `val.round` (in ruby everything is an object)
+14. `ceil(val)` prefer `val.ceil` (in ruby everything is an object)
 
 etc....
 nf, nfp, nfs, nfp are readily replace in ruby.
