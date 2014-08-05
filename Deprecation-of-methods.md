@@ -21,7 +21,7 @@ pow, second, minute, hour, day, month, year, sq,  degrees, radians, mag, println
 16. `unbinary(string)` prefer `string.to_i(base=2)` _in ruby everything is an object_
 17. `unhex(string)` prefer `string.to_i(base=16)` _in ruby everything is an object_
 18. `trim(string)` prefer `string.strip` _in ruby everything is an object_
-19. `nf(num, digit)` prefer `x.to_s.rjust(num, '0')`
+19. `nf(num, digit)` prefer `num.to_s.rjust(digit, '0')`
 20. `nf(num, left, right)` prefer 
 
 ```ruby
