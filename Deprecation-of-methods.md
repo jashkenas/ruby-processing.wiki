@@ -19,4 +19,4 @@ pow, second, minute, hour, day, month, year, sq,  degrees, radians, mag, println
 14. `ceil(val)` prefer `val.ceil` _in ruby everything is an object_
 
 etc....
-nf, nfp, nfs, nfp formatting methods are all readily replace in ruby.
+nf, nfp, nfs, nfp formatting methods are all readily replace in ruby `sprintf` is your friend.
