@@ -23,4 +23,4 @@ pow, second, minute, hour, day, month, year, sq,  degrees, radians, mag, println
 18. `trim(string)` prefer `string.strip` _in ruby everything is an object_
 
 etc....
-nf, nfp, nfs, nfp formatting methods are all readily replace in ruby `sprintf` is your friend. But you may also want to use `x.to_s.rjust(3, "0")` or the sinister cousin `x.to_s.ljust(3, "0")` to force padding with leading or trailing zeroes (or spaces whatever).
+nf, nfp, nfs, nfp formatting methods are all readily replace in ruby `sprintf` is your friend. But you may also want to use `x.to_s.rjust(3, "0")` or the sinister cousin `x.to_s.ljust(3, "0")` to force padding with leading or trailing zeroes (or spaces whatever) to replace `nfp`.
