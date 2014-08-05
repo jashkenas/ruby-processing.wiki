@@ -18,6 +18,6 @@ pow, second, minute, hour, day, month, year, sq,  degrees, radians, mag, println
 13. `round(val)` prefer `val.round` _in ruby everything is an object_
 14. `ceil(val)` prefer `val.ceil` _in ruby everything is an object_
 15. `binary(c)` prefer `c.to_s(2)` _in ruby everything is an object_
-
+16. `unbinary(string)` prefer `string.to_i(base=2)` _in ruby everything is an object_
 etc....
 nf, nfp, nfs, nfp formatting methods are all readily replace in ruby `sprintf` is your friend.
