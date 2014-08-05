@@ -22,7 +22,7 @@ pow, second, minute, hour, day, month, year, sq,  degrees, radians, mag, println
 17. `unhex(string)` prefer `string.to_i(base=16)` _in ruby everything is an object_
 18. `trim(string)` prefer `string.strip` _in ruby everything is an object_
 19. 'nf(num, digit)` prefer `x.to_s.rjust(3, "0")`
-20. 'nf(left, right)` prefer `x.to_s.rjust(left, "0").ljust(left + right, "0")` better if you'd never seen the processing version (works for floats and int)
+20. 'nf(num, left, right)` prefer `num.to_s.rjust(left, "0").ljust(left + right, "0")` better if you'd never seen the processing version (works for floats and int)
 
 etc....
 nf, nfp, nfs, nfp formatting methods are all readily replace in ruby `sprintf` is your friend. But you may also want to use `x.to_s.rjust(3, "0")` or the sinister cousin `x.to_s.ljust(3, "0")` to force padding with leading or trailing zeroes (or spaces whatever) to replace `nf`.
