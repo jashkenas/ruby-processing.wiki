@@ -19,7 +19,9 @@ NB: this is not required for vanilla processing (which includes its own version 
 Use [configRP5.pde](https://gist.github.com/monkstone/7438749) to create `.rp5rc` yaml configuration file (copy to processing ide and run the sketch). Or just use your favourite editor to edit `~/.rp5rc`.
 
 
-### Step five install [rvm](https://rvm.io/), _I hate it, but I'm on linux_, but most people seem to need it or something similar (rbenv is probably better it doesn't override cd and gem commands to enable some of its functionality). In both cases you are relinquishing control of you system.
+### Step five install [rvm](https://rvm.io/), _I hate it, but I'm on linux_
+
+But most people seem to need it or something similar (rbenv is probably better, it doesn't override cd and gem commands to enable some of its functionality). In both cases you are relinquishing control of your system.
 ```bash
 curl -sSL https://get.rvm.io | bash -s stable
 ```
