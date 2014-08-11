@@ -5,7 +5,7 @@ Before you start you might wish to install jruby on your system see [jruby site]
 
 ```bash
 gem install ruby-processing
-rp5 setup install   # uses wget to download and install jruby-complete-1.7.13.jar
+rp5 setup install # uses wget to download jruby-complete-1.7.13.jar
 rp5 setup unpack_samples
 rp5 run rp_samples/contributed/jwishy.rb
 ```
