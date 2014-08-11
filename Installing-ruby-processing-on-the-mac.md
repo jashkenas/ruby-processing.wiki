@@ -16,7 +16,7 @@ NB: this is not required for vanilla processing (which includes its own version 
 
 ### Step four install [processing](http://www.processing.org/), give a [donation](https://processing.org/download/) to processing.org if you like
 
-Use [configRP5.pde](https://gist.github.com/monkstone/7438749) to create `.rp5rc` yaml configuration file (copy to processing ide and run the sketch). Or just use your favourite editor to edit `.rp5rc`.
+Use [configRP5.pde](https://gist.github.com/monkstone/7438749) to create `.rp5rc` yaml configuration file (copy to processing ide and run the sketch). Or just use your favourite editor to edit `~/.rp5rc`.
 
 
 ### Step five install [rvm](https://rvm.io/), _I hate it, but I'm on linux_, but most people seem to need it
@@ -28,7 +28,7 @@ curl -sSL https://get.rvm.io | bash -s stable
 ```bash
 rvm install jruby
 ```
-If you prefer not to install jruby you should set `JRUBY: "false"` in the `~/.rp5rc` config. Otherwise use `--nojruby` flag when running sketches.
+If you prefer not to install jruby you should set `JRUBY: "false"` in the `~/.rp5rc` config. Otherwise use `--nojruby` flag when running sketches. Without jruby installed using other gems with jruby is tricky....
 ### Step seven install ruby-processing (using MRI ruby, you don't need jruby here)
 ```bash
 gem install ruby-processing
