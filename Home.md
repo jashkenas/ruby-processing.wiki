@@ -6,7 +6,8 @@
 gem install ruby-processing
 <br/></b>
 However this version of ruby-processing depends on you having a locally 
-installed version of <a href="http://processing.org/tutorials/gettingstarted/">vanilla processing</a> and you should install that first suggested processing-2.1.2. 
+installed version of <a href="http://processing.org/tutorials/gettingstarted/">vanilla processing</a> and you should install that first
+Suggested processing-2.2.1 
 You must also set the `PROCESSING_ROOT` in `.rp5rc` see getting started for detailed 
 instructions.
 </pre>
