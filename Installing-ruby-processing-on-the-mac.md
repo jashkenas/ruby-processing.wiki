@@ -28,7 +28,7 @@ curl -sSL https://get.rvm.io | bash -s stable
 ```bash
 rvm install jruby
 ```
-
+If you prefer not install jruby you should set `JRUBY: "false"` in the `~/.rp5rc` config. Otherwise use `--nojruby` flag whe running sketches.
 ### Step seven install ruby-processing (using MRI ruby, you don't need jruby here)
 ```bash
 gem install ruby-processing
