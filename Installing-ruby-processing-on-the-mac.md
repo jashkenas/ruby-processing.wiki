@@ -36,7 +36,9 @@ If you prefer not to install jruby you should set `JRUBY: "false"` in the `~/.rp
 gem install ruby-processing
 ```
 
-### Step eight install jruby-complete (uses wget to download)
+### Step eight install jruby-complete 
+
+Uses wget to download.
 ```bash
 rp5 setup install
 ```
