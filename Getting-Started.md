@@ -12,7 +12,7 @@ rp5 run rp_samples/contributed/jwishy.rb
 Or if not using an installed jruby
 
 ```bash
-rp5 unpack samples
+rp5 setup unpack_samples
 rp5 --nojruby run rp_samples/contributed/jwishy.rb
 ```
 To avoid using `--nojruby` flag. Since ruby-processing-2.5.0 you could use the `~/.rp5rc` config file to set `JRUBY: false` to use jruby-complete by default.
