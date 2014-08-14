@@ -52,6 +52,27 @@ def draw
 end
 ```
 
+## Class wrapped sketches
+
+`rp5 create my_sketch 800 600 --wrap`
+
+```ruby
+# my_sketch.rb
+class MySketch < Processing::App
+  def setup
+    size 800, 600, P3D  
+  end
+  
+  def draw 
+  end
+end
+
+MySketch.new(x: 10, y: 30)
+```
+
+end
+```
+
 ## Windows caveats
 See also 
 
