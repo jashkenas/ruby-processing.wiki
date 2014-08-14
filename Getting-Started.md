@@ -70,9 +70,6 @@ end
 MySketch.new(x: 10, y: 30)
 ```
 
-end
-```
-
 ## Windows caveats
 See also 
 
