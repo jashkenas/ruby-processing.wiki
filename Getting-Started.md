@@ -40,7 +40,7 @@ end
 
 ## P3D sketches
 
-`rp5 create my_sketch 800 600 p3d`
+`rp5 create my_sketch 800 600 p3d` _since ruby-processing-2.6.0_
 
 ```ruby
 def setup
