@@ -40,7 +40,7 @@ end
 
 ## P3D sketches
 
-`rp5 create my_sketch --p3d 800 600`
+`rp5 create my_sketch 800 600 p3d`
 
 ```ruby
 def setup
