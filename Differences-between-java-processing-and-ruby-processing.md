@@ -2,7 +2,7 @@ Here are some the main differences moving from vanilla processing to ruby-proces
 
 1. You do not declare types in ruby
 
-`vec = PVector.new` instead of `PVector vec = new PVector()` for example
+`vec = PVector.new` instead of `PVector vec = new PVector()` for example, however you can in this case use Vec2D and Vec3D alternatives PVector (but are much more ruby-like).
 
 2. There are no void methods (what's evaluated gets returned without an explicit return)
 
@@ -10,7 +10,7 @@ Here are some the main differences moving from vanilla processing to ruby-proces
 
 4. Confusing for beginners and especially pythonistas there is often more than one way to do it
 
-In general you should try and code in ruby (in ruby-processing), only using processing shortcuts when you need to (ie when ruby alternatives don't exist, many processing shortcuts just aren't needed in ruby). From 3. above you should prefer:-
+In general you should try and code in regular ruby (in ruby-processing), only using processing shortcuts / methods when you need to (ie when ruby alternatives don't exist, many processing shortcuts just aren't needed in ruby). From 3. above you should prefer:-
 
 * `a**b` to `pow(a, b)`
 * `theta.degrees` to `degrees(theta)`
