@@ -26,7 +26,7 @@ Other ruby methods to prefer:-
 
 * `rand(x)` to `random(x)`
 * `rand(lo .. hi)` to `random(lo, hi)`
-* `puts val` to `println(val)`
+* `puts val` (or even just `p val`) to `println(val)`
 
 Oddities to be aware of
 
