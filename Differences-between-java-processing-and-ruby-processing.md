@@ -1,4 +1,5 @@
 Here are some the main differences moving from vanilla processing to ruby-processing:-
+
 1. You do not declare types in ruby
 `vec = PVector.new` instead of `PVector vec = new PVector()` for example
 
