@@ -17,6 +17,8 @@ for detailed instructions.
 
 [[Getting Started]]
 
+[[From java processing to ruby-processing]]
+
 [[FAQs]]
 
 [[Render Modes]]
