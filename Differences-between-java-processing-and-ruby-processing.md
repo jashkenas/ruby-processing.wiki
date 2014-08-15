@@ -10,7 +10,7 @@ Here are some the main differences moving from vanilla processing to ruby-proces
 
 4. Confusing for beginners and especially pythonistas there is often more than one way to do it
 
-In general you should try and code in ruby, only using processing shortcuts when you need to (ie when ruby alternatives don't exist, many processing shortcuts just aren't needed in ruby). From 3. above you should prefer:-
+In general you should try and code in ruby (in ruby-processing), only using processing shortcuts when you need to (ie when ruby alternatives don't exist, many processing shortcuts just aren't needed in ruby). From 3. above you should prefer:-
 
 * `a**b` to `pow(a, b)`
 * `theta.degrees` to `degrees(theta)`
