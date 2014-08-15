@@ -2,7 +2,7 @@ Here are some the main differences moving from vanilla processing to ruby-proces
 
 1. You do not declare types in ruby
 
-`vec = PVector.new` instead of `PVector vec = new PVector()` for example, however you can in this case use Vec2D and Vec3D alternatives PVector (but are much more ruby-like).
+`vec = PVector.new` instead of `PVector vec = new PVector()` for example, however you can in this case use [Vec2D and Vec3D][] alternatives PVector (but are much more ruby-like).
 
 2. There are no void methods (what's evaluated gets returned without an explicit return)
 
@@ -31,3 +31,5 @@ Other ruby methods to prefer:-
 Oddities to be aware of
 
 The processing `map(val, in_start, in_end, out_start, out_end)` method has been implemented in ruby-processing, this is not to be confused with ruby `map` which is much used in ruby to map a function to an array.
+
+[Vec2D and Vec3D]:Vecmath-Methods
