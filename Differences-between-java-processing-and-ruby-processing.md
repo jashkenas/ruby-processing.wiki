@@ -21,3 +21,9 @@ In general you should try and code in ruby (in ruby-processing), only using proc
 * `str.strip` to `trim(str)`
 * `str.hex` to `hex(str)`
 * `string.to_i(base=16)` to `unhex(str)`
+
+Other ruby methods to prefer:-
+
+* `rand(x)` to `random(x)`
+* `rand(lo .. hi)` to `random(lo, hi)`
+* `puts val` to `println(val)`
