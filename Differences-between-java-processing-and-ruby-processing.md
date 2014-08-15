@@ -18,3 +18,6 @@ In general you should try and code in ruby, only using processing shortcuts when
 * `x.abs` to `abs(x)`
 * `x.ceil` to `ceil(x)`
 * `x.round` to `round(x)`
+* `str.strip` to `trim(str)`
+* `str.hex` to `hex(str)`
+* `string.to_i(base=16)` to `unhex(str)`
