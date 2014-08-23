@@ -1,6 +1,6 @@
 ### Automatically Reload your Sketch with `rp5 watch`
 
-`rp5 watch` will keep an eye on the source file of your sketch. Whenever you save a change to it, it'll reload your running code, so you can try out your ideas quickly. `rp5 watch` is the best way to quickly prototype a sketch, ( _note currently this does not work for either P2D or P3D sketches, but should be returning with processing-2.1.2, since development version is working_ ).
+`rp5 watch` will keep an eye on the source file of your sketch. Whenever you save a change to it, it'll reload your running code, so you can try out your ideas quickly. `rp5 watch` is the best way to quickly prototype a sketch.
 
 ### Live Coding
 
