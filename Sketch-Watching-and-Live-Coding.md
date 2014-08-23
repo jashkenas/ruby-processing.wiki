@@ -1,8 +1,8 @@
-h2. Automatically Reload your Sketch with `rp5 watch`
+## Automatically Reload your Sketch with `rp5 watch`
 
 `rp5 watch` will keep an eye on the source file of your sketch. Whenever you save a change to it, it'll reload your running code, so you can try out your ideas quickly. `rp5 watch` is the best way to quickly prototype a sketch, ( _note currently this does not work for either P2D or P3D sketches, but should be returning with processing-2.1.2, since development version is working_ ).
 
-h2. Live Coding
+## Live Coding
 
 *Ruby-Processing* is a playground for live coding. Sketches can be loaded into an interactive code session (IRB) using `rp5 live`. Once your sketch is running, the full powers of Ruby metaprogramming are there for you to use. Methods and classes can be redefined on the fly, arguments passed, values changed and all that. `$app` will give you a handle to the running sketch. Use it like so:
 
