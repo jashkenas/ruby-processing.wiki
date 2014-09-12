@@ -6,8 +6,6 @@
 
 [[Sketch Watching and Live Coding]]
 
-[[Exporting Applets and Applications]]
-
 [[Ruby-Processing Internals and JRuby Tricks]] 
 
 [[Control Panel]]
