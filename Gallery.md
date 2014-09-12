@@ -51,5 +51,5 @@ gem install cf3 # if gem is using jruby (eg as set by rbenv, rvm or otherwised c
 [Sound Example]:http://soundcloud.com/visuelle-musik/interference/s:8Zlrd 
 [Quick Reference]:http://visuellemusik.vi.funpic.de/interference.pdf
 [The Nature of Code Examples]:https://github.com/pierre-pat/The-Nature-of-Code-Examples
-[updated version]:https://github.com/monkstone/The-Nature-of-Code-Examples
+[updated version]:https://github.com/ruby-processing/The-Nature-of-Code-Examples
 [Nature of Code]:http://natureofcode.com/
