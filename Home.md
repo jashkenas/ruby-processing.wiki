@@ -1,7 +1,8 @@
 ![ruby](http://s3.amazonaws.com/jashkenas/images/ruby.jpg)
 
 <pre style="width: 400px;">
-<b>The current version of ruby-processing is now available from <a href="http://rubygems.org/gems/ruby-processing">rubygems.org</a>
+<b>The current version of ruby-processing is now available from 
+<a href="http://rubygems.org/gems/ruby-processing">rubygems.org</a>
 <br>
 gem install ruby-processing
 <br/></b>
