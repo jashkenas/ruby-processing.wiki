@@ -7,8 +7,8 @@ To facilitate the use of other gems with ruby-processing, the default is to star
 
 
 ### Future
-More performance improvements are expected from jruby-9000 and jdk8 both due to be released in 2014. Get the [development version][] of ruby-processing here. Where currently I am exploring using ruby-2.0 features with ruby-processing (warning ruby-9000 is unstable and may not always work, keep a working copy before updating).  
+More performance improvements are expected from jruby-9000 and jdk8 both due to be released in 2014. Get the [development version][] of ruby-processing here. Where currently I am exploring a simpler implementation of ruby-processing.  
 [CHANGELOG]:https://github.com/jashkenas/ruby-processing/blob/master/CHANGELOG
-[November 2012]:http://learning-ruby-processing.blogspot.co.uk/2012/12/testing-ruby-processing-with-processing.html
+
 
 [development version]:https://github.com/ruby-processing/JRubyArt
