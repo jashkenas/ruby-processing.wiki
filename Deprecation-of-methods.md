@@ -31,4 +31,4 @@ num.to_s.rjust(left, '0').ljust(left + right, '0')
 better if you'd never seen the processing version (works for floats and int), you can pad other than zeros if you wish.
 
 etc....
-The other formatting methods (nfc, nfp, nfs) are all readily replace in ruby `sprintf` is your friend. 
+The other formatting methods (nfc, nfp, nfs) are all readily replace in ruby `sprintf` or `format` is your friend. 
