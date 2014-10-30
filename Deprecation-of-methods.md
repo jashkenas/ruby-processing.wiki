@@ -1,5 +1,5 @@
 ### Justification
-Processing provides a number of convenience methods, not all of which can be readily implemented in ruby-processing. Some of these methods were/are provided in ruby-processing using a hack to make class methods available as instance methods, this is unsatisfactory, but also unecessary where good/better alternatives exist using ruby. Ruby-processing-2.5.1 did not remove these methods (but since ruby-processing-2.6.0 they were mainly deleted, along with the hack that supported them). 
+Processing provides a number of convenience methods, not all of which can be readily implemented in ruby-processing. Some of these methods were provided in ruby-processing using a hack to make class methods available as instance methods, this is unsatisfactory, but also unecessary where good/better alternatives exist using ruby. Ruby-processing-2.5.1 did not remove these methods (but since ruby-processing-2.6.0 they were mainly deleted, along with the hack that supported them). 
 ### Deprecated (sic removed) Methods
 pow, second, minute, hour, day, month, year, sq,  degrees, radians, mag, println, hex, abs, binary, ceil, nf, nfc, nfp, nfs, round, trim, unbinary, unhex
 ### Alternatives
