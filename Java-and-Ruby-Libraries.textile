@@ -69,3 +69,10 @@ def packetEvent(packet)
   # code goes here...
 end
 ```
+
+### For the future
+
+As a proof concept I have recently create gem wrapper for [toxiclibs][] and [jbox2d][], this may well be the future for java/processing libraries in ruby-processing.
+
+[toxiclibs]:https://github.com/ruby-processing/toxicgem
+[jbox2d]:https://github.com/ruby-processing/jbox2d
