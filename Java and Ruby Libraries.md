@@ -25,15 +25,15 @@ There's also a way to check if a library has been successfully loaded, so you ca
 
 <img src="http://s3.amazonaws.com/jashkenas/images/context_free/tree.png" alt="" style="float:right; margin: 0 0 30px 75px" />
 
-h3. Context-Free library
+### Context-Free library
 
 Some initial work has been done on a pure-Ruby context-free library that allows you to sketch along the lines of [Context Free.app][], or [Algorithm Ink][]. Details available at the [context_free project page][]. To use it, download the `context_free.rb` library, and place it in `library/context_free`. It allows you to define a set of rules that call one another probabilistically while transforming a set of reference values that are used for drawing -- fractals, essentially.
 
-h3. JVM Arguments
+### JVM Arguments
 
 Some sketches benefit from passing arguments to the JVM, setting the stack size to be larger than the default, etc. You can put all of your JVM arguments into a file called `java_args.txt` inside of your sketch's `data` folder, and they'll be passed along to the JVM every time you run it. To see what's possible, check out [Oracle's documentation][].
 
-h3. Cautionary Notes
+### Cautionary Notes
 
 Simply loading in the code for a library via `load_library` may not be enough to actually import the library's classes into your namespace. For some libraries, such as *Minim*, you'll want to import the package as well (as you would in Java):
 
