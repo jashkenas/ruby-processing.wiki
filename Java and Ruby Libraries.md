@@ -72,7 +72,7 @@ end
 
 ### For the future
 
-As a proof concept I have recently create gem wrapper for [toxiclibs][] and [jbox2d][], this may well be the future for java/processing libraries in ruby-processing.
+As a proof concept I have recently create gem wrappers for both [toxiclibs][] and [jbox2d][], this may well be the future for java/processing libraries in ruby-processing.
 
 [Algorithm Ink]:http://azarask.in/projects/algorithm-ink
 [Context Free.app]:http://contextfreeart.org
