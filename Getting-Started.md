@@ -54,7 +54,7 @@ end
 
 ## Class wrapped sketches
 
-Since ruby-processing-2.4.5 make sure you call new, or your class wrapped sketch will not run!!!
+Since ruby-processing-2.6.5 make sure you call new, or your class wrapped sketch will not run!!!
 
 `rp5 create my_sketch 800 600 --wrap`
 
