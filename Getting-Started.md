@@ -25,7 +25,7 @@ See also examples from the [Learning Processing](http://learningprocessing.com) 
 
 ## Making Your Own
 
-Since the latest release bare sketches are preferred, although class wrapped sketches are still supported.
+In keeping with vanilla processing it is suggested you create "bare" sketches, although class wrapped sketches are also supported should you prefer.
 Because every sketch has a `setup` method, called once at the start, and a `draw` method, called continuously as it animates; Ruby-Processing includes a sketch creator to get you started on the right foot with the proper (minimal) boilerplate. Using `rp5 create my_sketch 800 600`, will generate a Processing::App that's 800 by 600 pixels in size, and just displays a blank window. 
 
 ```ruby
