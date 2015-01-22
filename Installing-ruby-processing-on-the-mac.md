@@ -1,4 +1,4 @@
-### Step one install [homebrew](http://brew.sh/), this is required because willfully Apple are stupid.
+### Step one install [homebrew](http://brew.sh/), this is required because Apple are willfully stupid.
 Full instructions at [homebrew wiki](https://github.com/Homebrew/homebrew/wiki/Installation).
 ```bash
 ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
