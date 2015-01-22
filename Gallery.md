@@ -4,7 +4,6 @@ This gallery is for sharing what's possible with Ruby-Processing. If you're work
 
 * [The Nature of Code Examples][] A port of code from Dan Shiffmans [Nature of Code][] to ruby-processing by Pierre Pat (and [updated version])
 * [Basis][] provides a set of classes for easily plotting and interacting with data in arbitrary rectilinear 2D coordinate systems by specifying their basis vectors. Here is a [short guide][].
-* [Twitter Emotion Graphs][] Graphing the emotional state of Twitter in real-time
 * [pARP][]
 * [Obama's Buzz][]
 * [Various scripts][] : by Thomas R. Koll
@@ -32,7 +31,6 @@ gem install cf3 # if gem is using jruby (eg as set by rbenv, rvm or otherwised c
 
 [Basis]:https://github.com/asengupta/Basis
 [short guide]:http://avishek.net/blog/?p=562.
-[Twitter Emotion Graphs]:http://davidguttman.com/twitter_emotion_graphs
  [pARP]:http://saaientist.blogspot.com/2009/01/to-find-structural-variation-look-at.html
 [Obama's Buzz]:http://www.flickr.com/photos/epiphanizer/sets/72157608705277527/
 [Various scripts]:http://github.com/TomK32/ruby-processing-samples
