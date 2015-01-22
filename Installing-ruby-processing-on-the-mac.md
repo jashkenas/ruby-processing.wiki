@@ -10,7 +10,7 @@ or if already installed `brew upgrade` to make sure you are up to date
 brew install wget
 ```
 
-### Step three install [Oracle java](https://www.java.com/en/download/help/mac_10_10.xml), you absolutely do not want any Apple version of java
+### Step three install [Oracle java](https://www.java.com/en/download/help/mac_10_10.xml), you absolutely do not want any Apple version of java (openjdk8 should also work, is probably best left to experts).
 
 NB: this is not required for vanilla processing (which includes its own version of Oracles jdk1.7.0_55) but it is required for jruby and ruby-processing
 
