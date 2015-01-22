@@ -10,7 +10,7 @@ This gallery is for sharing what's possible with Ruby-Processing. If you're work
 * [WeathRb][] : A weather radar data viewer.
 * [JRmidi][] : basic MIDI I/O-class with examples here:  http://gist.github.com/189611 http://gist.github.com/189613
 * [Oskar][] : MIDI-"VJ"-application:  [Presentation][], [HD-Video][] - homage to Oskar Fischinger, pioneer in "visual music"
-* [Interference][]:http://gist.github.com/278929 : Music generation by set operations - [Sound Example][]:http://soundcloud.com/visuelle-musik/interference/s:8Zlrd (set A, set B, result sets), [Quick Reference][]:http://visuellemusik.vi.funpic.de/interference.pdf
+* [Interference][]:http://gist.github.com/278929 : Music generation by set operations, [Quick Reference][]:http://visuellemusik.vi.funpic.de/interference.pdf
 
 ### Context Free Art
 
