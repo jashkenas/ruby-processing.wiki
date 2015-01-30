@@ -97,7 +97,7 @@ File.open("data.txt").each_line do |line|
   end
 end
 ```
-NB `map` here is the ruby function, not be confused with `processing` `map`, which you may also see used in the wild however instead of processings `map` prefer ruby-processings `map1d`.
+NB `map` here is the ruby function, not be confused with `processing` `map`, which you may also see used in the wild, however instead of processings `map` you should prefer ruby-processings `map1d`.
 If you feel moved to push some of the samples even more towards the Ruby way, those contributions are warmly welcomed.
 
 [Processing Language API]:http://processing.org/reference/index.html
