@@ -10,8 +10,8 @@ pow, second, minute, hour, day, month, year, sq,  degrees, radians, mag, println
 5. `second` use `t = Time.now` and `t.sec` _avoid magic methods_
 6. `year` use `t = Time.now` and `t.year` _avoid magic methods_
 7. `sq(a)` prefer `a * a` _avoid pointless convenience methods_ 
-8. `degrees(theta)` prefer `theta.degrees` _in ruby everything is an object_
-9. `radians(theta)` prefer `theta.radians` _in ruby everything is an object_
+8. `degrees(theta)` use `theta.degrees` _in ruby everything is an object_
+9. `radians(theta)` use `theta.radians` _in ruby everything is an object_
 10. `hex(string)` prefer `string.hex` _a regular ruby method_
 11. `println(val)` prefer `puts val` or even `p val`
 12. `abs(val)` prefer `val.abs` _in ruby everything is an object_
