@@ -19,7 +19,7 @@ Some variables that you might expect to find under their Processing names will b
 
 Because of this method madness, Processing::Apps have a convenience method for searching through them. `$app.find_method("ellipse")` will return a list of the method names that may match what you're looking for: "ellipse", "ellipseMode", and "ellipse_mode".
 
-h2. Including Processing API Methods In Your Own Classes
+## Including Processing API Methods In Your Own Classes
 
 For classes that are a part of your sketch that are not inheriting from or inside of the main Processing::App class, it is possible to access Processing API methods in two ways.
 
@@ -46,7 +46,7 @@ class Particle
 end
 ```
 
-h2. Transliteration vs. Translation
+## Transliteration vs. Translation
 
 Despite the fact that the entire Processing API is available to you, it's normally better to use idiomatic Ruby where possible.
 
