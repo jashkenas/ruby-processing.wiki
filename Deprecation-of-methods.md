@@ -2,7 +2,7 @@
 Processing provides a number of convenience methods, not all of which can be readily implemented in ruby-processing. Some of these methods were previously provided in ruby-processing using a hack to make class methods available as instance methods, this is unsatisfactory, but also unecessary where good/better alternatives exist using ruby. Ruby-processing-2.5.1 did not remove these methods (but since ruby-processing-2.6.0 they were mainly deleted, along with the hack that supported them). 
 ### Removed Methods
 pow, second, minute, hour, day, month, year, sq,  degrees, radians, mag, println, hex, abs, binary, ceil, nf, nfc, nfp, nfs, round, trim, unbinary, unhex
-### Alternatives
+### Alternative Methods
 1. `pow(a, b)` use `a**b` _ruby methods have always been preferred_
 2. `day` use `t = Time.now` and `t.day` _avoid magic methods_
 3. `hour` use `t = Time.now` and `t.hour` _avoid magic methods_
@@ -32,3 +32,8 @@ better if you'd never seen the processing version (works for floats and int), yo
 
 etc....
 The other formatting methods (nfc, nfp, nfs) are all readily replaced in ruby `sprintf` or `format` is your friend. 
+
+### Alternative Classes
+Regular processing provides the PVector class for both 2D and 3D vector operations. Vec2D and Vec3D classes provide the same functionality, but in a much more ruby like way and with extended functionality. To use these classes in ruby-processing you need to `load_library :vecmath`, which also loads the ArcBall library. For usage see the [vecmath library examples][].
+
+[vecmath library examples]:https://github.com/ruby-processing/Example-Sketches/tree/master/samples/processing_app/library/vecmath
