@@ -14,7 +14,7 @@ See `samples/external_library/ruby_gem`
 
 An alternative way of using regular installed rubygems is to set the `GEM_HOME` environmental variable but this may not work..
 
-Or allow rvm to sort it out for you?
+Or allow rvm/rbenv bundler to sort it out for you?
 
 Recently another alternative, that allows of the use jruby-complete with rubygems, is to use the [rpbundle][] gem. 
 [rpbundle]:http://rubygems.org/gems/rpbundle
