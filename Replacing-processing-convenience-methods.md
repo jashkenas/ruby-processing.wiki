@@ -34,10 +34,11 @@ etc....
 The other formatting methods (nfc, nfp, nfs) are all readily replaced in ruby `sprintf` or `format` is your friend. 
 
 ### Alternative Classes
-Regular processing provides the PVector class for both 2D and 3D vector operations. Vec2D and Vec3D classes provide the same functionality, but in a much more ruby like way and with extended functionality. To use these classes in ruby-processing you need to `load_library :vecmath`, which also loads the ArcBall library. For usage see the [vecmath library examples][].
+Regular processing provides the PVector class for both 2D and 3D vector operations. Vec2D and Vec3D classes provide the same functionality, but in a much more ruby like way and with [extended functionality][]. To use these classes in ruby-processing you need to `load_library :vecmath`, which also loads the ArcBall library. For usage see the [vecmath library examples][].
 
 ### The processing map (range to range) method
 This is still supported in ruby-processing (despite a possible confusion with the ruby enumerable map function), but there is a more ruby friendly alternative `map1d` that you should explore (yes it is a one, not an letter 'l') see implementation [here][].
 
+[extended functionality]:https://github.com/jashkenas/ruby-processing/wiki/The-vecmath-library
 [vecmath library examples]:https://github.com/ruby-processing/Example-Sketches/tree/master/samples/processing_app/library/vecmath
 [here]:https://github.com/jashkenas/ruby-processing/blob/master/lib/ruby-processing/helper_methods.rb
