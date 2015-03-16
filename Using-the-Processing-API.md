@@ -1,4 +1,4 @@
-All of the Processing methods, as explained in the [Processing Language API][], are available as instance methods on your Processing::App. (frame_rate, ellipse, and the 158 others.) This makes it easy as pie to use them within your sketch ( _NB: sketch below is a complete valid sketch, it does not need to be wrapped as a class_ ).
+Most of the processing methods, as explained in the [Processing Language API][], are available as instance methods on your Processing::App. (frame_rate, ellipse, and the 158 others.) This makes it easy as pie to use them within your sketch ( _NB: sketch below is a complete valid sketch, it does not need to be wrapped as a class_ ).
 
 ``` ruby
 # Triangles gone wild
