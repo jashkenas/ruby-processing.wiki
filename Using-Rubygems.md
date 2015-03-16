@@ -16,5 +16,7 @@ An alternative way of using regular installed rubygems is to set the `GEM_HOME` 
 
 Or allow rvm/rbenv bundler to sort it out for you?
 
-Another alternative, that allows of the use jruby-complete with rubygems, is to use the [rpbundle][] gem. 
+Another alternative, that allows of the use jruby-complete with rubygems, is to use the rpbundle gem. 
 [rpbundle]:http://rubygems.org/gems/rpbundle, but it has not been tested with recent versions of ruby-processing
+
+[rpbundle]:http://rubygems.org/gems/rpbundle
