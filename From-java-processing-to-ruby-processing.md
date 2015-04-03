@@ -1,6 +1,6 @@
 Here are some the main differences moving from vanilla processing to ruby-processing:-
 
-1. You do not declare types in ruby `vec = PVector.new` instead of `PVector vec = new PVector()` for example, however you can in this case use [Vec2D and Vec3D][] alternatives to PVector (but with methods that are much more ruby-like).
+1. You do not declare types in ruby `vec = PVector.new` instead of `PVector vec = new PVector()` for example, however you can in this case prefer [Vec2D and Vec3D][], ruby-processing alternatives to PVector (but with methods that are much more ruby-like).
 
 2. There are no void methods (what's evaluated gets returned without an explicit return)
 
