@@ -15,7 +15,7 @@ In general you should try and code in regular ruby (in ruby-processing), only us
 
 * `a**b` for `pow(a, b)`
 * `theta.degrees` for `degrees(theta)`
-* `theta.radians` to `radians(theta)`
+* `theta.radians` for `radians(theta)`
 * `x.abs` for `abs(x)`
 * `x.ceil` for `ceil(x)`
 * `x.round` for `round(x)`
