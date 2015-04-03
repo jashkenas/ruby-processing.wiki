@@ -4,7 +4,7 @@ Here are some the main differences moving from vanilla processing to ruby-proces
 
 2. There are no void methods (what's evaluated gets returned without needing an explicit return)
 
-3. Everything is an object (this includes primitive types float, integer etc)
+3. Everything is an object (this includes primitive types float, integer etc cf. java)
 
 4. Confusing for beginners and especially pythonistas there is often more than one way to do it
 
