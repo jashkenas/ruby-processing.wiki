@@ -13,15 +13,15 @@ Here are some the main differences moving from vanilla processing to ruby-proces
 
 In general you should try and code in regular ruby (in ruby-processing), only using processing shortcuts / methods when you need to (ie when ruby alternatives don't exist, many processing shortcuts just aren't needed in ruby). From 3. above you should use:-
 
-* `a**b` to `pow(a, b)`
-* `theta.degrees` to `degrees(theta)`
+* `a**b` for `pow(a, b)`
+* `theta.degrees` for `degrees(theta)`
 * `theta.radians` to `radians(theta)`
-* `x.abs` to `abs(x)`
-* `x.ceil` to `ceil(x)`
-* `x.round` to `round(x)`
-* `str.strip` to `trim(str)`
-* `str.hex` to `hex(str)`
-* `string.to_i(base=16)` to `unhex(str)`
+* `x.abs` for `abs(x)`
+* `x.ceil` for `ceil(x)`
+* `x.round` for `round(x)`
+* `str.strip` for `trim(str)`
+* `str.hex` for `hex(str)`
+* `string.to_i(base=16)` for `unhex(str)`
 
 Other ruby methods to prefer:-
 
