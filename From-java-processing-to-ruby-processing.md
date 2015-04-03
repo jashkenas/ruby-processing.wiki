@@ -10,6 +10,9 @@ Here are some the main differences moving from vanilla processing to ruby-proces
 
 4. Confusing for beginners and especially pythonistas there is often more than one way to do it
 
+5. Processing makes heavy use of java 'inner' classes (to make methods and values somewhat globally available) ruby-processing provides the Processing::Proxy mixin to somewhat mimic this behaviour see [app.rb][]. An alternative to consider is to `extend Forwardable`, requires `require 'forwardable' see JRubyArt [example][].
+
+
 In general you should try and code in regular ruby (in ruby-processing), only using processing shortcuts / methods when you need to (ie when ruby alternatives don't exist, many processing shortcuts just aren't needed in ruby). From 3. above you should prefer:-
 
 * `a**b` to `pow(a, b)`
@@ -35,3 +38,5 @@ The processing `map(val, in_start, in_end, out_start, out_end)` method has been 
 You should prefer to use `map1d(val, (range1), (range2))` where range1 could be `(0..1)` and range2 could be `(0..255)` to processing `map`.
 
 [Vec2D and Vec3D]:Vecmath-Methods
+[app.rb]:https://github.com/jashkenas/ruby-processing/blob/master/lib/ruby-processing/app.rb
+[example]:http://learning-ruby-processing.blogspot.co.uk/2015/04/using-delegators-in-jrubyart-where.html?spref=tw
