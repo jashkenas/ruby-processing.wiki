@@ -33,8 +33,9 @@ Oddities to be aware of
 
 The processing `map(val, in_start, in_end, out_start, out_end)` method has been implemented in ruby-processing, this is not to be confused with ruby `map` which is much used in ruby to map a function to an array.
 
-You should prefer to use `map1d(val, (range1), (range2))` where range1 could be `(0..1)` and range2 could be `(0..255)` to processing `map`.
+You should prefer to use `map1d(val, (range1), (range2))` where range1 could be `(0..1)` and range2 could be `(0..255)` to processing `map` see [reference][].
 
 [Vec2D and Vec3D]:Vecmath-Methods
 [app.rb]:https://github.com/jashkenas/ruby-processing/blob/master/lib/ruby-processing/app.rb
 [example]:http://learning-ruby-processing.blogspot.co.uk/2015/04/using-delegators-in-jrubyart-where.html?spref=tw
+[reference]:https://github.com/jashkenas/ruby-processing/wiki/Reference:-map1d
