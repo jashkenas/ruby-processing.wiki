@@ -29,6 +29,7 @@ Other ruby methods to prefer:-
 * `rand(lo .. hi)` to `random(lo, hi)`
 * `puts val` (or even just `p val`) to `println(val)`
 * `map1d(val, (range1), (range2))` to `map(value, start1, stop1, start2, stop2)`
+* `(lo..hi).clip(amt)` to `constrain(amt, low, high)` _it is how it is implemented in ruby-processing_
 
 The processing `map(value, start1, stop1, start2, stop2)` method has been implemented in ruby-processing, but is not to be confused with regular ruby `map` that is much used in ruby to map a function to an array ( _and also in java-8 lambdas_ ).
 
