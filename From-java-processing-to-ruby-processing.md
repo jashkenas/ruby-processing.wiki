@@ -30,7 +30,7 @@ Other ruby methods to prefer:-
 * `puts val` (or even just `p val`) to `println(val)`
 * `map1d(val, (range1), (range2))` to `map(value, start1, stop1, start2, stop2)`
 
-The processing `map(value, start1, stop1, start2, stop2)` method has been implemented in ruby-processing, this is not to be confused with ruby `map` which is much used in ruby to map a function to an array ( _and even crops up in java-8 lambdas_ ).
+The processing `map(value, start1, stop1, start2, stop2)` method has been implemented in ruby-processing, but is not to be confused with regular ruby `map` that is much used in ruby to map a function to an array ( _and also in java-8 lambdas_ ).
 
 You should prefer to use `map1d(val, (range1), (range2))` where range1 could be `(0..1)` and range2 could be `(0..255)` to processing `map` see [reference][].
 
