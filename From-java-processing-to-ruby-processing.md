@@ -8,7 +8,7 @@ Here are some the main differences moving from vanilla processing to ruby-proces
 
 4. Confusing for beginners and especially pythonistas there is often more than one way to do it
 
-5. Processing makes heavy use of java 'inner' classes (to make methods and values somewhat globally available) ruby-processing provides the Processing::Proxy mixin to somewhat mimic this behaviour see [app.rb][]. An alternative to consider is to use delegator methods using `extend Forwardable`, requires `require 'forwardable'` see JRubyArt [example][].
+5. Processing makes heavy use of java `inner` classes (to make methods and values somewhat globally available) ruby-processing provides the `Processing::Proxy` mixin to somewhat mimic this behaviour see [app.rb][]. An alternative to consider is to use delegator methods using `extend Forwardable`, requires `require 'forwardable'` see JRubyArt [example][].
 
 
 In general you should try and code in regular ruby (in ruby-processing), only using processing shortcuts / methods when you need to (ie when ruby alternatives don't exist, many processing shortcuts just aren't needed in ruby). From 3. above you should use:-
