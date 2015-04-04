@@ -38,3 +38,4 @@ As shown in the second example, numbers outside of the range are not clamped to 
 ```ruby
 map1d(value, (start1..stop1), (start2..stop2))
 ```
+Where `value` is the value to be translated, and `(start1..stop1)` is the current range, and `(start2..stop2)` is the target range.
