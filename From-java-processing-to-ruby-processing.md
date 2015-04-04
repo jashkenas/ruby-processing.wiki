@@ -31,7 +31,7 @@ Other ruby methods to prefer:-
 * `map1d(val, (range1), (range2))` to `map(value, start1, stop1, start2, stop2)`
 * `(lo..hi).clip(amt)` to `constrain(amt, lo, hi)` _it is how it is implemented_
 
-The processing `map(value, start1, stop1, start2, stop2)` method has been implemented in ruby-processing, but is not to be confused with regular ruby `map` that is much used in ruby to map a function to an array ( _and also in java-8 lambdas_ ). For example usage see [reference][].
+The processing `map(value, start1, stop1, start2, stop2)` method has been implemented in ruby-processing, but is not to be confused with regular ruby `map` that is much used in ruby to map a function to an array ( _and also in java-8 lambdas_ ). For example usage of `map1d` see [reference][].
 
 [Vec2D and Vec3D]:Vecmath-Methods
 [app.rb]:https://github.com/jashkenas/ruby-processing/blob/master/lib/ruby-processing/app.rb
