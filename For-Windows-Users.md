@@ -1,5 +1,5 @@
 ### This a bit theoretical (untested, please correct me if I am wrong) ###
-You should have regular (vanilla) processing installed.
+You should have regular (vanilla) processing installed, and probably cygwin installed.
 
 At a minimum you will need to java installed (preferably latest stable version), you cannot rely on the version included with processing. You will also need a version of ruby installed, preferably latest stable version or jruby-1.7.19, which you can get here [windows installer](http://jruby.org/download). You can get by with just a regular ruby installation, but you would need to set config to `JRUBY = 'false'` or alternatively use the `--nojruby` option on all sketches.  
 
