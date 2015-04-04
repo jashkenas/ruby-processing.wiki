@@ -26,7 +26,7 @@ In general you should try and code in regular ruby (in ruby-processing), only us
 Other ruby methods to prefer:-
 
 * `rand(x)` to `random(x)`
-* `rand(lo .. hi)` to `random(lo, hi)`
+* `rand(lo..hi)` to `random(lo, hi)`
 * `puts val` (or even just `p val`) to `println(val)`
 * `map1d(val, (range1), (range2))` to `map(value, start1, stop1, start2, stop2)`
 * `(lo..hi).clip(amt)` to `constrain(amt, lo, hi)` _it is how it is implemented_
