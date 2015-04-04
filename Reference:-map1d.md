@@ -28,7 +28,7 @@ end
 ```
 
 **Description**
-Re-maps a number from one range to another.
+Re-maps a number from one range (linear) to another (linear).
 
 In the first example above, the number 25 is converted from a value in the range of 0 to 100 into a value that ranges from the left edge of the window (0) to the right edge (width).
 
