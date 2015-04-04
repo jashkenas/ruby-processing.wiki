@@ -28,8 +28,7 @@ Other ruby methods to prefer:-
 * `rand(x)` to `random(x)`
 * `rand(lo .. hi)` to `random(lo, hi)`
 * `puts val` (or even just `p val`) to `println(val)`
-
-Oddities to be aware of
+* `map1d(val, (range1), (range2))` to `map(value, start1, stop1, start2, stop2)`
 
 The processing `map(val, in_start, in_end, out_start, out_end)` method has been implemented in ruby-processing, this is not to be confused with ruby `map` which is much used in ruby to map a function to an array.
 
