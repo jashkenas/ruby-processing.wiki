@@ -14,8 +14,8 @@ There are 3 choices for the alternative java (providing /usr/bin/java).
   Selection    Path                                            Priority   Status
 ------------------------------------------------------------
   0            /usr/lib/jvm/java-7-openjdk-amd64/jre/bin/java   1071      auto mode
-  1            /opt/jdk1.7.0_51/bin/java                        100       manual mode
-* 2            /opt/jdk1.8.0/bin/java                           100       manual mode
+  1            /opt/jdk1.7.0_76/bin/java                        100       manual mode
+* 2            /opt/jdk1.8.0_25/bin/java                           100       manual mode
   3            /usr/lib/jvm/java-7-openjdk-amd64/jre/bin/java   1071      manual mode
 
 Press enter to keep the current choice[*], or type selection number: 
