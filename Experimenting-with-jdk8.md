@@ -99,8 +99,8 @@ bash macro
 // rp5.bsh
 //setenv("JAVA_HOME", "/opt/jdk1.7.0_51");
 setenv("JAVA_HOME", "/opt/jdk1.8.0");
-setenv("GEM_HOME", "/home/tux/.gem/ruby/2.1.0");
-setenv("GEM_PATH", "/home/tux/.gem/ruby/2.1.0");
+setenv("GEM_HOME", "/home/tux/.gem/ruby/2.2.0");
+setenv("GEM_PATH", "/home/tux/.gem/ruby/2.2.0");
 new console.commando.CommandoDialog(view,"commando.rp5");
 ```
 jEdit commando file
