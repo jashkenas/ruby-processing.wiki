@@ -4,7 +4,7 @@ Here are some the main differences moving from vanilla processing to ruby-proces
 
 2. There are no void methods (what's evaluated gets returned without needing an explicit return)
 
-3. Everything is an object (this includes primitive types float, integer etc cf. java)
+3. Everything is an object (this includes primitive types float, integer etc cf. java) [see more][]
 
 4. Confusing for beginners and especially pythonistas there is often more than one way to do it
 
@@ -37,3 +37,4 @@ The processing `map(value, start1, stop1, start2, stop2)` method has been implem
 [app.rb]:https://github.com/jashkenas/ruby-processing/blob/master/lib/ruby-processing/app.rb
 [example]:http://learning-ruby-processing.blogspot.co.uk/2015/04/using-delegators-in-jrubyart-where.html?spref=tw
 [reference]:https://github.com/jashkenas/ruby-processing/wiki/Reference:-map1d
+[see more]:https://www.ruby-lang.org/en/documentation/ruby-from-other-languages/to-ruby-from-java/
