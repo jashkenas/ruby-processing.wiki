@@ -52,10 +52,16 @@ rp5 setup install
 rp5 setup unpack_samples
 ```
 
-### Step ten run the demo
+### Step ten run the demos
 ```bash
 cd rp_samples
+# to run contributed sketches...
 rake
+# or to run shader sketches...
+rake shaders
+# or to run vecmath sketches...
+rake vecmath
+# or just explore all the many other sketches
 ```
 
 ### Step eleven unless you have a favourite editor install [jedit](http://www.jedit.org/)
