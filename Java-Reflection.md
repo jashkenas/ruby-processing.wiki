@@ -53,22 +53,20 @@ class TestRegister
   end
 
   def pre
-    puts "before draw"
+    puts 'before draw'
     parent.background(100)
   end
 
   def draw
-    puts "at begin draw"
+    puts 'at begin draw...'
     parent.fill(200, 100)
     parent.ellipse(100, 100, 60, 60)
   end
-
-
+  
+  become_java!
 end
-
-cls = TestRegister.become_java!
 ```
-The magic in the last line ensures that the TestRegister class becomes java, so that when you pass self, it is a ``java.lang.Object``. And believe it or not this actually works see following sketch:-
+The magic in the penultimate line ensures that the TestRegister class becomes java, so that when you pass self, it is a ``java.lang.Object``. And believe it or not this actually works see following sketch:-
 
 ```ruby
 # test class ruby-processing
@@ -76,7 +74,7 @@ load "./register.rb"
 
 def setup
   size 200, 200
-  fred = TestRegister.new self
+  TestRegister.new self
   no_loop
 end
 
