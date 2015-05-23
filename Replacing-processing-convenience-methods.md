@@ -28,7 +28,7 @@ pow, second, minute, hour, day, month, year, sq,  degrees, radians, mag, println
 ```ruby
 num.to_s.rjust(left, '0').ljust(left + right, '0')
 ``` 
-better if you'd never seen the processing version (works for floats and int), you can pad other than zeros if you wish.
+better if you'd never seen the processing version (works for floats and int), you can pad other than zeros if you wish see [examples][].
 
 etc....
 The other formatting methods (nfc, nfp, nfs) are all readily replaced in ruby `sprintf` or `format` is your friend. 
@@ -42,3 +42,4 @@ This is still supported in ruby-processing (despite a possible confusion with th
 [extended functionality]:https://github.com/jashkenas/ruby-processing/wiki/The-vecmath-library
 [vecmath library examples]:https://github.com/ruby-processing/Example-Sketches/tree/master/samples/processing_app/library/vecmath
 [here]:https://github.com/jashkenas/ruby-processing/blob/master/lib/ruby-processing/helper_methods.rb
+[examples]:https://github.com/ruby-processing/Example-Sketches/blob/d2ae94851b612099c4cd67eb1a0eec23e7bb4961/samples/processing_app/topics/advanced_data/threads_two.rb
