@@ -1,3 +1,4 @@
+to be revised after reading [this](https://github.com/jruby/jruby/wiki/GeneratingJavaClasses) 
 Some people think java reflection is cool (they are mistaken, it is not is a pain), where possible avoid using it at all costs, unfortunately some of the processing guys seem to think it is cool, so they have contaminated the processing api with it. Fortunately there are often ways to avoid it (and sometimes come up with something that is more appropriate for use in a ruby environment). One such example is the ``thread`` convenience method of processing, that relies on reflection to allow you to pass a function to a thread.
 ```java
 // in java processing
