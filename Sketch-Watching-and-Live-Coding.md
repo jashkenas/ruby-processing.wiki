@@ -16,7 +16,7 @@ tux@monkstone ~ $ rp5 live Example*/samples/contributed/jwishy.rb
 => [0.5, 0.5, 0.5, 0.5]
 ```
 
-This opens up the *WishyWorm* example in a window, and redefines the `bluish` method to return a function of the `y_wiggle`. The blue begins to pulse. You also need to move alpha slider to 0.03 or so to get the following look:-
+This opens up the [Wishy Worm](https://github.com/ruby-processing/Example-Sketches/blob/master/samples/contributed/jwishy.rb) example in a window, and redefines the `bluish` method to return a function of the `y_wiggle`. The blue begins to pulse. You also need to move alpha slider to 0.03 or so to get the following look:-
 
 ![jwishy pic](http://s3.amazonaws.com/jashkenas/images/jwishy_trans.png)
 
