@@ -19,6 +19,6 @@ This opens up the [Wishy Worm](https://github.com/ruby-processing/Example-Sketch
 
 ![jwishy pic](http://s3.amazonaws.com/jashkenas/images/jwishy_trans.png)
 
-To see a bunch of methods `ls` in the pry console, pry aficionados will know more..
+To view a bunch of methods available `ls` in the pry console, pry aficionados will know more..
 
 [pry]:https://github.com/pry/pry/wiki
