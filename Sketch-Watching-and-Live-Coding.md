@@ -7,14 +7,16 @@
 *Ruby-Processing* is a playground for live coding. Sketches can be loaded into an interactive code session ([pry][]) using `rp5 live`. Once your sketch is running, the full powers of Ruby metaprogramming are there for you to use. Methods and classes can be redefined on the fly, arguments passed, values changed and all that. 
 ```bash
 >> rp5 live samples/jwishy.rb
+tux@monkstone ~ $ rp5 live Example*/samples/contributed/jwishy.rb
 [1] pry(#<Sketch>)> def bluish
-[1] pry(#<Sketch>)*   Math.sin(@y_wiggle)
+[1] pry(#<Sketch>)*   sin(y_wiggle)
 [1] pry(#<Sketch>)* end  
 => :bluish
-[2] pry(#<Sketch>)> 
+[2] pry(#<Sketch>)> @back_color = 0.5, 0.5, 0.5
+=> [0.5, 0.5, 0.5, 0.5]
 ```
 
-This opens up the *WishyWorm* example in a window, and redefines the `bluish` method to return a function of the `y_wiggle`. The blue begins to pulse. 
+This opens up the *WishyWorm* example in a window, and redefines the `bluish` method to return a function of the `y_wiggle`. The blue begins to pulse. You need to move alpha slider to 0.03 or so to get:-
 
 ![jwishy pic](http://s3.amazonaws.com/jashkenas/images/jwishy_trans.png)
 
