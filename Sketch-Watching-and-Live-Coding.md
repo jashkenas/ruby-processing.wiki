@@ -19,6 +19,14 @@ This opens up the [Wishy Worm](https://github.com/ruby-processing/Example-Sketch
 
 ![jwishy pic](http://s3.amazonaws.com/jashkenas/images/jwishy_trans.png)
 
-To view a bunch of methods available `ls` in the pry console, pry aficionados will know more..
+To view a bunch of methods available `ls` in the pry console, pry aficionados will know more.
+
+NB: you should be aware that bare 'sketches' cannot be listed in `pry` console with `$`, instead the super class gets listed.  If you want the sketch to be listed in the usual way with `$` just wrap the sketch as a class eg:-
+
+```ruby
+class JWishy < Processing::App
+#... bare sketch code
+end
+```
 
 [pry]:https://github.com/pry/pry/wiki
