@@ -29,7 +29,7 @@ class JWishy < Processing::App
 end
 ```
 
-There are a couple of videos to get you inspired [pry video][] Josh Creek and [live video][] Martin Prout
+There are a couple of videos to get you inspired [pry video][] by Josh Creek and [live video][] by Martin Prout
 [pry video]:https://vimeo.com/26391171
 [live video]:https://vimeo.com/135112711
 
