@@ -29,4 +29,8 @@ class JWishy < Processing::App
 end
 ```
 
+There are a couple of videos to get you inspired [pry video][] Josh Creek and [live video][] Martin Prout
+[pry video]:https://vimeo.com/26391171
+[live video]:https://vimeo.com/135112711
+
 [pry]:https://github.com/pry/pry/wiki
