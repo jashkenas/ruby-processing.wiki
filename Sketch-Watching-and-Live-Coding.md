@@ -31,7 +31,7 @@ end
 Now what if you have a complex method eg draw and you don't want to type it all out again the [magic of pry edit][] to the rescue:-
 
 ```bash
-[1] pry(#<JWishy>)> edit -p JWishy#draw
+[3] pry(#<JWishy>)> edit -p JWishy#draw
 ```
 This opens up your favourite editor for you to edit the method, and on exit you return to the sketch. To make sure you use the editor you want eg vim add this to your .pryrc.
 `Pry.config.editor = "vim"`
