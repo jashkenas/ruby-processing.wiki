@@ -33,10 +33,12 @@ Now what if you have a complex method eg draw and you don't want to type it all 
 ```bash
 [3] pry(#<JWishy>)> edit -p JWishy#draw
 ```
-This opens up your favourite editor for you to edit the method, and on exit you return to the running sketch. To make sure you use the editor you want eg vim add this to your .pryrc.
+This opens up your favourite editor for you to edit the method, and on exit you return to the running sketch. 
+
+TIP: _To make sure you use the editor you want eg vim add this to your .pryrc._
 `Pry.config.editor = "vim"`
 
-Note that this doesn't change jwishy.rb, only an in-memory version of it. But if you want that sort of behaviour use ruby-processing watch mode instead...
+Note that this doesn't change jwishy.rb, only an in-memory version of it. But if that's what you want, use ruby-processing watch mode instead...
 
 
 There are a couple of videos to get you inspired [pry video][] by Josh Creek and [live video][] by Martin Prout
