@@ -28,7 +28,7 @@ class JWishy < Processing::App
 #... bare sketch code
 end
 ```
-Now what if you have a complex method eg draw and you don't want to type it all out again the [magic of pry edit][] to the rescue:-
+Now what if you have a complex method eg draw and you don't want to type it all out again the [magic of pry edit][] to comes the rescue:-
 
 ```bash
 [3] pry(#<JWishy>)> edit -p JWishy#draw
