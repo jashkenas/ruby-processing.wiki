@@ -21,7 +21,7 @@ This opens up the [Wishy Worm](https://github.com/ruby-processing/Example-Sketch
 
 To view a bunch of methods available `ls` in the pry console, pry aficionados will know more.
 
-NB: you should be aware that bare 'sketches' cannot be listed in `pry` console with `$`, instead the super class gets listed.  If you want the sketch to be listed in the usual way with `$` just wrap the sketch as a class eg:-
+NB: you should be aware that bare 'sketches' cannot be listed in `pry` console with `$`, instead the super class gets listed (but to be honest you are not going to miss this function).  However if you really want the sketch to be listed in the usual way with `$` just wrap the sketch as a class eg:-
 
 ```ruby
 class JWishy < Processing::App
@@ -31,7 +31,7 @@ end
 Now what if you have a complex method eg draw and you don't want to type it all out again the [magic of pry edit][] to comes the rescue:-
 
 ```bash
-[3] pry(#<JWishy>)> edit -p JWishy#draw
+[3] pry(#<Sketch>)> edit -p Sketch#draw
 ```
 This opens up your favourite editor for you to edit the method, and on exit you return to the running sketch. 
 
