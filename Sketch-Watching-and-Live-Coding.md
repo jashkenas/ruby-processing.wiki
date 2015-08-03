@@ -4,7 +4,7 @@
 
 TIP
 
-If you declare constants in your sketch you may wish to define the thusly `CONSTANT ||= 'some value'` to avoid getting warnings that the constant has already been declared when the sketch re-loads.
+If you declare constants in your sketch you may wish to define the thusly `CONSTANT ||= 'some value'` to avoid getting `warning: already initialized constant` when the sketch re-loads.
 
 ### Live Coding
 
