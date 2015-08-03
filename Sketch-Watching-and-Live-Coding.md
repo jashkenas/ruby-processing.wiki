@@ -37,7 +37,8 @@ This opens up your favourite editor for you to edit the method, and on exit you 
 
 TIP: _To make sure you use the editor you want eg vim add this to your_ `.pryrc`.
 `Pry.config.editor = "vim"` or `"emacsclient"` emacs users will know more...
-I found I needed to close editor to get updated version displayed, there must be  better way?
+
+_I found I needed to close editor to get updated version displayed, there must be  better way?_
 
 Note that changes made to jwishy.rb are only made on the in-memory version of it. But if that's what you want, use ruby-processing `watch` mode instead of `live`.
 
