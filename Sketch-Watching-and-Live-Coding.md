@@ -1,8 +1,8 @@
 ### Automatically Reload your Sketch with `rp5 watch`
 
-`rp5 watch` will keep an eye on the source file of your sketch. Whenever you save a change to it, it'll reload your running code, so you can try out your ideas quickly. `rp5 watch` is the best way to quickly prototype a sketch. NB: it is best to create a separate folder for your sketch otherwise you may end up 'watching' a lot of irrelevant files (in eg your home or docs folder). 
+`rp5 watch` will keep an eye on the source file of your sketch. Whenever you save a change to it, it'll reload your running code, so you can try out your ideas quickly. `rp5 watch` is the best way to quickly prototype a sketch. To guard against you running watch in a top level folder we limit the number of files to watch to 20, you can set a different limit in ~/.rp5rc `MAX_WATCH: 100` (pure yaml) or `"MAX_WATCH": 100` (json format).
 
-TIP
+__TIP__
 
 If you declare constants in your sketch you may wish to define the thusly `CONSTANT ||= 'some value'` to avoid getting `warning: already initialized constant` when the sketch re-loads.
 
