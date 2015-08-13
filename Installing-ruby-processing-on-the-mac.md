@@ -14,7 +14,7 @@ brew install wget
 
 NB: this is not required for vanilla processing (which includes its own version of Oracles jdk1.7.0_XX) but it is required for jruby and ruby-processing
 
-### Step four install [processing](http://www.processing.org/), give a [donation](https://processing.org/download/) to processing.org if you like
+### Step four install [processing 2.x](http://www.processing.org/) (for processing-3.0 see [JRubyArt](https://github.com/ruby-processing/JRubyArt)), give a [donation](https://processing.org/download/) to processing.org if you like
 
 Use [configRP5.pde](https://gist.github.com/monkstone/7438749) to create `.rp5rc` yaml configuration file (copy to processing ide and run the sketch). Or just use your favourite editor to edit `~/.rp5rc`.
 
