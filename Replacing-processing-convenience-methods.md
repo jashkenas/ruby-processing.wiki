@@ -37,7 +37,7 @@ The other formatting methods (nfc, nfp, nfs) are all readily replaced in ruby `s
 Regular processing provides the PVector class for both 2D and 3D vector operations. Vec2D and Vec3D classes provide the same functionality, but in a much more ruby like way and with [extended functionality][]. To use these classes in ruby-processing you need to `load_library :vecmath`, which also loads the ArcBall library. For usage see the [vecmath library examples][].
 
 ### The processing map (range to range) method
-This is still supported in ruby-processing (despite a possible confusion with the ruby enumerable map function), but there is a more ruby friendly alternative `map1d` that you should explore (yes it is a one, not a letter 'l') see implementation [here][] or if you really must use the 5 args version use p5map as direct replacement for processing map. A processing variant on map is the norm method, where values are mapped to the range 0 to 1.0 (unclamped) for strict (clamped behaiour) use norm_strict.
+This is deprecated in ruby-processing-2.6.15+ (the possible confusion with the ruby enumerable map function, should be avoided), further there is a more ruby friendly alternative `map1d` that you should explore (yes it is a one, not a letter 'l') see implementation [here][] or if you really must use the 5 args version use p5map as direct replacement for processing map. A processing variant on map is the norm method, where values are mapped to the range 0 to 1.0 (unclamped) for strict (clamped behaiour) use norm_strict.
 
 [extended functionality]:https://github.com/jashkenas/ruby-processing/wiki/The-vecmath-library
 [vecmath library examples]:https://github.com/ruby-processing/Example-Sketches/tree/master/samples/processing_app/library/vecmath
