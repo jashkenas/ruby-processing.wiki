@@ -26,6 +26,22 @@ def draw
   ellipse(x2, 125, 50, 50)  
 end
 ```
+----
+or using p5map
+```ruby
+def setup
+  size(200, 200)
+  no_stroke
+end
+
+def draw
+  background(204)
+  x1 = p5map(mouse_x, 0, width, 50, 150)
+  ellipse(x1, 75, 50, 50)  
+  x2 = p5map(mouse_x, 0, width, 0, 200)
+  ellipse(x2, 125, 50, 50)  
+end
+```
 
 **Description**
 Re-maps a number from one range (linear) to another (linear).
