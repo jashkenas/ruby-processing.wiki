@@ -27,7 +27,7 @@ def draw
 end
 ```
 ----
-or using p5map
+or using `p5map`
 ```ruby
 def setup
   size(200, 200)
