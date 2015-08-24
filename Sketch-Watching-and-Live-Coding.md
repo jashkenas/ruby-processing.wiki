@@ -40,9 +40,9 @@ Now what if you have a complex method eg draw and you don't want to type it all 
 This opens up your favourite editor for you to edit the method, and on exit you return to the running sketch. 
 
 TIP: _To make sure you use the editor you want eg vim add this to your_ `.pryrc`.
-`Pry.config.editor = "vim"` or `"emacsclient"` emacs users will know more...
+`Pry.config.editor = "vim"` or `"emacsclient"` emacs users will know more, to return to the running sketch with emacs `Ctrl x #` and save no need to close editor for vim write and save `:wc'...
 
-_I found I needed to close the editor to get updated version displayed, there must be  better way for emacs?_
+Also if you you start the live mode from vim `:!rp5 live %` you will find your edits get saved for you to return to...
 
 Note that changes made to jwishy.rb are only made on the in-memory version of it. But if that's what you want, use ruby-processing `watch` mode instead of `live`.
 
