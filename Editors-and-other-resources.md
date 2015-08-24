@@ -1,5 +1,5 @@
-### Textmate / Sublime
-A very simple Textmate Bundle was created to run directly your ruby processing project in textmate : [link][]
+### Textmate / Sublime Text
+A very simple Textmate Bundle was created to run directly your ruby processing project in textmate : [link][] could probably do with updating...
 ### JEdit
 Alternatively install the jEdit community download [rp5.xml][] commando file and (create/run/watch/app) all from within the jEdit ide/editor. 
 ### Vim
