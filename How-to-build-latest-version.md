@@ -1,7 +1,7 @@
 ### Requirements
 Installed vanilla processing-2.2.1
 
-Installed jruby (preferably 1.7.20)
+Installed jruby (preferably 1.7.22)
 
 jdk-1.7+
 
@@ -16,7 +16,7 @@ ideally wget
 3. `rake` builds extension, builds the gem and runs tests
 4. `gem install ruby-processing-2.6.12.gem`
 5. `rp5 setup check` pre-install (run again after)
-6. `rp5 setup install` to download and install jruby-complete-1.7.20
+6. `rp5 setup install` to download and install jruby-complete-1.7.22
  
     also creates ~/.rp5rc (if it doesn't exist, and sets PROCESSING_ROOT to best guess)
 7. From home directory `rp5 setup unpack_samples`
