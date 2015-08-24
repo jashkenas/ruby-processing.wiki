@@ -4,3 +4,4 @@ Alternatively install the jEdit community download [rp5.xml][] commando file and
 [plugin]:http://plugins.netbeans.org/plugin/38549
 [link]:http://github.com/tibastral/ruby-processing-tmbundle
 [rp5.xml]:http://community.jedit.org/?q=filestore/browse/20
+[live editing with pry]:https://github.com/jashkenas/ruby-processing/wiki/Sketch-Watching-and-Live-Coding
