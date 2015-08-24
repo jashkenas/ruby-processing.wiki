@@ -24,7 +24,5 @@ ideally wget
 9. `rake` runs the contributed samples in a random order
 10. `rake shader` to run shader samples
 11. `rake vecmath` runs vecmath/vec2d examples
-12. Should you wish to run the spec tests, they need to be run using jruby so 
-
-    `jruby -S rspec deglut_spec.rb` for example
+12. Should you wish to run the spec tests: `rake spec` NB: do this before install
 
