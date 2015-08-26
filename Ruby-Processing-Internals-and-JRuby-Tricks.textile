@@ -26,7 +26,7 @@ For a fuller description of JRuby internals, take a look at "JRuby Wiki":https:/
 
 * JRuby runs with a JIT mode that will compile interpreted calls after 20 runs through the interpreter.
 
-* JRuby 1.7.22 is virtually 100% compatible with the Ruby language (version-1.9.3). Any libraries that are pure-Ruby and stay away from POSIX-only functions or platform-specific features are generally compatible with JRuby. JRuby-9000 is mainly 2.2 compatible, but is not quite as fast as which is why we don't install jruby-complete-9.0.0.0 yet.
+* JRuby 1.7.22 is virtually 100% compatible with the Ruby language (version-1.9.3). Any libraries that are pure-Ruby and stay away from POSIX-only functions or platform-specific features are generally compatible with JRuby. JRuby-9.0.0.0 is mainly 2.2 compatible, but is not quite as fast as which is why we don't install jruby-complete-9.0.0.0 yet (however see JRubyArt where we use JRuby-9.0.0.0 from the start because we have the faith).
 
 * Configuring jruby
 Should you require anything more complicated read about "configuring jruby here.":https://github.com/jruby/jruby/wiki/ConfiguringJRuby
