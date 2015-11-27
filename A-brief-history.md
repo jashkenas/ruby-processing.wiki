@@ -7,7 +7,7 @@ To facilitate the use of other gems with ruby-processing, the default is to star
 
 ### Future
 [JRubyArt][] is a variation of ruby-processing which works with processing-3.0 and has been developed to work with jruby-9.0.1.0+.  Performance improvements are comimg since jruby-9.0.3.0+ (but it is currently it is a bit underwhelming, not quite as fast as jruby-1.7.** but it is mainly ruby-2.2 compatible and hence the future...). 
-current and future versions of toxiclibs, pbox2d and geomerative gems require JRubyArt and do not work with ruby-processing.
+current and future versions of toxiclibs, pbox2d and the new geomerative gems require JRubyArt and do not work with ruby-processing.
 
 [CHANGELOG]:https://github.com/jashkenas/ruby-processing/blob/master/CHANGELOG 
 [pbox2d]:https://github.com/ruby-processing/jbox2d
