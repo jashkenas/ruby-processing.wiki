@@ -14,7 +14,7 @@ There's now a forum, kindly provided by the Processing folks. [Come on in and jo
 
 [Processing API]:http://processing.org/reference/index.html
 [Processing Libraries Page]:http://processing.org/reference/libraries
-[JRubyArt]:https://github.com/ruby-processing/JRubyArt
+[JRubyArt]:http://ruby-processing.github.io/
 [Come on in and join the conversation]:http://forum.processing.org/two/categories/hardware-other-languages
 [Learning Processing]:http://www.learningprocessing.com/
 [learning processing with ruby]:https://github.com/ruby-processing/learning-processing-with-ruby
