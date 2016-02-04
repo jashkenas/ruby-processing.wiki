@@ -5,7 +5,7 @@ Installed jruby (preferably 1.7.24+)
 
 jdk-1.7+
 
-maven 3.3+
+maven 3.3.1+
 
 ideally wget
 ### Steps
