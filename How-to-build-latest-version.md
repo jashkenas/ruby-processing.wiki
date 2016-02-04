@@ -5,7 +5,7 @@ Installed jruby (preferably 1.7.24+)
 
 jdk-1.7+
 
-ruby-compiler gem
+maven 3.3+
 
 ideally wget
 ### Steps
