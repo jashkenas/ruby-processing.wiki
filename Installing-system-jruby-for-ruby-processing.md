@@ -3,14 +3,14 @@ For Windows and Mac users you could probably do much worse than following [JRuby
 ## Linux
 For most individual linux users `rvm` will probably be a pain, and further the distro supplied version of `jruby` will be hopelessly out of date (with the exception of ArchLinux). 
 ### ArchLinux 
-Installation is a simple as
+Installation is no longer simple since updated versions are installed instead (try `propane` alternative for processing-2.2.1)
 ```bash
 sudo pacman -Syu # make sure you are up to date
-sudo pacman -S jruby # currently installs jruby-1.7.25
+sudo pacman -S jruby # currently installs jruby-9.0.5.0
 ```
-You need to be aware where your gems will get installed, which is {USER.HOME}/.gem/ruby/2.1.0. So it is best to set GEM_HOME environment in your .bashrc, and add ${GEM_HOME}/bin to your path as well (now your gem installed executables should run). Whilst you are at you might as well install vanilla linux.
+You need to be aware where your gems will get installed, which is {USER.HOME}/.gem/ruby/2.3.0. So it is best to set GEM_HOME environment in your .bashrc, and add ${GEM_HOME}/bin to your path as well (now your gem installed executables should run). Whilst you are at you might as well install vanilla linux.
 ```bash
-sudo pacman -S processing # currently processing-2.1.1
+sudo pacman -S processing # currently processing-3.0.2 (so use JRubyArt)
 ```
 This will be useful if for nothing other than making it easy to install regular processing libaries, and exploring their examples.
 ### Ubuntu and other debian flavours
