@@ -72,6 +72,18 @@ end
 MySketch.new(x: 10, y: 30)
 ```
 
+## Advanced use
+
+Let's say you want to run a more complex app using processing:
+
+```ruby
+  require_relative "lib/custom_libs.rb"
+  require_relative "my_processing_app.rb"
+  MyProcessingApp.new x:50, y:50
+```
+
+Running that with `rp5 run` won't work, because it will try to wrap the code, like the native Processing does. In that case you can do `rp5 run-app file.rb`. This way, it skips the `wrapping` functions, assuming that you took care of this.
+
 ## Windows caveats
 See also 
 
