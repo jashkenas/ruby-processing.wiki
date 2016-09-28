@@ -6,7 +6,7 @@
 <br>
 gem install ruby-processing
 <br/>
-But why not install JRubyArt instead?
+But since 2016 you should install JRubyArt instead
 <br>
 gem install jruby_art
 <br/>
