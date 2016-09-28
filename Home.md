@@ -8,7 +8,7 @@ gem install ruby-processing
 <br/>
 But since 2016 you should install JRubyArt instead
 <br>
-gem install jruby_art
+gem install jruby_art # to use the current version of processing
 <br/>
 </b>
 However this version of ruby-processing depends on you having a recent java 
