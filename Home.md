@@ -5,7 +5,12 @@
 <a href="http://rubygems.org/gems/ruby-processing">rubygems.org</a>
 <br>
 gem install ruby-processing
-<br/></b>
+<br/>
+But why not install JRubyArt instead?
+<br>
+gem install jruby_art
+<br/>
+</b>
 However this version of ruby-processing depends on you having a recent java 
 runtime (jre7+/jdk7+), and a locally installed version of <a href="http://processing.org/tutorials/gettingstarted/">vanilla processing</a> 
 and you should install that first. Suggested processing-2.2.1 
