@@ -5,8 +5,8 @@
 <a href="http://rubygems.org/gems/ruby-processing">rubygems.org</a>
 <br>
 gem install ruby-processing
-<br/>
-But since 2016 you should install JRubyArt instead
+<br/><font color='#F0F8FF'>
+But since 2016 you should install JRubyArt instead</font>
 <br>
 gem install jruby_art # to use the current version of processing
 <br/>
