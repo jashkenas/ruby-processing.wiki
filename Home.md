@@ -1,6 +1,5 @@
 ![ruby](http://s3.amazonaws.com/jashkenas/images/ruby.jpg)
-
-<pre style="width: 360px;">
+pre style="width: 360px;">
 <b>The current version of ruby-processing is now available from 
 <a href="http://rubygems.org/gems/ruby-processing">rubygems.org</a>
 <br>
