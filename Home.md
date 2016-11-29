@@ -1,6 +1,6 @@
 ![ruby](http://s3.amazonaws.com/jashkenas/images/ruby.jpg)
 
-The current version of ruby-processing is now available from [rubygems](http://rubygems.org/gems/ruby-processing)
+The current version of ruby-processing is available from [rubygems](http://rubygems.org/gems/ruby-processing)
 
 ```bash
 gem install ruby-processing
