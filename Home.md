@@ -2,9 +2,9 @@
 
 The current version of ruby-processing is now available from [rubygems](http://rubygems.org/gems/ruby-processing)
 
-`
+```bash
 gem install ruby-processing
-`
+```
 
 However this version of ruby-processing depends on you having java runtime
 (jre7+/jdk7+), and a locally installed version of vanilla processing 
@@ -13,12 +13,9 @@ You must also set the `PROCESSING_ROOT` in `.rp5rc` [getting started](http://pro
 
 **But since 2016 you should install JRubyArt instead**
 
-`
+```bash
 gem install jruby_art # to use the current version of processing
-`
-
-
-`
+```
 
 
 [[A brief history]]
