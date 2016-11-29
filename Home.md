@@ -4,8 +4,8 @@ The current version of ruby-processing is now available from [rubygems](http://r
 
 `
 gem install ruby-processing
-
 `
+
 However this version of ruby-processing depends on you having java runtime
 (jre7+/jdk7+), and a locally installed version of vanilla processing 
 and you should install that first. Required version processing-2.2.1 
