@@ -11,10 +11,11 @@ However this version of ruby-processing depends on you having java runtime
 and you should install that first. Required version processing-2.2.1 
 You must also set the `PROCESSING_ROOT` in `.rp5rc` [getting started](http://processing.org/tutorials/gettingstarted/) for detailed instructions.
 
-**But since 2016 you should install JRubyArt instead**
+**But since 2016 you should install JRubyArt or propane instead**
 
 ```bash
 gem install jruby_art # to use the current version of processing
+jgem install propane # to use the current version of processing, batteries included
 ```
 
 
