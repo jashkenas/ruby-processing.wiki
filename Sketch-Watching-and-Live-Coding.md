@@ -47,6 +47,7 @@ Also remember you can easily start the live mode from vim `:!rp5 live %`, furthe
 Note that changes made to jwishy.rb are only made on the in-memory version of it. But if that's what you want, use ruby-processing `watch` mode instead of `live`.
 
 There are a couple of videos to get you inspired [pry video][] by Josh Creek and [live video][] by Martin Prout
+
 [pry video]:https://vimeo.com/26391171
 [live video]:https://vimeo.com/135112711
 
