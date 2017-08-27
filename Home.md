@@ -37,7 +37,7 @@ jgem install propane # to use the current version of processing, batteries inclu
 
 [[Other Resources]]
 
-
+[[Changelog]]
 
 
 
