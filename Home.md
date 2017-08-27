@@ -39,6 +39,3 @@ jgem install propane # to use the current version of processing, batteries inclu
 
 [[Changelog]]
 
-
-
-[Changelog]:https://github.com/jashkenas/ruby-processing/blob/master/CHANGELOG
