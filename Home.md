@@ -14,8 +14,8 @@ You must also set the `PROCESSING_ROOT` in `.rp5rc` [getting started](http://pro
 **But since 2016 you should install JRubyArt or propane instead**
 
 ```bash
-gem install jruby_art # to use the current version of processing
-jgem install propane # to use the current version of processing, batteries included
+gem install jruby_art # needs an installed current version of vanilla-processing 
+jgem install propane # a batteries included version of ruby-processing (core.jar etc included in gem)
 ```
 
 
