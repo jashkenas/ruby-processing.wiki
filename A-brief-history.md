@@ -7,7 +7,7 @@ To facilitate the use of other gems with ruby-processing, the default is to star
 
 ### Current
 [JRubyArt][] is an updated version of ruby-processing, which works with processing-3.2.1+ and has been developed to work with jruby-9.1.5.0+.  Performance improvements are coming since jruby-9.0.5.0+ (performance may be as fast as jruby-1.7.** and it is mainly ruby-2.3 compatible and hence the future...). 
-current and future versions of toxiclibs, pbox2d and the new geomerative gems require JRubyArt and do not work with ruby-processing. There is also an even simpler alternative [propane][], which provides a standalone alternative to ruby-processing (_includes the processing-3.2.6 core.jar, relies on an external jruby, but is hence scriptable_). For people allergic to vim / terminals check out the [atom-k9][] package for the atom editor. Both require jdk8, both jruby and processing need to be fixed to work with jdk9.
+current and future versions of toxiclibs, pbox2d and the new geomerative gems require JRubyArt and do not work with ruby-processing. There is also an even simpler alternative [propane][], which provides a standalone alternative to ruby-processing (_includes the processing-3.2.6 core.jar, relies on an external jruby, but is hence scriptable_). For people allergic to vim / terminals check out the [atom-k9][] package for the atom editor. JRuby and JRubyArt have been fixed to work with jdk11+.
 
 [CHANGELOG]:https://github.com/jashkenas/ruby-processing/blob/master/CHANGELOG 
 [pbox2d]:https://github.com/ruby-processing/jbox2d
